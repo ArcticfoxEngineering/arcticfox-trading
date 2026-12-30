@@ -5,7 +5,6 @@ pub mod net;
 pub mod sys;
 mod theme;
 pub mod ui;
-pub mod webview;
 pub use gfx::{rect, Align, Canvas, Font, Rect, Rgb, NONE};
 pub use sys::{Btn, Ev, Hwnd, Mods};
 pub use theme::{luma, seen, set_theme, Theme, THEME};

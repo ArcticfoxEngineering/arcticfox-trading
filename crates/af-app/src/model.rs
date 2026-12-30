@@ -562,7 +562,7 @@ pub struct Settings {
     pub rithmic_adapter: String,
     pub rithmic_metric: u32,
     /// Whether the one-time first-run usage-data notice has been shown.
-    pub usage_notice_shown: bool,
+    pub data_notice_shown: bool,
     pub usage: bool,
     pub usage_server: String,
     pub usage_pin: String,
@@ -710,7 +710,7 @@ impl Default for Settings {
             rithmic_mac: String::new(),
             rithmic_adapter: String::new(),
             rithmic_metric: 0,
-            usage_notice_shown: false,
+            data_notice_shown: false,
             usage: true,
             usage_server: String::new(),
             usage_pin: String::new(),

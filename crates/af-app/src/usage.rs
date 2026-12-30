@@ -110,7 +110,7 @@ impl Usage {
 impl App {
     /// Once a second: what is in use now.
     pub fn watch_usage(&mut self, t: Nanos) {
-        let mut to = [target(&self.set), signed(&self.set, crate::account::session().map(|s| s.token))];
+        let mut to = [target(&self.set), signed(&self.set, crate::account::token())];
         if self.set.usage_id.is_empty() && to.iter().any(Option::is_some) {
             self.set.usage_id = random();
             for t in to.iter_mut().flatten() { t.install = self.set.usage_id.clone(); }

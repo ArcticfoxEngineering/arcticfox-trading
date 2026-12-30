@@ -29,7 +29,6 @@
 1|Connec&t to Data Feed|F11|32785
 1|D&isconnect|Ctrl-F11|32786
 1|&Reconnect||59030
-1|Sign Out||59062
 1|New Instance||35007
 1|---||0
 1|Open Indicator Summary Window||35608

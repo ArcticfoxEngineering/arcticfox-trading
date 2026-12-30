@@ -185,7 +185,6 @@ impl App {
         let on = match id {
             32785 => self.data.conn.is_none() && !self.data.busy(),
             32786 => self.data.conn.is_some() || self.data.busy() || self.data.has_free() || self.retry > 0,
-            59062 => crate::account::session().is_some(),
             32784 | 33595 | 32869 | 32782 | 32870 | 33562 => !self.books.is_empty(),
             33693 => c.is_some_and(|c| !c.redo.is_empty()),
             33692 => c.is_some_and(|c| !c.undo.is_empty()),
@@ -693,7 +692,6 @@ impl App {
                 }
                 self.swap_books(group);
             },
-            14 if yes => self.sign_out(),
             11 => if let Some((replay, w)) = self.doubt.take().filter(|_| yes) { self.use_account(replay); self.work_now(w); },
             8 if yes => {
                 let n = std::mem::take(&mut self.doomed);
@@ -878,7 +876,6 @@ impl App {
             32787 => self.exit(),
 
             59030 => { self.disconnect(); self.connect(); }
-            59062 => if let Some(s) = crate::account::session() { sys::ask(self.main, 14, "Sign Out", &format!("Sign out {} on this PC?\n\nThe program stays open and asks to sign in at its next start.", s.email)); },
 
             59031 => { let w = self.main; let mut c = sys::capture(w); sys::clip_image(w, &mut c); self.say("Image of the main window copied to the clipboard"); }
             59032..=59034 => { let n = self.data.cancel((id != 59034).then_some(id == 59032)); self.say(format!("{n} waiting downloads cancelled. What is already being received ends by itself")); }

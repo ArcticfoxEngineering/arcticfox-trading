@@ -19,7 +19,6 @@ mod frame;
 mod funcs;
 mod formula;
 mod futures;
-mod gate;
 mod gauge;
 mod gex;
 mod grid;
@@ -237,7 +236,6 @@ fn main() {
     web::start(std::path::Path::new(&set.data_dir));
     af_chart::time::weeks_from_sunday(!set.week_monday);
     sys::init();
-    let Ok(login) = gate::pass() else { return };
     if !root.join(FILE).exists() { import_login(&mut set); }
     let (lib, notes) = Library::load(&home);
     let main = sys::create(Kind::Main, NAME, rect(60, 40, 1500, 900), 0);
@@ -267,16 +265,15 @@ fn main() {
         _ => sys::show(main, Show::Max),
     }
     sys::show(mdi, Show::NoActivate);
-    if login != 0 { sys::destroy(login); }
-    if account::session().is_some() { a.account = Some(account::start(std::path::Path::new(&a.set.data_dir))); }
-    if login != 0 && !account::on_disk() { a.say("The sign-in could not be saved on this PC, so the next start asks again"); }
+    if let Some(t) = account::token() { a.account = Some(account::start(t, std::path::Path::new(&a.set.data_dir))); }
     if a.set.open_on_start { for f in a.set.start_files.clone() { a.open_book(PathBuf::from(f)); } }
     for f in argv.iter().filter(|f| f.ends_with(".afc")) { a.open_book(PathBuf::from(f)); }
     if a.set.connect_on_start { a.connect(); }
     a.title();
-    if a.set.usage && !a.set.usage_notice_shown {
-        sys::note(main, "Arcticfox Trading", "Arcticfox sends usage data automatically: a random number of this install, version, country, hours of use, functions, indicators, chart types, symbols, kind of feed, rating. It goes to the Arcticfox server while you are signed in (your sign-in token goes with it, the data is stored without your account), and to your own server if its address is set in General Settings. Never sent as data: names, logins, passwords, trading accounts, orders, file paths, text of scripts.");
-        a.set.usage_notice_shown = true;
+    if !a.set.data_notice_shown {
+        let usage = if a.set.usage { "\n\nArcticfox sends usage data automatically: a random number of this install, version, country, hours of use, functions, indicators, chart types, symbols, kind of feed, rating. It goes to the Arcticfox server with a random token that this install made itself, and to your own server if its address is set in General Settings. Never sent as data: names, logins, passwords, trading accounts, orders, file paths, text of scripts." } else { "" };
+        sys::note(main, "Arcticfox Trading", &format!("Arcticfox needs no account.\n\nYour Rithmic login is kept on this PC only. It goes to Rithmic when you connect and never to the Arcticfox server. That server only gives past market depth and options, free.{usage}"));
+        a.set.data_notice_shown = true;
         a.save_settings();
     }
     sys::timer(main, 1, TIMER_MS);

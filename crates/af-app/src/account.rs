@@ -14,16 +14,15 @@ const PAUSE: Duration = Duration::from_secs(3);
 const ROUND: Duration = Duration::from_secs(3600);
 const AGAIN: Duration = Duration::from_secs(300);
 const MOST: u64 = 4 << 30;
+/// How much of what the server holds a PC fetches, the newest first.
+const KEEP: u64 = 1 << 30;
 const HOUR_MS: u64 = 3_600_000;
-const KINDS: [(&str, &str, &str); 3] = [("options", "Options", ".zst"), ("depth", "MarketDepth", ".afm"), ("trades", "", ".aft")];
+const KINDS: [(&str, &str, &str); 2] = [("options", "Options", ".zst"), ("depth", "MarketDepth", ".afm")];
 
-#[derive(Clone, PartialEq, Debug)]
-pub struct Session { pub token: String, pub email: String }
 #[derive(Debug, PartialEq)]
-pub enum No { Token, Status(u16), Net }
-pub enum Got { Out, File(&'static str, String) }
+pub enum No { Blocked, Status(u16), Net }
+pub enum Got { Blocked, File(&'static str, String) }
 
-static NOW: Mutex<Option<Session>> = Mutex::new(None);
 static DIR: Mutex<PathBuf> = Mutex::new(PathBuf::new());
 
 pub fn api() -> &'static str {
@@ -33,60 +32,23 @@ pub fn api() -> &'static str {
 pub fn home() -> PathBuf {
     std::env::var_os("LOCALAPPDATA").map(PathBuf::from).unwrap_or_default().join("Arcticfox")
 }
-fn kept(dir: &Path) -> Value {
-    std::fs::read(dir.join("account.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default()
+fn ours(t: &str) -> bool { t.len() == 36 && t.starts_with("anon") && t.bytes().all(|c| c.is_ascii_alphanumeric()) }
+/// A random token of this install: no account, and nothing taken from the PC.
+/// The server counts requests by it and can bar it.
+fn kept_token(dir: &Path) -> String {
+    let file = dir.join("account.json");
+    let kept: Value = std::fs::read(&file).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default();
+    if let Some(t) = kept["anon"].as_str().filter(|t| ours(t)) { return t.into(); }
+    let t = format!("anon{}", crate::usage::random());
+    // The file is replaced, so that what an earlier sign-in left in it goes.
+    if std::fs::create_dir_all(dir).is_ok() { let _ = write_safe(&file, &json!({"anon": t}).to_string()); }
+    t
 }
-fn keep(dir: &Path, v: &Value) -> std::io::Result<()> {
-    std::fs::create_dir_all(dir)?;
-    write_safe(&dir.join("account.json"), &v.to_string())
-}
-fn session_of(t: &str) -> Option<Session> {
-    let v: Value = serde_json::from_str(t).ok()?;
-    let (token, email) = (v["token"].as_str()?, v["email"].as_str()?);
-    let good = (16..=128).contains(&token.len()) && token.bytes().all(|c| c.is_ascii_alphanumeric()) && email.len() <= 254 && !email.chars().any(char::is_control);
-    good.then(|| Session { token: token.into(), email: email.into() })
-}
-fn load(dir: &Path) -> Option<Session> {
-    session_of(&crate::secret::open(kept(dir)["session"].as_str()?))
-}
-fn put(dir: &Path, s: Option<&Session>) -> std::io::Result<()> {
-    let mut v = kept(dir);
-    if !v.is_object() { v = json!({}); }
-    v["session"] = json!(s.map_or(String::new(), |s| crate::secret::seal(&json!({"token": s.token, "email": s.email}).to_string())));
-    keep(dir, &v)
-}
-pub fn device() -> String {
-    let mut v = kept(&home());
-    if let Some(d) = v["device"].as_str().filter(|d| d.len() == 32 && d.bytes().all(|c| c.is_ascii_hexdigit())) { return d.into(); }
-    if !v.is_object() { v = json!({}); }
-    let d = crate::usage::random();
-    v["device"] = json!(d);
-    let _ = keep(&home(), &v);
-    d
-}
-pub fn session() -> Option<Session> { NOW.lock().unwrap().clone() }
-pub fn saved() -> bool {
-    *NOW.lock().unwrap() = load(&home());
-    session().is_some()
-}
-pub fn on_disk() -> bool { session().is_some() && load(&home()) == session() }
-pub fn enter(message: &str) -> bool {
-    let Some(s) = session_of(message) else { return false };
-    let _ = put(&home(), Some(&s));
-    *NOW.lock().unwrap() = Some(s);
-    true
-}
-fn drop_token(dir: &Path, now: &Mutex<Option<Session>>, token: &str) {
-    let other = load(dir).filter(|s| s.token != token);
-    if other.is_none() { let _ = put(dir, None); }
-    let mut now = now.lock().unwrap();
-    if now.as_ref().is_some_and(|s| s.token == token) { *now = other; }
-}
-pub fn leave() {
-    let Some(s) = session() else { return };
-    drop_token(&home(), &NOW, &s.token);
-    *NOW.lock().unwrap() = None;
-    std::thread::spawn(move || { let _ = call("/v1/logout", &s.token, Some(""), WAIT); });
+/// None while the program only plays or measures: then nothing goes to the server.
+pub fn token() -> Option<String> {
+    static T: OnceLock<String> = OnceLock::new();
+    if ["AF_PLAY", "AF_METER"].iter().any(|v| std::env::var_os(v).is_some()) { return None; }
+    Some(T.get_or_init(|| kept_token(&home())).clone())
 }
 
 fn agent() -> &'static ureq::Agent {
@@ -99,8 +61,8 @@ fn agent() -> &'static ureq::Agent {
         ureq::Agent::config_builder().tls_config(tls).https_only(!cfg!(debug_assertions)).max_redirects(0).http_status_as_error(false).timeout_connect(Some(WAIT)).build().into()
     })
 }
-fn refused(code: u16, body: &str) -> bool {
-    code == 401 && serde_json::from_str::<Value>(body).is_ok_and(|v| v["error"] == "token")
+fn blocked(code: u16, body: &str) -> bool {
+    code == 403 && serde_json::from_str::<Value>(body).is_ok_and(|v| v["error"] == "blocked")
 }
 pub fn call(path: &str, token: &str, body: Option<&str>, most: Duration) -> Result<ureq::http::Response<ureq::Body>, No> {
     let (url, who) = (format!("{}{path}", api()), format!("Bearer {token}"));
@@ -112,9 +74,7 @@ pub fn call(path: &str, token: &str, body: Option<&str>, most: Duration) -> Resu
     let code = r.status().as_u16();
     if r.status().is_success() { return Ok(r); }
     let t = r.body_mut().with_config().limit(4096).read_to_string().unwrap_or_default();
-    if !refused(code, &t) { return Err(No::Status(code)); }
-    drop_token(&home(), &NOW, token);
-    Err(No::Token)
+    Err(if blocked(code, &t) { No::Blocked } else { No::Status(code) })
 }
 
 #[derive(Clone, PartialEq, Debug)]
@@ -136,7 +96,7 @@ fn items(v: &Value) -> Vec<Item> {
 }
 fn wanted(mut v: Vec<Item>, own: &Path, most: u64) -> Vec<Item> {
     v.retain(|f| std::fs::metadata(f.path(own)).map_or(0, |m| m.len()) <= 64);
-    v.sort_by(|a, b| (a.kind == 2).cmp(&(b.kind == 2)).then_with(|| b.day().cmp(a.day())).then(a.kind.cmp(&b.kind)).then_with(|| a.name.cmp(&b.name)));
+    v.sort_by(|a, b| b.day().cmp(a.day()).then(a.kind.cmp(&b.kind)).then_with(|| a.name.cmp(&b.name)));
     let mut sum = 0u64;
     v.into_iter().take_while(|f| { sum = sum.saturating_add(f.bytes); sum <= most }).collect()
 }
@@ -174,31 +134,32 @@ fn store(r: &mut dyn Read, to: &Path, size: Option<u64>, modified: u64, go: &dyn
     drop(f);
     r.and_then(|_| std::fs::rename(&part, to)).inspect_err(|_| { let _ = std::fs::remove_file(&part); })
 }
-fn round(s: &Session, tx: &Sender<Got>) -> Result<(), No> {
+fn round(token: &str, tx: &Sender<Got>) -> Result<(), No> {
     let mut last = Instant::now();
     let mut ask = |path: &str, most: Duration| {
         std::thread::sleep(PAUSE.saturating_sub(last.elapsed()));
         last = Instant::now();
-        call(path, &s.token, None, most)
+        call(path, token, None, most)
     };
-    ask("/v1/me", WAIT)?;
     let t = match ask("/v1/data", WAIT) {
         Ok(mut r) => r.body_mut().with_config().limit(16 << 20).read_to_string().map_err(|_| No::Net)?,
-        Err(No::Status(403)) => return Ok(()),
+        // A server that gives no data, or does not know these tokens.
+        Err(No::Status(401 | 403 | 404)) => return Ok(()),
         Err(e) => return Err(e),
     };
     let all = items(&serde_json::from_str(&t).unwrap_or_default());
     if all.is_empty() { return Ok(()); }
     let own = DIR.lock().unwrap().clone();
-    let (dir, list) = (lent(&own), wanted(all, &own, MOST));
+    let (dir, list) = (lent(&own), wanted(all, &own, KEEP));
     prune(&dir, &list);
-    let still = || session().as_ref() == Some(s) && *DIR.lock().unwrap() == own;
+    let still = || *DIR.lock().unwrap() == own;
     let mut end = Ok(());
     for f in list {
         let to = f.path(&dir);
         if !due(&f, std::fs::metadata(&to).and_then(|m| m.modified()).ok().map(millis), millis(SystemTime::now())) { continue; }
         if !still() { return Ok(()); }
-        match ask(&format!("/v1/data/{}/{}", KINDS[f.kind].0, f.name), Duration::from_secs(120 + f.bytes / 50_000)) {
+        // The version is in the address, so a cache on the way may keep the answer for good.
+        match ask(&format!("/v1/data/{}/{}?v={}", KINDS[f.kind].0, f.name, f.modified), Duration::from_secs(120 + f.bytes / 50_000)) {
             Ok(mut r) => {
                 let size = r.headers().get("content-length").and_then(|n| n.to_str().ok()?.parse().ok());
                 let done = store(&mut r.body_mut().with_config().limit(MOST).reader(), &to, size, f.modified, &still);
@@ -211,14 +172,13 @@ fn round(s: &Session, tx: &Sender<Got>) -> Result<(), No> {
     end
 }
 pub fn folder(dir: &Path) { *DIR.lock().unwrap() = dir.into(); }
-pub fn start(dir: &Path) -> Receiver<Got> {
+pub fn start(token: String, dir: &Path) -> Receiver<Got> {
     folder(dir);
     let (tx, rx) = channel();
-    let _ = std::thread::Builder::new().name("account".into()).spawn(move || while let Some(s) = session() {
-        let r = round(&s, &tx);
-        let (from, wait) = (Instant::now(), match r { Ok(()) => ROUND, Err(No::Token) => Duration::ZERO, Err(_) => AGAIN });
-        if r == Err(No::Token) && session().is_none() { let _ = tx.send(Got::Out); }
-        while from.elapsed() < wait && session().as_ref() == Some(&s) { std::thread::sleep(Duration::from_millis(500)); }
+    let _ = std::thread::Builder::new().name("account".into()).spawn(move || loop {
+        let r = round(&token, &tx);
+        if r == Err(No::Blocked) { let _ = tx.send(Got::Blocked); break; }
+        std::thread::sleep(if r.is_ok() { ROUND } else { AGAIN });
     });
     rx
 }
@@ -227,7 +187,7 @@ impl crate::App {
     pub fn follow_account(&mut self) {
         while let Some(g) = self.account.as_ref().and_then(|a| a.try_recv().ok()) {
             match g {
-                Got::Out => self.say("The sign-in of this PC is no longer valid. The program asks to sign in at its next start"),
+                Got::Blocked => self.say("The Arcticfox server gives this PC no more data"),
                 Got::File(kind, name) => {
                     self.note(format!("{} | {name}", af_core::store::LENT));
                     let from = crate::data::now();
@@ -240,12 +200,6 @@ impl crate::App {
                 }
             }
         }
-    }
-    pub fn sign_out(&mut self) {
-        self.account = None;
-        leave();
-        self.watch_usage(crate::data::now());
-        self.say("Signed out. The program asks to sign in at its next start");
     }
 }
 fn lent_day(name: &str) -> Option<i64> {
@@ -265,21 +219,13 @@ mod tests {
         d
     }
     #[test]
-    fn a_token_is_kept_sealed_and_only_its_own_refusal_clears_it() {
+    fn a_pc_makes_its_token_once_and_an_old_sign_in_goes() {
         let d = dir("token");
-        let s = |t: &str| Session { token: t.repeat(16), email: "a@b.co".into() };
-        put(&d, Some(&s("ab"))).unwrap();
-        let t = std::fs::read_to_string(d.join("account.json")).unwrap();
-        assert!(!t.contains("abab") && !t.contains("a@b.co"));
-        assert_eq!(load(&d), Some(s("ab")));
-        let now = Mutex::new(Some(s("cd")));
-        drop_token(&d, &now, &s("cd").token);
-        assert_eq!((load(&d), now.lock().unwrap().clone()), (Some(s("ab")), Some(s("ab"))));
-        drop_token(&d, &now, &s("ab").token);
-        assert_eq!((load(&d), now.lock().unwrap().clone()), (None, None));
-        let r = |c, t: &str| refused(c, t);
-        assert!(r(401, r#"{"error":"token"}"#) && !r(401, r#"{"error":"credentials"}"#) && !r(401, "<html>") && !r(403, r#"{"error":"token"}"#) && !r(502, ""));
-        for bad in ["", "{}", r#"{"token":"short","email":"a@b.co"}"#, r#"{"token":"aaaaaaaaaaaaaaaa\r\nX: b","email":"a@b.co"}"#] { assert_eq!(session_of(bad), None); }
+        std::fs::write(d.join("account.json"), r#"{"session":"sealed","device":"0123"}"#).unwrap();
+        let one = kept_token(&d);
+        assert!(ours(&one) && kept_token(&d) == one);
+        assert_eq!(std::fs::read_to_string(d.join("account.json")).unwrap(), json!({"anon": one}).to_string());
+        assert!(blocked(403, r#"{"error":"blocked"}"#) && !blocked(403, r#"{"error":"data"}"#) && !blocked(401, "<html>"));
         std::fs::remove_dir_all(d).unwrap();
     }
     #[test]
@@ -288,10 +234,10 @@ mod tests {
         std::fs::create_dir_all(d.join("MarketDepth")).unwrap();
         std::fs::write(d.join("MarketDepth/OWN.2026-12-29.afm"), [0; 100]).unwrap();
         let f = |kind: &str, name: &str, bytes: u64| json!({"kind": kind, "name": name, "bytes": bytes, "modified": 5});
-        let v = items(&json!({"files": [f("trades", "ES.aft", 1), f("depth", "ES.2026-12-28.afm", 10), f("depth", "OWN.2026-12-29.afm", 10), f("depth", "ES.2026-12-29.afm", 10), f("options", "chain-ES-2026-12-29.txt.zst", 1),
-            f("depth", "../x.afm", 1), f("depth", "C:x.afm", 1), f("depth", "a\\b.afm", 1), f("depth", "x.exe", 1), f("secret", "x.afm", 1), f("depth", ".afm", 1)]}));
+        let v = items(&json!({"files": [f("depth", "ES.2026-12-28.afm", 10), f("depth", "OWN.2026-12-29.afm", 10), f("depth", "ES.2026-12-29.afm", 10), f("options", "chain-ES-2026-12-29.txt.zst", 1),
+            f("trades", "ES.2026-12-29.aft", 1), f("depth", "../x.afm", 1), f("depth", "C:x.afm", 1), f("depth", "a\\b.afm", 1), f("depth", "x.exe", 1), f("secret", "x.afm", 1), f("depth", ".afm", 1)]}));
         let names = |m| wanted(v.clone(), &d, m).into_iter().map(|f| f.name).collect::<Vec<_>>();
-        assert_eq!(names(100), ["chain-ES-2026-12-29.txt.zst", "ES.2026-12-29.afm", "ES.2026-12-28.afm", "ES.aft"]);
+        assert_eq!(names(100), ["chain-ES-2026-12-29.txt.zst", "ES.2026-12-29.afm", "ES.2026-12-28.afm"]);
         assert_eq!(names(12), ["chain-ES-2026-12-29.txt.zst", "ES.2026-12-29.afm"]);
         std::fs::remove_dir_all(d).unwrap();
     }

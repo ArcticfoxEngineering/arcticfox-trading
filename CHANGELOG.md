@@ -3,6 +3,14 @@
 Versioning: SemVer `MAJOR.MINOR.PATCH` (PATCH = bug fixes only). Build metadata `+b<commit count>.<git8>` is shown by `arcticfox --version`.
 The study ABI has its own version (`af_abi_version`, `(major<<16)|minor`); a plugin loads when the major matches and its minor is not newer than the host.
 
+## 0.3.1 (2026-12-30)
+
+- No account is needed: the program opens at once. The sign-in page at start and File > Sign Out are gone.
+- Past market depth and options of the Arcticfox server are free for everyone. Trade recordings are not handed out. A PC fetches the newest files, at most 1 GB.
+- The program makes a random token for itself, taken from nothing on the PC. The server counts requests by it and can bar it. The name of the PC is not sent any more.
+- Your Rithmic login is kept on your PC only. It goes to Rithmic when you connect and never to the Arcticfox server.
+- Usage data is sent with that random token. A notice says all of this once.
+
 ## 0.3.0 (2026-12-29)
 
 - Market Heatmap: scrolling to the left loads earlier recorded hours, up to 120 hours back or until about 7 million changes of the order book are loaded.
