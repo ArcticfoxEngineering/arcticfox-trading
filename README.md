@@ -164,7 +164,7 @@ Options exposure uses CME options through Rithmic, options of crypto exchanges, 
 
 ## Your data
 
-The app needs no account. It makes a random token for itself, taken from nothing on your PC, and uses it to fetch past market depth and options from the Arcticfox server, free of charge. The server counts requests by that token and can bar it. Recordings of single trades are not handed out. The server side of the free data is still being switched on; until then none arrives.
+The app needs no account. It makes a random token for itself, taken from nothing on your PC, and uses it to fetch past market depth and options from the Arcticfox server, free of charge. The server counts requests by that token and can bar it. Recordings of single trades are not handed out. Only days that are over (UTC) are handed out.
 
 Your Rithmic login is kept on your PC only, with the password encrypted for your Windows account. It goes to Rithmic when you connect and never to the Arcticfox server.
 
