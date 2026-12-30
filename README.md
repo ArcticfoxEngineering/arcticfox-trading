@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/version-dark.svg"><img src="docs/images/badges/version-light.svg" alt="Version 0.4.0 beta" height="32"></picture></a>
+  <a href="../../releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/version-dark.svg"><img src="docs/images/badges/version-light.svg" alt="Version 0.4.1 beta" height="32"></picture></a>
   <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/windows-dark.svg"><img src="docs/images/badges/windows-light.svg" alt="Windows 10 and 11, 64-bit" height="32"></picture></a>
   <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/license-dark.svg"><img src="docs/images/badges/license-light.svg" alt="License: Apache-2.0" height="32"></picture></a>
   <a href="#current-limits"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/orders-dark.svg"><img src="docs/images/badges/orders-light.svg" alt="Orders are simulated" height="32"></picture></a>
@@ -25,7 +25,7 @@
 </p>
 
 > [!IMPORTANT]
-> Version 0.4.0 is a beta. Orders are simulated on your own computer, and the app sends no order to any broker or exchange.
+> Version 0.4.1 is a beta. Orders are simulated on your own computer, and the app sends no order to any broker or exchange.
 
 ![The order book heatmap with trades drawn on top](docs/images/heatmap.gif)
 
@@ -137,11 +137,11 @@ The Terminal is a second window. You type a short command and it answers with ma
 
 You need 64-bit Windows 10 or later.
 
-1. Download `ArcticfoxTrading-Setup-0.4.0.exe` from [Releases](../../releases).
+1. Download `ArcticfoxTrading-Setup-0.4.1.exe` from [Releases](../../releases).
 2. Check the file. It isn't signed yet, so Windows may show a warning when you open it. Run this in PowerShell and compare the result with the SHA-256 on the release page:
 
    ```powershell
-   Get-FileHash .\ArcticfoxTrading-Setup-0.4.0.exe
+   Get-FileHash .\ArcticfoxTrading-Setup-0.4.1.exe
    ```
 
 3. Install and start the app; it needs no account. Then open **Global Settings > Data/Trade Service Settings** and choose a data source.
@@ -169,6 +169,8 @@ The app needs no account. It makes a random token for itself, taken from nothing
 Your Rithmic login is kept on your PC only, with the password encrypted for your Windows account. It goes to Rithmic when you connect and never to the Arcticfox server.
 
 Usage data is sent automatically, with no switch for it, to the Arcticfox server, and to a server of your own if you set its address and certificate fingerprint. It holds a random number of the install, version, country, hours of use, functions, indicators, chart types, symbols, kind of feed and your rating, and goes with the random token. Names, logins, passwords, trading accounts, orders, file paths and text of scripts are not in it. A notice says so once, and General Settings > Usage Data shows it at any time. If you answered No in an earlier version, nothing is sent.
+
+The app asks GitHub for new versions at its start and every few hours. It installs one only after you choose **Update Now**, and only if the setup carries the signature of Arcticfox. **Help > Check for Updates** looks at once. Versions up to 0.4.0 have no updater: install 0.4.1 by hand once.
 
 ## Build from source
 

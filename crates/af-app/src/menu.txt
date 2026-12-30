@@ -859,4 +859,5 @@
 1|&Getting Started (Handbook)||32837
 1|&What's New||32824
 1|---||0
+1|Check for &Updates||59063
 1|&About||32827

@@ -26,6 +26,8 @@ pub enum Dlg {
     Grid(Box<Grid>),
     Find(Find),
     Message(String, String),
+    /// A new version: offered, or downloaded to the given file.
+    Update(Box<crate::update::Offer>, Option<std::path::PathBuf>),
     Prompt(Prompt),
     Log(String),
     Values(u32),
@@ -161,6 +163,7 @@ impl Dlg {
             Dlg::Find(f) => if f.join { "Multibook Customizer" } else if f.insert != 0 { "Find Symbol and Insert" } else { ["Find Symbol", "New/Open Historical Chart", "Open Trading DOM", "Open Market Heatmap", "New/Open Intraday Chart"][f.how.min(4)] }.into(),
             Dlg::Line(_) | Dlg::Pad(_) => String::new(),
             Dlg::Message(t, _) => t.clone(),
+            Dlg::Update(_, p) => if p.is_some() { "Update Ready" } else { "Update Available" }.into(),
             Dlg::Prompt(p) => p.title.into(),
             Dlg::Log(_) => "Message Log".into(),
             Dlg::Values(k) => format!("{} - Chart Values", c(k)),
@@ -207,6 +210,7 @@ impl Dlg {
             Dlg::Grid(g) => g.size(),
             Dlg::Find(f) => (1000, if f.join { 680 } else { 560 }),
             Dlg::Message(_, t) => (560, (if t.contains(NOTICES) { 182 } else { 150 } + 19 * t.lines().map(|l| 1 + l.chars().count() as i32 / 78).sum::<i32>()).clamp(180, 620)),
+            Dlg::Update(o, p) => (560, if p.is_some() { 300 } else { (170 + 19 * o.notes.lines().map(|l| 1 + l.chars().count() as i32 / 78).sum::<i32>()).clamp(240, 620) }),
             Dlg::Prompt(_) | Dlg::GotoChart(_) => (420, 130),
             Dlg::Line(_) | Dlg::Pad(_) => (900, 660),
             Dlg::Scale(_) => (460, 400),
@@ -369,6 +373,7 @@ impl App {
             Dlg::Line(l) => l.run(u, self),
             Dlg::Pad(p) => p.run(u, self),
             Dlg::Message(_, t) => message(u, t),
+            Dlg::Update(o, p) => update(u, self, o, p.as_deref()),
             Dlg::Prompt(p) => p.run(u, self),
             Dlg::Editor(e) => e.run(u, self),
             Dlg::Adjust(a) => a.run(u, self),
@@ -484,6 +489,32 @@ fn message(u: &mut Ui, t: &str) -> bool {
     u.c.set_clip(old);
     match foot(u, b, &["OK", "Copy"]) { Some(1) => sys::clip_text(u.w, t), Some(_) => return false, None => {} }
     !u.key(13)
+}
+
+fn update(u: &mut Ui, a: &mut App, o: &crate::update::Offer, ready: Option<&std::path::Path>) -> bool {
+    let mut r = inside(u);
+    let b = r.bottom(u.px(32));
+    r.bottom(u.px(10));
+    let text = match ready {
+        None => format!("Version {} is ready to download. You have {}.\n\nWhat changes:\n{}", o.version, env!("CARGO_PKG_VERSION"), o.notes),
+        Some(_) => {
+            let open: Vec<&str> = (0..a.books.len()).filter(|k| a.changed(*k)).map(|k| a.books[k].name.as_str()).chain(a.dlgs.values().filter_map(|d| d.0.unsaved())).collect();
+            let unsaved = if open.is_empty() { "Nothing is unsaved.".to_string() } else { format!("Not saved yet:\n{}", open.join("\n")) };
+            format!("Version {} is downloaded. Save your chartbooks now.\n\n{unsaved}\n\nSave and Restart saves them, installs the update and opens Arcticfox again.", o.version)
+        }
+    };
+    let (f, c) = (u.font(), u.t.text);
+    let id = u.id("text");
+    let h = u.c.wrapped(rect(r.x, -100_000, r.w - u.px(14), 0), &text, f, c);
+    let y = u.scroll(id, r, h);
+    let old = u.c.clip(r);
+    u.c.wrapped(rect(r.x, r.y - y, r.w - u.px(14), h), &text, f, c);
+    u.c.set_clip(old);
+    let hit = foot(u, b, if ready.is_some() { &["Save and Restart", "Later"] } else { &["Update Now", "Ask me later"] });
+    if hit == Some(0) {
+        match ready { Some(p) => a.update_restart(p.into()), None => a.update_get(o.clone()) }
+    }
+    hit.is_none()
 }
 
 pub struct Prompt {

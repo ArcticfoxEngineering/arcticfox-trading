@@ -987,6 +987,11 @@ pub fn note(w: Hwnd, title: &str, text: &str) {
     let (t, m) = (wide(title), wide(text));
     later(move || { unsafe { MessageBoxW(h(w), m.as_ptr(), t.as_ptr(), MB_OK | MB_ICONINFORMATION) }; });
 }
+/// A message that waits, for when no window of the program is left.
+pub fn alert(title: &str, text: &str) {
+    let (t, m) = (wide(title), wide(text));
+    unsafe { MessageBoxW(null_mut(), m.as_ptr(), t.as_ptr(), MB_OK | MB_ICONERROR) };
+}
 pub fn local_time() -> [u16; 7] {
     unsafe {
         let mut s: SYSTEMTIME = std::mem::zeroed();

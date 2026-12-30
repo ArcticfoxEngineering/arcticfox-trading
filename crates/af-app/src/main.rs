@@ -58,6 +58,7 @@ mod atlas;
 mod watch;
 mod web;
 mod tools;
+mod update;
 mod usage;
 mod trade;
 
@@ -203,6 +204,7 @@ pub struct App {
     looked: i64,
     pub usage: [usage::Usage; 2],
     pub account: Option<std::sync::mpsc::Receiver<account::Got>>,
+    pub updates: update::Updates,
     reload: HashMap<String, Nanos>,
 }
 
@@ -242,7 +244,7 @@ fn main() {
     let mdi = sys::create(Kind::Child, "", rect(0, 0, 100, 100), main);
     let mut a = App {
         data: Data::new(std::path::Path::new(&set.data_dir)), root, home, _lock: None, main, mdi, mem: Mem::default(), beside: None, hint: None, lib, trade: Trade::default(), other: Trade::replays(), replaying: false, kept: (0, false), chains: gex::Chains::new(std::path::Path::new(&set.data_dir).join("Options")), charts: HashMap::new(), books: vec![], cur: 0, dlgs: HashMap::new(), log: vec![], log_on: true,
-        alerts: vec![], tool: String::new(), mode: Mode::Pointer, keys: HashMap::new(), key: 0, looked: 0, usage: Default::default(), account: None, status: String::new(), menu: 0, want: false, retry: 0, credit: (false, 0), autosaved: data::now(), scan: None, go: None, flash: 0, slow: 0, ctx_at: None, quitting: false, merge_from: None, side_off: false, shown_menu: true, lead_menu: false, solo: false, stage: Default::default(), lane: (1, None), lone: false, track: Default::default(), journal: Default::default(), wires: Default::default(), atlas: Default::default(), watch: Default::default(), events: Default::default(), haze: Default::default(), pulls: None, carried: None, max_menu: false, held: None, on_top: Default::default(), outs: HashMap::new(), only: None, top: false, low: false, pending: Default::default(), doubt: None, second: None, tests: vec![], freed: false, reports: vec![], sheet_on: 0, sheet_from: None, group: None, doomed: String::new(), updated: Default::default(), reload: HashMap::new(), set,
+        alerts: vec![], tool: String::new(), mode: Mode::Pointer, keys: HashMap::new(), key: 0, looked: 0, usage: Default::default(), account: None, updates: Default::default(), status: String::new(), menu: 0, want: false, retry: 0, credit: (false, 0), autosaved: data::now(), scan: None, go: None, flash: 0, slow: 0, ctx_at: None, quitting: false, merge_from: None, side_off: false, shown_menu: true, lead_menu: false, solo: false, stage: Default::default(), lane: (1, None), lone: false, track: Default::default(), journal: Default::default(), wires: Default::default(), atlas: Default::default(), watch: Default::default(), events: Default::default(), haze: Default::default(), pulls: None, carried: None, max_menu: false, held: None, on_top: Default::default(), outs: HashMap::new(), only: None, top: false, low: false, pending: Default::default(), doubt: None, second: None, tests: vec![], freed: false, reports: vec![], sheet_on: 0, sheet_from: None, group: None, doomed: String::new(), updated: Default::default(), reload: HashMap::new(), set,
     };
     if let Some(f) = &mut lock { use std::io::Write; let _ = f.set_len(0).and_then(|_| write!(f, "{main}")); }
     a._lock = lock;
@@ -847,7 +849,7 @@ impl App {
         if self.retry > 0 && t > self.retry && self.want && self.data.conn.is_none() && !self.data.busy() { self.retry = t + 30_000_000_000; self.connect(); }
         for d in std::mem::take(&mut n.done) { self.on_done(d); }
         self.reloads(t);
-        if (t - self.looked).abs() >= 1_000_000_000 { self.looked = t; self.spare(t); self.follow_account(); self.reach_back(t); self.watch_usage(t); }
+        if (t - self.looked).abs() >= 1_000_000_000 { self.looked = t; self.spare(t); self.follow_account(); self.follow_update(t); self.reach_back(t); self.watch_usage(t); }
         play::part("files", &mut lap);
         let odd: Vec<(u32, f64)> = self.charts.values().filter(|c| c.loaded && c.replay.is_none()).filter_map(|c| self.data.hubs.get(&c.set.symbol).map(|h| (c.key, h.tick, c.set.tick))).filter(|x| (x.1 / x.2 - 1.0).abs() > 1e-9).map(|x| (x.0, x.1)).collect();
         for (k, tick) in odd { self.charts.get_mut(&k).unwrap().set.tick = tick; self.load(k); }

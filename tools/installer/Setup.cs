@@ -21,8 +21,10 @@ static class Setup
     [STAThread]
     static int Main(string[] args)
     {
-        bool silent = false, uninstall = false;
+        bool silent = false, uninstall = false, update = false;
         string dir = null;
+        int pid = 0;
+        var pass = new List<string>();
         try
         {
             foreach (string a in args)
@@ -30,6 +32,10 @@ static class Setup
                 if (a.Equals("/S", StringComparison.OrdinalIgnoreCase)) silent = true;
                 else if (a.Equals("/uninstall", StringComparison.OrdinalIgnoreCase)) uninstall = true;
                 else if (a.StartsWith("/D=", StringComparison.OrdinalIgnoreCase)) dir = a.Substring(3);
+                // The program's updater passes these. Installed versions depend on them: do not change.
+                else if (a.Equals("/update", StringComparison.OrdinalIgnoreCase)) update = true;
+                else if (a.StartsWith("/pid=")) int.TryParse(a.Substring(5), out pid);
+                else if (a.StartsWith("/arg=")) pass.Add("\"" + a.Substring(5).Replace("\"", "") + "\"");
                 else { silent = true; throw new Exception("Unknown option: " + a + ". Use /S and /D=folder."); }
             }
             Application.EnableVisualStyles();
@@ -39,7 +45,7 @@ static class Setup
                 return 0;
             }
             if (silent) { Install(Root(dir ?? DefaultDir), null); return 0; }
-            Application.Run(new Window(dir ?? DefaultDir));
+            Application.Run(new Window(dir ?? DefaultDir, update, pid, string.Join(" ", pass.ToArray())));
             return 0;
         }
         catch (Exception e)
@@ -78,7 +84,8 @@ static class Setup
         }
     }
 
-    static void Install(string root, Action<int> progress)
+    // update: the shortcuts stay as they are, and the entry in "Apps" is changed only if it names this folder.
+    static void Install(string root, Action<int> progress, bool update = false)
     {
         using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream("package.zip"))
         using (ZipArchive zip = new ZipArchive(s, ZipArchiveMode.Read))
@@ -128,7 +135,7 @@ static class Setup
             }
 
             string exe = Path.Combine(root, Exe);
-            foreach (string link in Links())
+            foreach (string link in update ? new string[0] : Links())
             {
                 dynamic l = Shortcut(link);
                 l.TargetPath = exe;
@@ -136,6 +143,7 @@ static class Setup
                 l.Description = App;
                 l.Save();
             }
+            if (!update || Registered(root))
             using (RegistryKey k = Registry.CurrentUser.CreateSubKey(RegKey))
             {
                 string un = "\"" + Path.Combine(root, Uninstaller) + "\" /uninstall";
@@ -151,6 +159,20 @@ static class Setup
                 k.SetValue("NoRepair", 1, RegistryValueKind.DWord);
             }
         }
+    }
+
+    static bool Registered(string root)
+    {
+        using (RegistryKey k = Registry.CurrentUser.OpenSubKey(RegKey))
+            return k != null && root.Equals(k.GetValue("InstallLocation") as string, StringComparison.OrdinalIgnoreCase);
+    }
+
+    static void WaitFor(int pid)
+    {
+        Process p;
+        try { p = Process.GetProcessById(pid); }
+        catch (ArgumentException) { return; }
+        if (!p.WaitForExit(120000)) throw new Exception(App + " did not close.");
     }
 
     static string[] Links()
@@ -227,7 +249,7 @@ static class Setup
         readonly BackgroundWorker work = new BackgroundWorker();
         string root;
 
-        public Window(string dir)
+        public Window(string dir, bool update, int pid, string pass)
         {
             Text = App + " Setup";
             Font = SystemFonts.MessageBoxFont;
@@ -266,11 +288,18 @@ static class Setup
             };
             go.Click += delegate { if (go.Text == "Finish") Done(); else Begin(); };
             work.WorkerReportsProgress = true;
-            work.DoWork += delegate { Install(root, work.ReportProgress); };
+            work.DoWork += delegate { if (pid > 0) WaitFor(pid); Install(root, work.ReportProgress, update); };
             work.ProgressChanged += delegate(object s, ProgressChangedEventArgs e) { bar.Value = e.ProgressPercentage; };
             work.RunWorkerCompleted += delegate(object s, RunWorkerCompletedEventArgs e)
             {
                 go.Enabled = true;
+                if (update)
+                {
+                    if (e.Error != null && MessageBox.Show(this, "The update failed.\n\n" + e.Error.Message, Text, MessageBoxButtons.RetryCancel, MessageBoxIcon.Error) == DialogResult.Retry) { Begin(); return; }
+                    Open(pass);
+                    Close();
+                    return;
+                }
                 if (e.Error != null)
                 {
                     status.Text = "Not installed.";
@@ -282,6 +311,7 @@ static class Setup
                 start.Visible = true;
                 go.Text = "Finish";
             };
+            if (update) { folder.Enabled = browse.Enabled = go.Enabled = false; Shown += delegate { Begin(); }; }
             FormClosing += delegate(object s, FormClosingEventArgs e) { e.Cancel = work.IsBusy; };
         }
 
@@ -297,12 +327,14 @@ static class Setup
 
         void Done()
         {
-            if (start.Checked)
-            {
-                try { Process.Start(new ProcessStartInfo(Path.Combine(root, Exe)) { WorkingDirectory = root, UseShellExecute = false }); }
-                catch (Exception e) { MessageBox.Show(this, "Could not start: " + e.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            }
+            if (start.Checked) Open("");
             Close();
+        }
+
+        void Open(string args)
+        {
+            try { Process.Start(new ProcessStartInfo(Path.Combine(root, Exe), args) { WorkingDirectory = root, UseShellExecute = false }); }
+            catch (Exception e) { MessageBox.Show(this, "Could not start: " + e.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error); }
         }
     }
 }

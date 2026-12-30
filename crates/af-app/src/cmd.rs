@@ -622,6 +622,8 @@ impl App {
     }
     pub fn leave(&mut self, save: Option<bool>) {
         self.quitting = false;
+        // Taken at once: whatever stops the saving also stops the restart.
+        let setup = self.updates.restart.take();
         let Some(save) = save else { return };
         if save {
             for w in self.dlgs.iter().filter(|d| d.1 .0.unsaved().is_some()).map(|d| *d.0).collect::<Vec<_>>() { if !self.save_dlg(w) { return; } }
@@ -633,6 +635,7 @@ impl App {
         sys::destroy(self.main);
         self.data.wait();
         for u in &mut self.usage { u.wait(); }
+        if let Some(Err(e)) = setup.map(|s| crate::update::run(&s)) { sys::alert("Arcticfox Trading", &format!("The update could not be started: {e}")); }
     }
     pub fn end(&mut self) {
         for k in 0..self.books.len() { if self.changed(k) { self.save_book(k, None); } }
@@ -1110,6 +1113,7 @@ impl App {
             22_101..=22_499 => if let Some(q) = self.books.get(self.cur).and_then(|b| b.charts.get(id as usize - 22_101)).copied() { self.charts.get_mut(&q).unwrap().min = false; self.activate(q); },
 
             32837 | 32824 => self.help(id),
+            59063 => self.update_check(true),
             32827 => self.open_dlg(Dlg::Message("About Arcticfox Trading".into(), format!("Arcticfox Trading {}\n\nCharting, market profile and simulated trading.\nOrders are simulated: nothing is sent to a broker.\n\nNot affiliated with or endorsed by Rithmic, Omnesys or Sierra Chart. Trademarks belong to their owners.\n\n{}", env!("CARGO_PKG_VERSION"), crate::dlg::NOTICES))),
             23_000..=23_004 => self.drawing_cmd(id),
             33886..=33895 | 34241 | 34242 | 34762 | 35570 | 35627 | 35628 | 35784 | 35785 | 35997..=35999 => {

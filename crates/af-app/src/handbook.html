@@ -1042,6 +1042,12 @@ ${Cs}
 Versioning: SemVer \`MAJOR.MINOR.PATCH\` (PATCH = bug fixes only). Build metadata \`+b<commit count>.<git8>\` is shown by \`arcticfox --version\`.
 The study ABI has its own version (\`af_abi_version\`, \`(major<<16)|minor\`); a plugin loads when the major matches and its minor is not newer than the host.
 
+## 0.4.1 (2026-12-31)
+
+- The program looks for a new version at its start and every few hours, shows what changes, and offers "Update Now" or "Ask me later". Help > Check for Updates looks at once.
+- "Update Now" downloads the setup from GitHub and checks its signature. "Save and Restart" then saves the chartbooks, installs and opens the program again.
+- Version 0.4.0 and older have no updater: install 0.4.1 by hand once.
+
 ## 0.4.0 (2026-12-30)
 
 - No account is needed: the program opens at once. The sign-in page at start and File > Sign Out are gone.
