@@ -3,7 +3,7 @@
 Versioning: SemVer `MAJOR.MINOR.PATCH` (PATCH = bug fixes only). Build metadata `+b<commit count>.<git8>` is shown by `arcticfox --version`.
 The study ABI has its own version (`af_abi_version`, `(major<<16)|minor`); a plugin loads when the major matches and its minor is not newer than the host.
 
-## 0.3.1 (2026-12-30)
+## 0.4.0 (2026-12-30)
 
 - No account is needed: the program opens at once. The sign-in page at start and File > Sign Out are gone.
 - Past market depth and options of the Arcticfox server are free for everyone. Trade recordings are not handed out. A PC fetches the newest files, at most 1 GB.

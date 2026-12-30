@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/version-dark.svg"><img src="docs/images/badges/version-light.svg" alt="Version 0.3.1 beta" height="32"></picture></a>
+  <a href="../../releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/version-dark.svg"><img src="docs/images/badges/version-light.svg" alt="Version 0.4.0 beta" height="32"></picture></a>
   <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/windows-dark.svg"><img src="docs/images/badges/windows-light.svg" alt="Windows 10 and 11, 64-bit" height="32"></picture></a>
   <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/license-dark.svg"><img src="docs/images/badges/license-light.svg" alt="License: Apache-2.0" height="32"></picture></a>
   <a href="#current-limits"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badges/orders-dark.svg"><img src="docs/images/badges/orders-light.svg" alt="Orders are simulated" height="32"></picture></a>
@@ -25,7 +25,7 @@
 </p>
 
 > [!IMPORTANT]
-> Version 0.3.1 is a beta. Orders are simulated on your own computer, and the app sends no order to any broker or exchange.
+> Version 0.4.0 is a beta. Orders are simulated on your own computer, and the app sends no order to any broker or exchange.
 
 ![The order book heatmap with trades drawn on top](docs/images/heatmap.gif)
 
@@ -137,11 +137,11 @@ The Terminal is a second window. You type a short command and it answers with ma
 
 You need 64-bit Windows 10 or later.
 
-1. Download `ArcticfoxTrading-Setup-0.3.1.exe` from [Releases](../../releases).
+1. Download `ArcticfoxTrading-Setup-0.4.0.exe` from [Releases](../../releases).
 2. Check the file. It isn't signed yet, so Windows may show a warning when you open it. Run this in PowerShell and compare the result with the SHA-256 on the release page:
 
    ```powershell
-   Get-FileHash .\ArcticfoxTrading-Setup-0.3.1.exe
+   Get-FileHash .\ArcticfoxTrading-Setup-0.4.0.exe
    ```
 
 3. Install and start the app; it needs no account. Then open **Global Settings > Data/Trade Service Settings** and choose a data source.

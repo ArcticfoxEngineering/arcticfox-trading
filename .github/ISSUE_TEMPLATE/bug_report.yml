@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: You can see it in the title bar.
-      placeholder: "0.3.1"
+      placeholder: "0.4.0"
     validations:
       required: true
   - type: dropdown
