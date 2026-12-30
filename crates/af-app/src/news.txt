@@ -1,0 +1,21 @@
+in|1|Show News Of Impact|list|1|High;High And Medium;All
+in|2|Currencies (USD,EUR; Empty = All)|text|USD|
+in|3|Dashboard|bool|1|
+in|4|Place Of The Dashboard|list|0|Right Of The Indicator Names;Upper Right;Lower Left;Lower Right
+in|5|Number Of News|num|6|
+in|6|Keep News For Minutes After Their Time|num|10|
+in|7|Forecast And Previous Value|bool|1|
+in|8|Lines At The Time Of The News|bool|1|
+in|9|Lines Of News That Are Over|bool|1|
+in|10|Name And Time At The Line|bool|1|
+in|11|Transparency Of The Dashboard In Percent|num|15|
+in|12|Font Size|num|11|
+in|13|Holidays|bool|1|
+in|14|Card When News Come (Chart In Use)|bool|1|
+in|15|Card Appears Minutes Before|num|5|
+in|16|Card Stays Minutes After The Time|num|2|
+in|17|Announcements On The Card|num|3|
+sg|1|High Impact|Line|Dash|1|ff4d73|
+sg|2|Medium Impact|Line|Dash|1|ffb020|
+sg|3|Low Impact|Line|Dot|1|8a9ab4|
+sg|4|Holiday|Line|Dot|1|8b7cff|

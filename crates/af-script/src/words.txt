@@ -1,0 +1,143 @@
+# Parts of a script
+indicator("Name", place) :: First line of a script. Place: over (on the price bars), below (in a region of its own), behind (under the bars), bars (plots 1 to 4 are open, high, low and close and are drawn as bars), clock (worked out every second, also without trades).
+name = value :: Keeps a value under a name. A name keeps its value from bar to bar until it is given a new one.
+var name = value :: Gives the value before the first bar. Needed when a value goes on from bar to bar: var total = 0, then total += volume.
+name += value :: The same as name = name + value. Also -=, *= and /=.
+name[1] :: Value one bar ago, name[10] ten bars ago. Works with every name and with close, high, volume and the others.
+if a > b { ... } else { ... } :: Runs the lines in the braces only when the condition is true.
+for i = 0 to 9 { ... } :: Runs the lines once for each number. for i = 10 to 0 step -1 counts down. break leaves the loop, continue goes to its next round.
+while a > b { ... } :: Runs the lines as long as the condition is true.
+function name(a, b) { return a + b } :: A function of your own. It can use every other word, and var.
+a ? b : c :: b when a is true, else c.
+and, or, not :: Join conditions. The comparisons are <, <=, >, >=, == and !=.
+// text :: Everything after two strokes is a remark for the reader.
+na :: No value: nothing is drawn. is_na(x) asks for it.
+true, false, pi :: Fixed values. True counts as 1, false as 0.
+
+# Settings of the indicator
+input("Length", 20, min, max) :: A setting the user can change. A whole number, a number with a decimal point, true or false, a colour (#2be3a0 or green), a time (09:30) or a text in quotes decides its kind.
+input("Type", "Fast", "Fast;Slow;Off") :: A choice from a list. Compare it with a text: if type == "Fast" { ... }
+input("Price", close) :: The user picks the price to work with: open, high, low, last, volume and so on.
+input.average("Type", "Exponential") :: The user picks a kind of average for average(x, n, type).
+input.study("Based On") :: The user picks another indicator of the chart and one of its subgraphs; the name then has its values.
+input.chart("Other Chart") :: The user picks a chart; its number is for chart(number, close).
+input.date("From") :: A date, as the number that the word date has.
+
+# Bars
+open, high, low, close :: Prices of the bar.
+volume, trades :: Volume and number of trades of the bar.
+bid_volume, ask_volume, delta :: Volume sold at the bid and bought at the ask, and the difference (ask minus bid).
+hl2, hlc3, ohlc4 :: Averages of the prices of the bar.
+tr :: True range.
+bar_index :: Number of the bar, 0 = the first one loaded.
+bars :: Number of bars in the chart.
+first_bar, last_bar :: True at the first bar, and at the newest one.
+poc :: Price with the most volume inside the bar.
+bar_seconds :: Length of a time bar in seconds, 0 for other bars.
+symbol :: Name of the symbol, as a text.
+tick, point_value :: Smallest price step, and what a move of 1.0 is worth.
+
+# Time
+time :: Time of the day at which the bar opened. Compare it with 09:30.
+hour, minute, second :: Parts of that time.
+date, year, month, month_day, weekday :: Trading day of the bar. weekday: 0 Sunday to 6 Saturday.
+new_day, new_week, new_month :: True at the first bar of the day, week or month.
+session_start, session_end :: Session times of the chart.
+in_time(from, until) :: True between two times: in_time(09:30, 11:00).
+
+# Averages
+sma(x, n) :: Simple moving average.
+ema(x, n) :: Exponential moving average.
+rma(x, n) :: Wilder's moving average.
+wma(x, n) :: Weighted moving average.
+hma(x, n) :: Hull moving average.
+dema(x, n) :: Double exponential moving average.
+tema(x, n) :: Triple exponential moving average.
+vwma(x, n) :: Average weighted by volume.
+vwap() :: Average price of the day weighted by volume.
+average(x, n, type) :: Average whose kind the user picks with input.average.
+linreg(x, n, ahead) :: Value of the straight line through the last n bars, or so many bars ahead.
+slope(x, n) :: How much that line rises with each bar.
+
+# Statistics
+sum(x, n) :: Sum of the last n bars.
+cum(x) :: Sum of all bars so far.
+day_sum(x) :: Sum since the start of the day.
+highest(x, n), lowest(x, n) :: Highest and lowest value of the last n bars.
+highest_bars(x, n), lowest_bars(x, n) :: How many bars ago that was.
+change(x, n) :: Difference to the value n bars ago (1 when left out).
+roc(x, n) :: The same in percent.
+stdev(x, n) :: Standard deviation.
+zscore(x, n) :: Distance from the average in standard deviations.
+median(x, n) :: Middle value.
+percent_rank(x, n) :: How many percent of the last n bars were lower.
+correlation(x, y, n) :: From -1 to 1.
+day_open(), day_high(), day_low() :: Prices of the day so far.
+last_day_high(), last_day_low(), last_day_close() :: Prices of the day before.
+
+# Oscillators
+rsi(x, n) :: Relative strength index.
+macd(x, fast, slow) :: Difference of two exponential averages.
+stoch(n) :: Stochastic: where the close is in the range of the last n bars, 0 to 100.
+cci(x, n) :: Commodity channel index.
+mfi(n) :: Money flow index.
+atr(n) :: Average true range.
+di_plus(n), di_minus(n), adx(n) :: Directional movement and its average.
+
+# Conditions
+crossover(a, b), crossunder(a, b), cross(a, b) :: True when a has come above b at this bar, below it, or either.
+rising(x, n), falling(x, n) :: True when x has gone up or down n bars in a row.
+count(cond, n) :: At how many of the last n bars the condition was true.
+bars_since(cond) :: Bars since the condition was true.
+value_when(cond, x, k) :: x at the bar where the condition was true last; k = 1 the time before.
+pivot_high(x, left, right), pivot_low(x, left, right) :: The value of a turning point that has now been confirmed by the bars to its right, else na. It lies right bars ago.
+is_na(x) :: True when there is no value.
+nz(x, y) :: x, or y (0 when left out) when x has no value.
+
+# Numbers
+abs(x), sign(x), sqrt(x), exp(x), ln(x), log10(x) :: Absolute value, sign, square root, power of e, logarithms.
+sin(x), cos(x), tan(x), asin(x), acos(x), atan(x) :: Angles are in radians.
+floor(x), ceil(x), int(x), round(x, digits) :: Rounding down, up, towards zero, and to a number of digits.
+round_tick(x) :: Rounds to the price step of the symbol.
+min(a, b, ...), max(a, b, ...), avg(a, b, ...) :: Smallest, largest and average of the values given.
+a % b, a ^ b :: Remainder and power.
+
+# Volume inside the bar
+volume_at(price), bid_volume_at(price), ask_volume_at(price) :: Volume of the bar at a price: all, sold at the bid, bought at the ask. A second number is how many bars ago.
+levels() :: Number of prices with volume in the bar.
+level_price(k), level_bid(k), level_ask(k) :: Price and volumes of the k-th of them from below, 0 = the lowest.
+
+# Order book, now
+book_bid_price(k), book_bid_size(k), book_ask_price(k), book_ask_size(k) :: Price and size of the k-th level, 0 = the best.
+book_bids, book_asks :: Size of all bids and all asks.
+last_price, last_size :: The latest trade.
+bid_wall_price, bid_wall_size, ask_wall_price, ask_wall_size :: Largest resting order size during the bar, where the depth was recorded.
+book_balance :: Bids against asks during the bar, from -1 to 1.
+
+# Other indicators and charts
+study(id, subgraph) :: Values of another indicator of this chart: study(2, 1).
+chart(number, close) :: Prices of another chart, matched by time: open, high, low, close, volume, trades, bid_volume or ask_volume.
+chart_study(number, id, subgraph) :: Values of an indicator of another chart.
+
+# Showing something
+plot(value, "Name", color, width) :: Draws the values as a subgraph with settings of its own. More: style = line, bar, point, dash, stair_step, square, arrow_up, arrow_down, triangle_up, diamond, hidden and all the others of the settings, color2 = ..., pattern = dash, dot, auto = slope, zero, bars (colours by itself), shift = bars. A colour that is not fixed colours each bar by itself: color = close > open ? green : red
+hline(70, "Name", color) :: A level.
+mark(cond, price, "Name", color, width) :: A sign at the bars where the condition is true. style = arrow_up, arrow_down, triangle_up, triangle_down, diamond, point, square, star, x.
+fill(a, b, "Name", color, color2) :: Fills the space between two values; color2 where b is above a.
+bar_color(color) :: Colours the price bar; na leaves it as it is.
+background(color) :: Colours the background of the bar; na leaves it as it is.
+label(price, "text", color) :: A text at this bar. More: size = 9, place = above, below or center, gap = lines of text between.
+line(bars1, price1, bars2, price2, color, width) :: A line between two points given as bars ago and price. More: pattern = dash, extend = true.
+box(bars1, price1, bars2, price2, color) :: A filled rectangle. More: transparency = 80.
+status("text", x, y, color) :: A text at a fixed place, in percent from the left and the bottom. More: size = 10.
+text(x, digits), price_text(x), time_text(time) :: Numbers as texts. Texts are joined with +: "RSI " + text(r, 1)
+rgb(r, g, b), mix(a, b, amount) :: A colour from three numbers of 0 to 255, and one between two colours.
+red, green, blue, yellow, orange, purple, cyan, pink, lime, white, gray, black :: Colours. Any other one is written like #ff8800.
+
+# Alerts and orders
+alert(cond, "text", sound) :: Tells once per bar when the condition is true at the newest bar: in the log, and with a sound (1 to 50) when one is given.
+log("text") :: Writes a line to the message log at the newest bar.
+buy(quantity), sell(quantity) :: Sends a simulated order, once per bar, when automatic trading is on for the chart. More: limit = price, stop = price, target = distance, loss = distance. Without a quantity that of the trade window counts.
+close_position(), cancel_orders() :: Closes the position with all its orders, or only takes the orders back.
+position, position_price, open_profit, closed_profit :: The simulated position: below 0 is short.
+order_quantity, working_orders :: Quantity in the trade window, and the number of orders waiting.

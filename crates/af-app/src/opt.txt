@@ -1,0 +1,156 @@
+==|arcticfox.gamma_heatmap|Gamma Heatmap|under
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|30|
+in|6|Strikes Within Percent Of The Price|num|8|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|20|Show|list|0|Total Gamma At Every Price And Time;Gamma Of Each Strike
+in|22|Transparency In Percent|num|45|
+in|23|Columns Ahead Of The Last Bar|num|24|
+in|25|Rows|num|120|
+in|26|Contrast|num|1|
+in|13|Show Totals|bool|1|
+in|14|Seconds Between Updates|num|20|
+sg|1|Hedgers Trade Against The Move (Above 0)|Visible|Solid|1|1fd08f|
+sg|2|Hedgers Trade With The Move (Below 0)|Visible|Solid|1|9b4dff|
+sg|3|Zero Gamma|Line|Solid|2|ffe066|
+==|arcticfox.big_orders_option|Big Orders Option|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Bybit, OKX)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|60|
+in|6|Strikes Within Percent Of The Price|num|25|
+in|20|Size Of An Order|list|0|Premium In Money;Contracts;Delta In Money
+in|21|Minimum Size (0 = Automatic)|num|0|
+in|22|Automatic: Largest Orders Per Day|num|60|
+in|23|Show|list|0|Calls And Puts;Calls;Puts
+in|24|Colors|list|0|Bullish And Bearish;Calls And Puts;Bought And Sold
+in|25|Place Of The Bubble|list|0|Price Of The Underlying;Strike
+in|26|Text|list|1|None;Size;Strike, Kind And Size
+in|28|Smallest Bubble In Pixels|num|10|
+in|29|Largest Bubble In Pixels|num|56|
+in|30|Transparency In Percent|num|50|
+in|27|Hours To Load (Coins)|num|24|
+in|13|Show Totals|bool|1|
+in|14|Seconds Between Updates|num|3|
+sg|1|Bullish: Calls Bought, Puts Sold|Visible|Solid|1.5|2be3a0|
+sg|2|Bearish: Puts Bought, Calls Sold|Visible|Solid|1.5|ff4d73|
+sg|3|Bullish Size Of The Bar|Ignore|Solid|1|2be3a0|
+sg|4|Bearish Size Of The Bar|Ignore|Solid|1|ff4d73|
+sg|5|Bullish - Bearish|Ignore|Solid|1|3b9dff|
+==|arcticfox.hedging_profile|Hedging Profile|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|20|Show|list|0|What Hedgers Trade Until The Price Is There;What They Trade In Each Row;Volatility Falls By One Point (Vanna);The Day Goes By (Charm)
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|30|
+in|6|Strikes Within Percent Of The Price|num|10|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|31|Show Prices Within Percent Of The Price|num|3|
+in|7|Profile Width In Percent Of The Chart|num|22|
+in|8|Side Of The Chart|list|1|Right;Left
+in|9|Show Values|bool|1|
+in|10|Points Per Row (0 = Automatic)|num|0|
+in|13|Show Totals|bool|1|
+in|14|Seconds Between Updates|num|5|
+sg|1|Hedgers Buy|Visible|Solid|1|2be3a0|
+sg|2|Hedgers Sell|Visible|Solid|1|ff4d73|
+==|arcticfox.put_call_levels|Put/Call Levels|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|20|Strikes With The Most|list|0|Open Contracts;Gamma;Volume Of The Day
+in|21|Call Lines|num|5|
+in|22|Put Lines|num|5|
+in|23|Thicker Lines For Larger Strikes|bool|1|
+in|24|Lines|list|0|Over The Whole Chart;From The Last Bar On
+in|9|Show Values|bool|1|
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|30|
+in|6|Strikes Within Percent Of The Price|num|6|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|13|Show Totals|bool|0|
+in|14|Seconds Between Updates|num|10|
+sg|1|Calls|Line|Solid|1|22d3ee|
+sg|2|Puts|Line|Solid|1|f472b6|
+sg|3|Largest Call Strike|Ignore|Solid|1|22d3ee|
+sg|4|Second Call Strike|Ignore|Solid|1|22d3ee|
+sg|5|Third Call Strike|Ignore|Solid|1|22d3ee|
+sg|6|Largest Put Strike|Ignore|Solid|1|f472b6|
+sg|7|Second Put Strike|Ignore|Solid|1|f472b6|
+sg|8|Third Put Strike|Ignore|Solid|1|f472b6|
+==|arcticfox.gamma_levels|Gamma Levels|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|24|Strikes With The Most Gamma To Name|num|4|
+in|32|Show Levels Of The Options That End First|bool|1|
+in|33|Show Expected Move Of The Day|bool|1|
+in|34|Show Price Where Options Are Worth The Least (Max Pain)|bool|0|
+in|35|Lines|list|0|Over The Whole Chart;From The Last Bar On
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|30|
+in|6|Strikes Within Percent Of The Price|num|8|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|13|Show Totals|bool|0|
+in|14|Seconds Between Updates|num|10|
+sg|1|Zero Gamma|Line|Dash|1.5|ffe066|
+sg|2|Call Wall|Line|Solid|2|22d3ee|
+sg|3|Put Wall|Line|Solid|2|c77dff|
+sg|4|Zero Gamma Of The First Day|Line|Dot|1|ffe066|
+sg|5|Call Wall Of The First Day|Line|Dash|1|22d3ee|
+sg|6|Put Wall Of The First Day|Line|Dash|1|c77dff|
+sg|7|Upper End Of The Expected Move|Line|Dash|1|9aa8ff|
+sg|8|Lower End Of The Expected Move|Line|Dash|1|9aa8ff|
+sg|9|Max Pain|Line|Dash-Dot|1|ff9d4d|
+sg|10|Strikes With The Most Gamma|Line|Dot|1|8fb3d9|
+==|arcticfox.options_volume|Options Volume|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|20|Show|list|0|Volume Of The Day By Strike;Calls And Puts Traded During Each Bar;Bullish And Bearish Trades During Each Bar
+in|36|Count|list|0|Contracts;Premium In Money
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|30|
+in|6|Strikes Within Percent Of The Price|num|6|
+in|7|Profile Width In Percent Of The Chart|num|20|
+in|8|Side Of The Chart|list|0|Right;Left
+in|9|Show Values|bool|1|
+in|10|Points Per Row (0 = Automatic)|num|0|
+in|37|Height Of The Bars In Percent Of The Region|num|25|
+in|27|Hours To Load (Coins)|num|24|
+in|13|Show Totals|bool|1|
+in|14|Seconds Between Updates|num|5|
+sg|1|Calls, Bullish|Visible|Solid|1|2be3a0|
+sg|2|Puts, Bearish|Visible|Solid|1|ff4d73|
+sg|3|Calls Or Bullish During The Bar|Ignore|Solid|1|2be3a0|
+sg|4|Puts Or Bearish During The Bar|Ignore|Solid|1|ff4d73|
+==|arcticfox.total_gex_summary|Total GEX Summary|
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|60|
+in|6|Strikes Within Percent Of The Price|num|15|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|38|Rows For Single Days Of Expiration|num|6|
+in|39|Place|list|0|Upper Left;Upper Right;Lower Left;Lower Right
+in|40|Text Size|num|11|
+in|22|Transparency In Percent|num|15|
+in|14|Seconds Between Updates|num|5|
+sg|1|Above 0|Visible|Solid|1|2be3a0|
+sg|2|Below 0|Visible|Solid|1|ff4d73|
+==|arcticfox.options_surface|Options Surface|pane
+in|1|Options From|list|0|Automatic;CME Futures (Rithmic);Coin Exchanges (Deribit, Binance, Bybit, OKX);US Stocks And Indices (OCC)
+in|15|Underlying Of The Options (Empty = That Of The Chart)|text||
+in|20|Show|list|0|Implied Volatility;Gamma;Open Contracts;Volume Of The Day
+in|41|Draw|list|0|Surface;Table Of Colors
+in|4|First Day To Expiration (0 = Today)|num|0|
+in|5|Last Day To Expiration|num|90|
+in|6|Strikes Within Percent Of The Price|num|8|
+in|45|Open Contracts|list|0|As Published Once A Day;With The Volume Of Today Added (Estimate)
+in|42|Turn In Degrees|num|32|
+in|43|Tilt In Degrees|num|30|
+in|44|Columns|num|32|
+in|14|Seconds Between Updates|num|20|
+sg|1|Low|Visible|Solid|1|2648c8|
+sg|2|Middle|Visible|Solid|1|1fd0a0|
+sg|3|High|Visible|Solid|1|ff7a45|
+sg|4|Price Now|Line|Solid|2|ffe066|

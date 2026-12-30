@@ -1,0 +1,301 @@
+@chart
+#Symbol
+-Symbol
+/symbol
+/trade_symbol
+/trade_only
+/rollover
+/cont
+-Symbol Settings
+/format
+/tick
+/auto_tick
+/price_mult
+/hist_mult
+/vol_mult
+/vol_digits
+/tick_value
+/invert
+/keep_look
+/trade_mult
+-Global Symbol Settings
+Do:Apply Global Symbol Settings
+#Data Limiting
+-Date Range and Limiting Method
+=Date Range In File
+/use_days
+-Load Data Limiting Method: Days to Load
+/days
+/days_fit
+-Load Data Limiting Method: Date Range
+/from
+/to
+-Volume Filter Settings
+/vol_max|Exclude >=
+/vol_min|Exclude <=
+/vol_whole|Filter Trade Completely
+#Bar Period
+-Chart Data Type Settings
+/kind
+-Intraday Chart Bar Period Settings
+/bar_type
+/bar_set|Bar Period Value
+/gap
+/brick|Renko Bar New Bar Mode
+-Historical Chart Bar Period Settings
+/hist|Historical Chart Bar Period Type
+/hist_days|Historical Chart Days Per Bar
+-Graph Draw Type
+/draw
+/zoom_foot
+/zoom_foot_px
+-Chart Bar Settings
+/sundays|Combine Sunday-Monday Daily Bars
+/empty_hide
+/empty
+/weekend_days|Include Saturday-Sunday Bars For Daily Charts
+/empty_weekend
+-New Charts
+Do:Save as Default for New Charts
+#Session Times
+-Intraday Chart Session Times
+/start|Session Start Time
+/end|Session End Time
+/evening
+/eve_start
+/eve_end
+/new_bar
+/weekend
+-Time Zone
+/zone
+#Display
+-Chart Update Interval
+/update_ms
+=Drawing And Calculation Time
+-Chart Values
+/values_price
+-Chart Display Items
+/wrap_header
+/right_chars
+/lock_fill
+/forward
+/title
+/title_as_tab
+#Grid
+/region_lines
+/grid_above
+-Vertical Grid
+/grid_v|Show Vertical Grid
+/grid_unit|Vertical Grid Interval Type
+/grid_n|Vertical Grid Interval Value
+-Horizontal Grid
+/grid_h/*
+#Trading
+-General
+/fills_day
+/fills_time
+/today_fills
+/clear_trade_sym
+/average
+-Visual
+/show_fills
+/show_orders
+/trade_mode
+/order_cross
+/order_right
+/order_left
+/order_clear
+/pl_format
+#Linking
+-Chart Linking
+/link
+/master
+/link_what/*
+Do:Apply to Linked Charts
+#Scale
+Do:Scale
+/left_scale
+/highlight_dates
+/hide_scale
+/hide_time
+/log
+/weekday
+/seconds
+/month_names
+/reset_scale
+/recenter
+#Regions
+-Chart Region
+/region
+-Region Data Lines
+/data_line/*
+#Market Depth
+/dom_large
+/max_levels
+/depth_calc
+/dom_join
+-Chart/Trade DOM Columns
+/trade_dom
+/dom_columns
+/dom_recent
+Do:Customize Chart/Trade DOM Columns
+-DOM Graph
+/dom_graph
+/dom_numbers
+/dom_most
+/dom_single
+/dom_totals
+/dom_spread
+/dom_prices
+/dom_bars
+/dom_width
+#Chart Drawings
+/under_fill
+/under_plain
+/study_top
+/snap_tick
+/copy_drawings
+/copy_other
+/show_hidden
+/copy_edit
+/per_bar
+#Chart Data
+-Chart Data
+/split
+/live_hist
+/zero
+/pull
+/no_update
+/exclude
+/one_trade
+/empty_range
+-Volume at Price
+/vap_mult
+#Alert
+*alert
+#Market Heatmap
+/flow
+/heat
+/view/scheme
+/heat_hours
+/view/dots
+/view/dot_size
+/view/dot_min
+/view/price
+/view/walls
+/view/volume
+/view/cvd
+/view/profile
+/view/book
+/view/book_ticks
+/view/quotes
+@general
+#General
+-Update Intervals
+/update_ms
+/autosave_min
+-Startup
+/open_on_start|Open Files On Startup
+/start_files
+Do:Use Open Chartbooks
+-Time
+/zone
+/week_monday
+#GUI
+-Scroll
+/scroll_bars
+/wheel_zoom
+/no_wheel
+-Application GUI
+/title_name|Custom Title Bar Name
+/auto_hide
+/min_detached
+/front_detached
+/tile_open
+/cw_sort|CW Menu Sorting
+/look
+/glass_ui
+/glass_charts
+/term_look
+/menu_sort
+-Cursor
+/cursor_mode
+-Chart Drawings
+/snap_new
+/snap_adjust
+#Windows
+-Chartbook Tabs
+/tabs_bottom
+/group_closes
+-Window Tabs
+/link_tabs
+/tab_period
+#Charts
+-Charts
+/hide_inputs
+/chart_messages
+/print_bw
+/new_spacing
+/new_fill
+/reset_symbol
+/reset_period
+-Indicator Collection
+/default_collection
+-Symbol
+/type_symbol
+#Spreadsheets
+/sheet_heads
+/sheet_grid
+/sheet_bars
+/sheet_auto
+/sheet_px
+#Log
+/log_file|Save Message Log To File
+#Paths
+/data_dir
+/image_dir
+/editor
+#Alerts
+-Connection
+/conn_sound
+/conn_popup
+*sounds
+#Usage Data
+=Sending
+=Sent
+=Sent To
+=Never Sent
+/usage_rating
+-Server
+/usage_server
+/usage_pin
+@trade
+#General
+=Trade Mode
+/locked
+/trade_account
+/trade_side
+/trade_keys
+-Confirmations
+/confirm
+/confirm_change
+/confirm_cancel
+-Auto Trading
+/auto_trade
+/auto_off_on_start
+#Profit/Loss Management
+/max_qty
+/max_pos
+/need_stop
+/no_add_loss
+/loss_limit
+/loss_flatten
+/flat_time
+#Notifications
+/fill_sound
+#Trades List
+/list_fees
+/list_lifo
+/list_filter
+/list_day
+/list_time

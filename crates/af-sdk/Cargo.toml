@@ -1,0 +1,8 @@
+[package]
+name = "af-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+af-sdk-sys = { path = "../af-sdk-sys" }

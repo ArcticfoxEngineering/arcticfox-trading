@@ -1,0 +1,38 @@
+Arcticfox Trading
+Copyright 2026 The Professor and the Arcticfox Trading contributors
+
+This product includes software developed by the Arcticfox Trading project.
+
+The Apache License, Version 2.0 covers the code in this repository. It does
+not cover the names "Arcticfox", "Arcticfox Trading" and "Arcticfox Terminal"
+or the fox logo. See NAME-POLICY.md.
+
+The Regime indicator was created by The Professor, as a special dedication to
+Arcticfox Trading.
+
+The letters in the pictures of the README are Barlow Semi Condensed, Copyright
+2017 The Barlow Project Authors (https://github.com/jpt/barlow), under the SIL
+Open Font License 1.1. See .github/stats/OFL.txt.
+
+------------------------------------------------------------------------
+Rithmic
+------------------------------------------------------------------------
+
+The installer on the Releases page contains software of Rithmic, LLC. That
+software is not part of this repository and is not covered by the Apache
+License.
+
+The R | API+(TM) software is Copyright (c) 2026 by Rithmic, LLC. All rights
+reserved.
+The R | Protocol API(TM) software is Copyright (c) 2026 by Rithmic, LLC. All
+rights reserved.
+Trading Platform by Rithmic(TM) is a trademark of Rithmic, LLC. All rights
+reserved.
+The OMNE(TM) software is Copyright (c) 2026 by Omnesys, LLC and Omnesys
+Technologies, Inc. All rights reserved.
+Powered by OMNE(TM) is a trademark of Omnesys, LLC and Omnesys Technologies,
+Inc. All rights reserved.
+
+The Rithmic and OMNE logo files in crates/af-app/assets belong to their owners.
+They are in this repository only so that the app can show them where Rithmic
+data is displayed.

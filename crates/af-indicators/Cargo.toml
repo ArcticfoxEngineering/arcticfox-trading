@@ -1,0 +1,17 @@
+[package]
+name = "af-indicators"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "arcticfox_indicators_64"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+af-sdk = { path = "../af-sdk" }
+regex = "1"
+
+[dev-dependencies]
+af-chart = { path = "../af-chart" }
+af-core = { path = "../af-core" }

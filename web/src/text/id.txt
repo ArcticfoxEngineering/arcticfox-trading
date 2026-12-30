@@ -1,0 +1,127 @@
+name=Bahasa Indonesia
+book=Buku Panduan
+news=Yang Baru
+keys=Menu dan Pintasan
+lang=Bahasa
+find=Cari
+none=Tidak ditemukan
+intro=Dari pertama kali dibuka sampai membuat indikator sendiri. Nama menu dan pengaturan ditulis persis seperti di program.
+hint=Semua order adalah simulasi. Tidak ada yang dikirim ke broker.
+menu=Perintah
+key=Pintasan
+only=Daftar perubahan ditulis dalam bahasa Inggris.
+# Membuka program
+Ekstrak program ke folder yang boleh kamu tulisi dan biarkan semua berkasnya bersama. Pengaturan, chartbook, dan data tersimpan di folder itu.
+1. Jalankan `arcticfox.exe`.
+1. Kalau dijalankan lagi, jendela yang sudah terbuka akan maju ke depan.
+! `File > New Instance` membuka program kedua dengan pengaturan dan data sendiri.
+# Mengenal tampilan
+Baris di atas menemukan semuanya: simbol, perintah, indikator, dan pengaturan. Semua grafik dalam satu chartbook tampil berdampingan.
+1. Tekan `Space`, ketik sebuah kata seperti `replay` atau `bollinger`, lalu tekan Enter. Baris yang kosong menampilkan semua menu.
+1. Ketik huruf di atas grafik, misalnya `NQ`, untuk mengganti simbolnya atau membuka grafik baru.
+1. `1` sampai `9` berpindah ke sebuah grafik. `Enter`, atau klik dua kali pada judulnya, menampilkan grafik itu sendirian dan sebaliknya.
+1. Seret judul ke grafik lain untuk bertukar tempat. Seret celah antar grafik, atau tekan `Shift` dengan tombol panah, untuk mengubah ukurannya.
+1. `Global Settings > General Settings > GUI`, baris `Display`, mengembalikan menu dan bilah kontrol. `Ctrl-F10` hanya memunculkan bilah menu.
+1. Bilah di tepi kiri memuat alat gambar di semua tampilan. Dua tombol di ujung bawahnya mengganti tampilan dan warna. `Window > Control Bars > Drawing Tools at the Left` menyembunyikannya.
+! Dua kotak centang di halaman yang sama menyalakan efek kaca untuk jendela dan untuk grafik. Efek itu mati sendiri kalau penggambaran melambat.
+# Menghubungkan data
+Program butuh layanan data. Dua di antaranya tidak perlu akun.
+1. Buka `Global Settings > Data/Trade Service Settings`.
+1. Pilih `Simulated Data` untuk harga buatan, `Free Exchanges` untuk pasar kripto langsung, atau `Rithmic Trading` dengan login milikmu.
+1. Untuk Rithmic, sisakan satu adapter jaringan saja yang aktif, yang fisik, sebelum koneksi pertama.
+1. Tekan OK, lalu `File > Connect to Data Feed` (`F11`).
+! Satu login Rithmic hanya berlaku di satu program pada satu waktu. Tutup dulu program lainnya.
+# Koneksi Rithmic (kode 13)
+Rithmic mengikat akun ke adapter jaringan dari login pertama yang berhasil. Kalau nanti yang terbaca adapter lain, misalnya milik VPN, login biasanya ditolak dengan kode 13 (permission denied).
+1. Matikan adapter VPN, virtual, dan Bluetooth di koneksi jaringan Windows.
+1. Sisakan satu adapter fisik yang aktif, yaitu yang dipakai saat login pertama.
+1. Periksa nama pengguna, kata sandi, dan server. Kalau salah, kodenya bisa sama.
+1. Hubungkan lagi dengan `F11`.
+1. `Global Settings > Data/Trade Service Settings`, halaman `Rithmic Connection Helper`, menampilkan daftar adapter dan memberi tahu apakah adapternya berubah sejak login terakhir yang berhasil. `Make Primary` meminta Windows menaruh salah satunya di urutan pertama.
+! `Make Primary` hanya mengubah urutan adapter, tidak pernah mengubah alamat MAC. Ini bisa membantu, tetapi bukan jaminan. Saat VPN aktif, lalu lintas data bisa jadi tidak lewat VPN. `Undo` mengembalikan urutan semula.
+# Membuka grafik
+Satu grafik menampilkan satu simbol. Grafik disimpan dalam chartbook, yang tampil sebagai tab.
+1. `File > Find Symbol`: ketik simbol seperti `ESH7-CME` atau `BTCUSDT-BINANCE`, atau produk seperti `ES`, lalu tekan Search.
+1. Pilih kontraknya dan buka grafik intraday atau historis.
+1. `Ctrl-S` menyimpan chartbook.
+# Menggeser dan mengatur skala
+1. Seret grafik untuk menggesernya. Roda mouse menggulir; dengan `Ctrl` jarak antar bar berubah.
+1. Seret skala harga atau skala waktu untuk meregangkannya.
+1. Klik dua kali pada skala untuk kembali ke rentang otomatis.
+1. `End` kembali ke bar terbaru.
+! Tombol di kiri judul grafik, atau klik kanan, membuka menu grafik.
+# Bar dan pengaturan
+1. `Chart > Bar Periods` berisi periode yang umum. `Custom` juga menyediakan bar tick, volume, range, Renko, dan lainnya.
+1. `Chart > Chart Settings` (`F5`) punya halaman untuk simbol, jumlah hari, jam sesi, skala, dan lainnya.
+1. Ketik sebuah kata di Search untuk menemukan pengaturan di halaman mana pun.
+# Indikator
+1. Buka `Analysis > Indicators` (`F6`).
+1. Cari namanya, misalnya `Moving Average`, lalu tambahkan.
+1. Tekan Settings untuk mengubah input, warna, dan region tempatnya digambar.
+! Simpan satu set indikator sebagai koleksi. Koleksi itu muncul di menu Analysis untuk semua grafik.
+# Volume dan market profile
+1. `Volume Profile` menunjukkan volume di tiap harga, lengkap dengan point of control dan value area.
+1. `TPO Profile Chart` mengubah grafik menjadi market profile.
+1. `Numbers Bars` menulis volume bid dan ask di dalam tiap bar.
+1. Di `Chart Settings`, `Footprint When Zoomed In` menampilkan footprint begitu bar selebar nilai `Footprint From Bar Spacing`. Saat di-zoom out, bar biasa kembali.
+1. `Tools > Draw Volume Profile` dan `Tools > Draw Anchored VWAP` mengukur dari titik yang kamu pilih.
+! Volume per harga butuh data tick. Layanan data menentukan berapa hari yang tersedia.
+# Heatmap pasar
+`Chart > Market Heatmap` menampilkan order book sepanjang waktu: garis terang adalah antrean order besar, bola adalah transaksi.
+1. Hubungkan data dan buka grafik intraday.
+1. Nyalakan heatmap dan biarkan berjalan.
+1. Kolom order book di kanan menggabungkan harga yang berdekatan saat diperkecil, sehingga angkanya tetap terbaca. `x10` di bagian atasnya berarti sepuluh tick per baris. `Chart Settings`, `Order Book Column: Ticks Per Row`, menetapkan jumlah tetap; `1` mematikannya.
+! Kebanyakan layanan tidak memberi order book masa lalu, jadi gambar mulai sejak program melihat pasar.
+# Menggambar
+1. Pilih alat di menu `Tools` atau di bar kiri, lalu klik pada grafik.
+1. Klik gambar untuk memilihnya, seret titiknya untuk mengubah, klik dua kali untuk pengaturannya.
+1. `Delete` menghapus gambar yang dipilih. `Ctrl-Alt-Z` membatalkan perubahan terakhir.
+# Trading simulasi
+Setiap order terisi di dalam program memakai harga pasar. Tidak ada order yang bisa sampai ke broker.
+1. `Trade > Open Trade Window For Chart`: isi jumlah, target, dan stop, lalu beli atau jual.
+1. `Trade > Trading Chart DOM On` menaruh order book beserta ordermu di samping grafik.
+1. `Trade > General Trade Settings` membatasi posisi dan rugi harian, dan bisa mewajibkan stop.
+! `Trade > AutoTrade System Bar Based BackTest` menguji indikator trading sebuah grafik pada data lampau.
+# Alarm dan papan kuotasi
+1. `Chart > Add Symbol Alert` memberi tahu saat sebuah harga tercapai.
+1. Di pengaturan grafik atau indikator, halaman Alert, rumus seperti `=C > ID2.SG1` menghasilkan alarm.
+1. `File > New Quote Board` menampilkan daftar simbol dengan harga langsung. Menu Quote menyimpan dan memuat daftarnya.
+# Memilih tampilan
+`Global Settings > General Settings > GUI`, baris `Display`, menyediakan sepuluh. Grafik, indikator, dan fungsinya sama di semuanya, dan masing-masing menyimpan susunannya sendiri.
+1. `One Chart, Functions At The Edges`: tahan `Space` untuk fungsi di keempat tepi, tahan `Tab` untuk melihat semua grafik.
+1. `Events Of All Charts`: kejadian terbaru dari semua grafik ada paling atas. `J` maju, `K` mundur.
+1. `One Price Axis For All Lanes`: huruf profil, grafik, footprint, dan order yang menunggu memakai satu skala harga. `Tab` pindah ke lajur berikutnya.
+1. `Table: Symbols And Views`: satu baris untuk tiap simbol, satu kolom untuk tiap jenis grafik. Indikator yang kamu tambahkan berlaku untuk seluruh kolom.
+1. `Tracks On One Time Axis`: semua grafik bergerak bersama menurut waktu, dengan berita dan ordermu di bawahnya.
+1. `Journal: A Page For Every Day`: tulis rencanamu di atas grafik. Harga di dalamnya menjadi garis di grafik.
+1. `Boxes And Wires`: tarik kabel dari satu indikator ke indikator lain, maka indikator itu membaca hasilnya, bukan harga.
+1. `Map: Every Chart Has A Place`: seret latar untuk bergeser, putar roda untuk mendekat. `1` sampai `4` berpindah dari seluruh meja ke rinciannya.
+! `Command Line And Tiles` adalah tampilan awal dan `Menus And Control Bars` tampilan klasik.
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`) menjawab apa yang kamu ketik dengan kata biasa. Setiap jawaban terbuka di sebelah kanan jawaban sebelumnya.
+1. Ketik pertanyaan, misalnya `gold`, `calendar today`, `es chart 5m`, lalu tekan Enter. `Backspace` di baris kosong menutup kolom terakhir.
+1. `help` menampilkan semua perintah. Tanda bintang menyimpan halaman ke favorit.
+1. Tambahkan indikator `Economic Calendar` ke grafik: sebuah kartu memberi tahu rilis lima menit sebelumnya, lalu menampilkan hasilnya.
+1. `Global Settings > General Settings`, baris `Terminal Display`, menyediakan empat: jejak jawaban, panel tetap, halaman depan dengan rubrik, dan meja untuk rilis data.
+! Perkiraan berasal dari Forex Factory, hasil dari penerbit resminya. Tanda hubung berarti tidak ada sumber resmi yang dibaca.
+# Perusahaan, portofolio, dan akun sendiri
+Semua ini diketik di Terminal. Sebagian besar tidak perlu akun.
+1. `company aapl`, `financials aapl`, dan `owners aapl` membaca laporan resmi perusahaan. `screen` mencari di antaranya.
+1. `portfolio` menyimpan kepemilikanmu di komputer ini. `performance` dan `scenario` menunjukkan hasilnya dan akibat sebuah guncangan.
+1. `export` menulis halaman ke berkas Excel. `excel on` membuat Excel di komputer ini bisa membaca halaman selama program berjalan.
+1. `accounts` menunjukkan akun milikmu yang bisa menambah saham, opsi saham, berita, obligasi, dan AI, beserta nama tiap kuncinya.
+1. `sample` di belakang perintah itu, misalnya `stocks sample`, menampilkan halamannya dengan angka karangan.
+! Kunci disimpan di `config.toml`. Jangan bagikan berkas itu. Pertanyaan ke AI dikenai biaya oleh penyedianya.
+# Memutar ulang
+1. `Chart > Replay Chart > Replay Chart (Control Panel)` (`Ctrl-R`): pilih awal dan kecepatannya.
+1. Order selama pemutaran ulang masuk ke akun tersendiri.
+# Indikator sendiri
+1. Buka `Analysis > Indicator Editor` (`Ctrl-F6`).
+1. Skrip cukup beberapa baris dan langsung berjalan begitu disimpan.
+1. Proyek Rust atau C++ menjadi DLL; untuk itu kamu perlu compiler sendiri.
+! DLL punya semua hak program. Pakai hanya yang kamu buat atau kenal.
+# Menyimpan, mencadangkan, mencari bantuan
+1. `File > Save All` menyimpan semua chartbook.
+1. `Global Settings > Make Backup` menyalin pengaturan dan chartbook ke folder Backups. Data pasar tidak ikut.
+1. `Window > Message Log` (`Ctrl-M`) menjelaskan apa yang sedang dilakukan program dan mengapa sesuatu gagal.
+! Berkas pengaturan menyimpan loginmu dalam bentuk terenkripsi. Jangan dibagikan.

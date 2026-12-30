@@ -1,0 +1,16 @@
+[package]
+name = "af-plugin-fixture"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+af-sdk = { path = "../af-sdk" }
+
+[dev-dependencies]
+af-chart = { path = "../af-chart" }
+af-core = { path = "../af-core" }

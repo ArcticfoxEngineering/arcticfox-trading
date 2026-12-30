@@ -1,0 +1,13 @@
+[package]
+name = "af-options"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+af-chart = { path = "../af-chart" }
+af-core = { path = "../af-core" }
+af-free = { path = "../af-free" }
+af-rithmic = { path = "../af-rithmic" }
+serde_json = "1"
+tokio = { workspace = true }

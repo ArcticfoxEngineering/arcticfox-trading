@@ -1,0 +1,385 @@
+==|arcticfox.numbers_bars_values|Numbers Bars Calculated Values|pane
+in|2|Transparent Text Background|bool|1|
+in|3|Text Background Color|color|1318958|
+in|4|Show Pullback Column Values|bool|0|
+in|5|Font Size (0=Auto)|num|0|
+in|7|Labels On Right|bool|0|
+in|8|Allow Values To Overlap Labels|bool|0|
+in|9|Hide Labels|bool|0|
+in|14|Reset Day Calculations At Both Session Start Times|bool|0|
+in|15|Include Highest Bid/Lowest Ask in Diagonal Comparisons|bool|1|
+in|16|Color Background Based on Value Percentage|bool|1|
+in|30|Determine Maximum/Minimum Values for Background From|list|0|All Data;Daily Data
+in|17|Percent Compare Thresholds|text|.25, .50, .75|
+in|18|Range 3 Up Color|color|1484390|
+in|19|Range 2 Up Color|color|1207120|
+in|20|Range 1 Up Color|color|995388|
+in|21|Range 0 Up Color|color|1060146|
+in|22|Range 0 Down Color|color|4004400|
+in|23|Range 1 Down Color|color|7019586|
+in|24|Range 2 Down Color|color|10558546|
+in|25|Range 3 Down Color|color|14100580|
+in|26|Use Different Text Color for Pullback and Labels|bool|1|
+in|27|Pullback and Labels Text Color|color|10403275|
+in|29|Color Pullback Column Background Based On Positive/Negative|bool|0|
+in|28|Use Default Number Formatting for All Subgraphs|bool|0|
+in|10|Reference Other Intraday Chart|bool|0|
+in|11|Other Intraday Chart Reference|chart|1|
+in|13|Subgraph Display Order (comma separated)|text||
+sg|1|Ask Volume Bid Volume Difference|Visible|Solid|1|dbe6f5|
+sg|2|Ask Volume Bid Volume Total|Ignore|Solid|1|dbe6f5|
+sg|3|Ask Volume Bid Volume Difference Change|Ignore|Solid|1|dbe6f5|
+sg|4|Positive Delta Sum|Ignore|Solid|1|dbe6f5|
+sg|5|Negative Delta Sum|Ignore|Solid|1|dbe6f5|
+sg|6|Ask Volume Total|Ignore|Solid|1|dbe6f5|
+sg|7|Bid Volume Total|Ignore|Solid|1|dbe6f5|
+sg|8|Maximum Ask Volume Bid Volume Difference|Ignore|Solid|1|dbe6f5|
+sg|9|Minimum Ask Volume Bid Volume Difference|Ignore|Solid|1|dbe6f5|
+sg|10|Cumulative Sum Of Ask Volume Bid Volume Difference - Day|Ignore|Solid|1|dbe6f5|
+sg|11|Ask Volume Bid Volume Difference Percent|Ignore|Solid|1|dbe6f5|
+sg|12|Number of Trades|Ignore|Solid|1|dbe6f5|
+sg|13|Total Volume|Ignore|Solid|1|dbe6f5|
+sg|14|Total Volume Bar Difference|Ignore|Solid|1|dbe6f5|
+sg|15|Average Volume Per Trade|Ignore|Solid|1|dbe6f5|
+sg|16|Average Volume Per Price|Ignore|Solid|1|dbe6f5|
+sg|17|Ask Volume Percent|Ignore|Solid|1|dbe6f5|
+sg|18|Bid Volume Percent|Ignore|Solid|1|dbe6f5|
+sg|19|Cumulative Sum Of Ask Volume Bid Volume Difference - All|Ignore|Solid|1|dbe6f5|
+sg|20|Point Of Control Volume|Ignore|Solid|1|dbe6f5|
+sg|21|Cumulative Delta Volume High|Ignore|Solid|1|dbe6f5|
+sg|22|Cumulative Delta Volume Low|Ignore|Solid|1|dbe6f5|
+sg|23|Ask Bid Difference To Max/Min|Ignore|Solid|1|dbe6f5|
+sg|24|Ask Ticks Bid Ticks Difference|Ignore|Solid|1|dbe6f5|
+sg|25|Cumulative Sum Of Ask Ticks Bid Ticks Difference - Day|Ignore|Solid|1|dbe6f5|
+sg|26|Cumulative Delta Trades High|Ignore|Solid|1|dbe6f5|
+sg|27|Cumulative Delta Trades Low|Ignore|Solid|1|dbe6f5|
+sg|28|Maximum Ask Bid Vol Diff to Closing Ask Bid Vol Diff|Ignore|Solid|1|dbe6f5|
+sg|29|Minimum Ask Bid Vol Diff to Closing Ask Bid Vol Diff|Ignore|Solid|1|dbe6f5|
+sg|30|Bar Duration|Ignore|Solid|1|dbe6f5|
+sg|31|Daily Range|Ignore|Solid|1|dbe6f5|
+sg|33|Weekly Range|Ignore|Solid|1|dbe6f5|
+sg|34|Finish AskVol BidVol Diff|Ignore|Solid|1|dbe6f5|
+sg|35|Finish AskVol BidVol Diff %|Ignore|Solid|1|dbe6f5|
+sg|36|Volume / Sec|Ignore|Solid|1|dbe6f5|
+sg|37|High Pullback Ask/Bid Vol Diff|Ignore|Solid|1|dbe6f5|
+sg|38|Low Pullback Ask/Bid Vol Diff|Ignore|Solid|1|dbe6f5|
+sg|39|Cumulative Delta Minus Delta|Ignore|Solid|1|dbe6f5|
+sg|40|Cumulative Volume - Day|Ignore|Solid|1|dbe6f5|
+sg|41|High-Low Range|Ignore|Solid|1|dbe6f5|
+sg|42|Point Of Control Value|Ignore|Solid|1|dbe6f5|
+sg|43|Diagonal Positive Delta Sum|Ignore|Solid|1|dbe6f5|
+sg|44|Diagonal Negative Delta Sum|Ignore|Solid|1|dbe6f5|
+sg|45|Low Bid Volume Percent|Ignore|Solid|1|dbe6f5|
+sg|46|High Ask Volume Percent|Ignore|Solid|1|dbe6f5|
+sg|47|Cumulative Delta Up/Down Tick Volume|Ignore|Solid|1|dbe6f5|
+sg|48|Total Up Tick Volume|Ignore|Solid|1|dbe6f5|
+sg|49|Total Down Tick Volume|Ignore|Solid|1|dbe6f5|
+sg|50|Up Down Tick Volume Difference|Ignore|Solid|1|dbe6f5|
+sg|51|Average Bid Trade Size|Ignore|Solid|1|dbe6f5|
+sg|52|Average Ask Trade Size|Ignore|Solid|1|dbe6f5|
+sg|53|Bid Volume Per Second|Ignore|Solid|1|dbe6f5|
+sg|54|Ask Volume Per Second|Ignore|Solid|1|dbe6f5|
+sg|55|Grid Lines|Visible|Solid|1|26324a|
+==|arcticfox.numbers_bars_values_2|Numbers Bars Calculated Values 2|pane
+in|2|Transparent Text Background|bool|1|
+in|3|Text Background Color|color|1318958|
+in|4|Show Pullback Column Values|bool|0|
+in|5|Font Size (0=Auto)|num|0|
+in|7|Labels On Right|bool|0|
+in|8|Allow Values To Overlap Labels|bool|0|
+in|9|Hide Labels|bool|0|
+in|16|Color Background Based on Value Percentage|bool|0|
+in|30|Determine Maximum/Minimum Values for Background From|list|0|All Data;Daily Data
+in|17|Percent Compare Thresholds|text|.25, .50, .75|
+in|18|Range 3 Up Color|color|1484390|
+in|19|Range 2 Up Color|color|1207120|
+in|20|Range 1 Up Color|color|995388|
+in|21|Range 0 Up Color|color|1060146|
+in|22|Range 0 Down Color|color|4004400|
+in|23|Range 1 Down Color|color|7019586|
+in|24|Range 2 Down Color|color|10558546|
+in|25|Range 3 Down Color|color|14100580|
+in|26|Use Different Text Color for Pullback and Labels|bool|1|
+in|27|Pullback and Labels Text Color|color|10403275|
+in|28|Use Default Number Formatting for All Subgraphs|bool|0|
+in|29|Color Pullback Column Background Based On Positive/Negative|bool|0|
+in|10|Reference Other Intraday Chart|bool|0|
+in|11|Other Intraday Chart Reference|chart|1|
+in|13|Subgraph Display Order (comma separated)|text||
+sg|1|Median Ask Volume|Visible|Solid|1|dbe6f5|
+sg|2|Median Bid Volume|Visible|Solid|1|dbe6f5|
+sg|3|Dominant Ask Bid Percentage|Ignore|Solid|1|dbe6f5|
+sg|4|Average Non-Zero Ask Volume|Ignore|Solid|1|dbe6f5|
+sg|5|Average Non-Zero Bid Volume|Ignore|Solid|1|dbe6f5|
+sg|6|Ask Volume Bid Volume Difference Per Tick|Ignore|Solid|1|dbe6f5|
+sg|7|Sum Bid Pull/Stack|Ignore|Solid|1|dbe6f5|
+sg|8|Sum Ask Pull/Stack|Ignore|Solid|1|dbe6f5|
+sg|9|Ask/Bid Pull/Stack Sum Diff|Ignore|Solid|1|dbe6f5|
+sg|10|Volume Above Volume POC|Ignore|Solid|1|dbe6f5|
+sg|11|Volume Below Volume POC|Ignore|Solid|1|dbe6f5|
+sg|12|Time Since Price Touched Bar High|Ignore|Solid|1|dbe6f5|
+sg|13|Time Since Price Touched Bar Low|Ignore|Solid|1|dbe6f5|
+sg|14|Grid Lines|Visible|Solid|1|26324a|
+==|arcticfox.large_volume_trade|Large Volume Trade Indicator|
+in|1|Volume Threshold|num|10|
+in|2|Draw Mode|list|0|Based On Max Volume Above Threshold;Based On Total Volume Above Threshold;Entire Bar: Max Volume Above Threshold;Entire Bar: Total Volume Above Threshold
+in|3|Bid Dominant Color Range Minimum|color|8007220|
+in|4|Bid Dominant Color Range Maximum|color|16731507|
+in|5|Ask Dominant Color Range Minimum|color|1597006|
+in|6|Ask Dominant Color Range Maximum|color|2745246|
+in|7|Indicator Size (1 to 100)|num|5|
+in|8|Text Size (1 to 100)|num|10|
+in|9|Automatic Indicator Size|bool|1|
+in|17|Minimum Automatic Indicator Size|num|4|
+in|10|Maximum Automatic Indicator Size|num|35|
+in|11|Use Transparent Draw Style|bool|1|
+in|12|Marker Color/Size Based On|list|0|All Loaded Chart Bars;Visible Chart Bars
+in|13|Percentage Above Median for Maximum Volume In Chart|num|50|
+in|14|Percentage Below Median for Minimum Volume In Chart|num|50|
+in|15|Marker Horizontal Alignment|list|1|Left;Center;Right
+in|21|Entire Bar Marker Vertical Alignment|list|0|High of Bar;Low of Bar;Close of Bar
+in|22|Entire Bar Marker Vertical Offset in Ticks|num|0|
+in|16|Bid Text Color|color|16777215|
+in|23|Ask Text Color|color|16777215|
+in|18|Marker Style|list|0|Square;Circle;Diamond;Triangle
+in|19|Draw Volume Text|list|0|None;Volume;Volume When It Fits
+sg|1|Max Trade Volume for Bar|Ignore|Solid|1|ffb020|
+sg|2|Total Trade Volume for Bar|Ignore|Solid|1|22d3ee|
+sg|3|Total Bid Volume for Bar|Ignore|Solid|1|ff4d73|
+sg|4|Total Ask Volume for Bar|Ignore|Solid|1|2be3a0|
+==|arcticfox.depth_bars|Bid & Ask Depth Bars|bars
+in|1|Calculation Mode|list|0|Ratio;Difference (Ask - Bid);Sum;Number of Bid Ask Records;Bid Depth vs Ask Depth;Sum Bid Side;Sum Ask Side;Difference (Bid - Ask);Cumulative Difference (Ask - Bid);Cumulative Difference (Bid - Ask)
+in|4|Automatically Set Draw Styles|bool|1|
+in|5|Draw Zeros|bool|1|
+sg|1|Open|Line|Solid|1|2be3a0|ff4d73
+sg|2|High|Line|Solid|1|2be3a0|
+sg|3|Low|Line|Solid|1|2be3a0|
+sg|4|Close|Line|Solid|1|2be3a0|
+==|arcticfox.depth_bars_old|Bid & Ask Depth Bars Old|bars
+in|1|Calculation Mode|list|0|Ratio;Difference (Ask - Bid);Sum;Number of Bid Ask Records;Bid Depth vs Ask Depth;Sum Bid Side;Sum Ask Side;Difference (Bid - Ask);Cumulative Difference (Ask - Bid);Cumulative Difference (Bid - Ask)
+in|2|Source Data|list|0|Historical Market Depth - Last;Historical Market Depth - Max
+in|3|Maximum Depth Levels To Use|num|20|
+in|4|Automatically Set Draw Styles|bool|1|
+sg|1|Open|Line|Solid|1|2be3a0|ff4d73
+sg|2|High|Line|Solid|1|2be3a0|
+sg|3|Low|Line|Solid|1|2be3a0|
+sg|4|Close|Line|Solid|1|2be3a0|
+==|arcticfox.study_overlay|Study/Price Overlay|copy
+in|20|Chart To Overlay|chart|1|
+in|10|Study To Overlay (ID, 0 = Price Graph)|num|0|
+in|5|Match Source Bars to Destination Bars|bool|1|
+in|12|Data Copy Mode|list|0|Use Latest Value from Corresponding Timeframe in Source Chart;Use Earliest Value from Corresponding Timeframe in Source Chart
+in|13|Bar Time Matching Method|list|1|Nearest Match;Containing Match
+in|7|Fill Blanks With Last Value|bool|1|
+in|6|Multiplier|num|1|
+in|8|Draw Zeros|bool|0|
+in|11|Use Colors from Source Study|bool|1|
+in|16|Use Styles and Widths from Source Study|bool|1|
+in|18|Use Multicolumn Rectangle Style For Price Bars|list|0|No;Use Filled Rectangle;Use Hollow Rectangle
+in|15|Copy Source Data to Latest Corresponding Destination Bar|bool|0|
+in|14|Use Subgraph Name/Value Related Display Settings from Source Study|bool|1|
+in|17|Always Use Short Names from Source Study|bool|0|
+in|19|Copy Extension Lines from Source Study|bool|0|
+==|arcticfox.add_symbol|Add Additional Symbol|copy
+in|1|Symbol|text||
+in|2|Price Multiplier|num|1|
+in|3|Volume Multiplier|num|1|
+in|4|Fill Blanks with Last Value|bool|1|
+==|arcticfox.forward_curve|Forward Curve|
+in|1|Number of Months Forward to Load|num|12|
+in|2|Days Back for Forward Curve 1|num|1|
+in|3|Days Back for Forward Curve 2|num|0|
+in|4|Days Back for Forward Curve 3|num|0|
+in|5|Days Back for Forward Curve 4|num|0|
+in|6|Days Back for Forward Curve 5|num|0|
+in|7|Display Date With Forward Curve|bool|1|
+sg|1|Forward Curve 1|Line|Solid|2|ff4d73|
+sg|2|Forward Curve 2|Line|Solid|2|2be3a0|
+sg|3|Forward Curve 3|Line|Solid|2|3b9dff|
+sg|4|Forward Curve 4|Line|Solid|2|c77dff|
+sg|5|Forward Curve 5|Line|Solid|2|22d3ee|
+==|arcticfox.spreadsheet_formula|Spreadsheet Formula|line
+in|1|Formula|text|=(H + L) / 2|
+in|2|Number of Bars to Calculate|num|2000|
+in|3|Draw Zero Values|bool|1|
+sg|1|Result|Line|Solid|2|22d3ee|
+==|arcticfox.spreadsheet_formula_bar|Spreadsheet Formula (Bar)|bars
+in|1|Open Formula|text|=O|
+in|2|High Formula|text|=H|
+in|3|Low Formula|text|=L|
+in|4|Last Formula|text|=C|
+in|5|Number of Bars to Calculate|num|2000|
+sg|1|Open|Line|Solid|1|2be3a0|ff4d73
+sg|2|High|Line|Solid|1|2be3a0|
+sg|3|Low|Line|Solid|1|2be3a0|
+sg|4|Last|Line|Solid|1|2be3a0|
+==|arcticfox.kagi_chart|Kagi Chart|main
+in|1|Use Percentage for Reversal|bool|1|
+in|2|Reversal Percentage|num|0.1|
+in|3|Fixed Reversal Amount|num|1|
+sg|2|High|Visible|Solid|3|2be3a0|
+sg|3|Low|Visible|Solid|1|ff4d73|
+==|arcticfox.three_line_break|Three Line Break Chart|main
+in|1|Consecutive Boxes to Break (n)|num|3|
+in|2|Must Break Consecutive Boxes < n|bool|1|
+in|3|Input Data|list|3|Open;High;Low;Last
+sg|1|Open|Visible|Solid|1|2be3a0|
+sg|2|High|Visible|Solid|1|17614f|
+sg|3|Low|Visible|Solid|1|ff4d73|
+sg|4|Last|Visible|Solid|1|7d2a45|
+==|arcticfox.spreadsheet_study|Spreadsheet Study|sheet
+in|101|Column K: Formula Of Row 3|text||
+in|102|Column L: Formula Of Row 3|text||
+in|103|Column M: Formula Of Row 3|text||
+in|104|Column N: Formula Of Row 3|text||
+in|105|Column O: Formula Of Row 3|text||
+in|106|Column P: Formula Of Row 3|text||
+in|107|Column Q: Formula Of Row 3|text||
+in|108|Column R: Formula Of Row 3|text||
+in|109|Column S: Formula Of Row 3|text||
+in|110|Column T: Formula Of Row 3|text||
+in|111|Column U: Formula Of Row 3|text||
+in|112|Column V: Formula Of Row 3|text||
+in|113|Column W: Formula Of Row 3|text||
+in|114|Column X: Formula Of Row 3|text||
+in|115|Column Y: Formula Of Row 3|text||
+in|116|Column Z: Formula Of Row 3|text||
+in|4|Number of Rows|num|1000|
+in|11|Do Not Output Subgraphs Set To Ignore|bool|0|
+in|13|Output Additional Values In Columns I and J|bool|1|
+in|54|Blank Columns Before First Study|num|0|
+in|62|Blank Columns After Each Study|num|1|
+in|49|Draw Zero Values|bool|0|
+sg|1|K|Line|Solid|1|2be3a0|
+sg|2|L|Line|Solid|1|c77dff|
+sg|3|M|Line|Solid|1|ffe066|
+sg|4|N|Line|Solid|1|ff9d4d|
+sg|5|O|Ignore|Solid|1|3b9dff|
+sg|6|P|Ignore|Solid|1|3b9dff|
+sg|7|Q|Ignore|Solid|1|3b9dff|
+sg|8|R|Ignore|Solid|1|3b9dff|
+sg|9|S|Ignore|Solid|1|3b9dff|
+sg|10|T|Ignore|Solid|1|3b9dff|
+sg|11|U|Ignore|Solid|1|3b9dff|
+sg|12|V|Ignore|Solid|1|3b9dff|
+sg|13|W|Ignore|Solid|1|3b9dff|
+sg|14|X|Ignore|Solid|1|3b9dff|
+sg|15|Y|Ignore|Solid|1|3b9dff|
+sg|16|Z|Ignore|Solid|1|3b9dff|
+==|arcticfox.spreadsheet_system_alert|Spreadsheet System/Alert|signals
+in|101|Column K: Formula Of Row 3 (Buy Entry)|text||
+in|102|Column L: Formula Of Row 3 (Buy Exit)|text||
+in|103|Column M: Formula Of Row 3 (Sell Entry)|text||
+in|104|Column N: Formula Of Row 3 (Sell Exit)|text||
+in|105|Column O: Formula Of Row 3|text||
+in|106|Column P: Formula Of Row 3|text||
+in|107|Column Q: Formula Of Row 3|text||
+in|108|Column R: Formula Of Row 3|text||
+in|109|Column S: Formula Of Row 3|text||
+in|110|Column T: Formula Of Row 3|text||
+in|111|Column U: Formula Of Row 3|text||
+in|112|Column V: Formula Of Row 3|text||
+in|113|Column W: Formula Of Row 3|text||
+in|114|Column X: Formula Of Row 3|text||
+in|115|Column Y: Formula Of Row 3|text||
+in|116|Column Z: Formula Of Row 3|text||
+in|4|Number of Rows|num|1000|
+in|11|Do Not Output Subgraphs Set To Ignore|bool|0|
+in|13|Output Additional Values In Columns I and J|bool|1|
+in|54|Blank Columns Before First Study|num|0|
+in|62|Blank Columns After Each Study|num|1|
+in|10|Reset Condition On New Bar|bool|0|
+in|14|Alert Only Once Per Bar|bool|0|
+in|17|Signal Only On Bar Close (Columns L, N-Z)|bool|0|
+in|18|Signal Only On Bar Close (Columns K, M)|bool|0|
+in|49|Draw Zero Values|bool|0|
+in|30|Column K Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|31|Column L Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|32|Column M Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|33|Column N Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|34|Column O Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|35|Column P Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|36|Column Q Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|37|Column R Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|38|Column S Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|39|Column T Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|40|Column U Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|41|Column V-Z Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+sg|1|Buy Entry|Arrow Up|Solid|2|2be3a0|
+sg|2|Buy Exit|Arrow Left|Solid|2|ff9d4d|
+sg|3|Sell Entry|Arrow Down|Solid|2|ff4d73|
+sg|4|Sell Exit|Arrow Right|Solid|2|22d3ee|
+sg|5|O|Ignore|Solid|1|3b9dff|
+sg|6|P|Ignore|Solid|1|3b9dff|
+sg|7|Q|Ignore|Solid|1|3b9dff|
+sg|8|R|Ignore|Solid|1|3b9dff|
+sg|9|S|Ignore|Solid|1|3b9dff|
+sg|10|T|Ignore|Solid|1|3b9dff|
+sg|11|U|Ignore|Solid|1|3b9dff|
+sg|12|V|Ignore|Solid|1|3b9dff|
+sg|13|W|Ignore|Solid|1|3b9dff|
+sg|14|X|Ignore|Solid|1|3b9dff|
+sg|15|Y|Ignore|Solid|1|3b9dff|
+sg|16|Z|Ignore|Solid|1|3b9dff|
+==|arcticfox.spreadsheet_system|Spreadsheet System for Trading|signals
+in|101|Column K: Formula Of Row 3 (Buy Entry)|text||
+in|102|Column L: Formula Of Row 3 (Buy Exit)|text||
+in|103|Column M: Formula Of Row 3 (Sell Entry)|text||
+in|104|Column N: Formula Of Row 3 (Sell Exit)|text||
+in|105|Column O: Formula Of Row 3|text||
+in|106|Column P: Formula Of Row 3|text||
+in|107|Column Q: Formula Of Row 3|text||
+in|108|Column R: Formula Of Row 3|text||
+in|109|Column S: Formula Of Row 3|text||
+in|110|Column T: Formula Of Row 3|text||
+in|111|Column U: Formula Of Row 3|text||
+in|112|Column V: Formula Of Row 3|text||
+in|113|Column W: Formula Of Row 3|text||
+in|114|Column X: Formula Of Row 3|text||
+in|115|Column Y: Formula Of Row 3|text||
+in|116|Column Z: Formula Of Row 3|text||
+in|4|Number of Rows|num|1000|
+in|11|Do Not Output Subgraphs Set To Ignore|bool|0|
+in|13|Output Additional Values In Columns I and J|bool|1|
+in|54|Blank Columns Before First Study|num|0|
+in|62|Blank Columns After Each Study|num|1|
+in|10|Reset Condition On New Bar|bool|0|
+in|14|Signal Only Once Per Bar|bool|0|
+in|12|Allow Multiple Entries in Same Direction|bool|0|
+in|15|Cancel All Orders on Entries and Reversals|bool|0|
+in|16|Allow Entry With Working Orders|bool|0|
+in|20|Maximum Position Allowed|num|1000|
+in|22|Support Reversals|bool|0|
+in|24|Cancel All Working Orders on Exit|bool|0|
+in|58|Minimum Chart Bars Required For Entry Exit Cell Evaluation|num|10|
+in|17|Signal Only On Bar Close (Columns L, N-Z)|bool|0|
+in|18|Signal Only On Bar Close (Columns K, M)|bool|0|
+in|49|Draw Zero Values|bool|0|
+in|30|Column K Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|31|Column L Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|32|Column M Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|33|Column N Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|34|Column O Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|35|Column P Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|36|Column Q Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|37|Column R Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|38|Column S Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|39|Column T Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|40|Column U Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+in|41|Column V-Z Alert|list|1|Alert Disabled;No Alert Sound;Alert 1;Alert 2;Alert 3;Alert 4;Alert 5;Alert 6;Alert 7;Alert 8;Alert 9;Alert 10
+sg|1|Buy Entry|Arrow Up|Solid|2|2be3a0|
+sg|2|Buy Exit|Arrow Left|Solid|2|ff9d4d|
+sg|3|Sell Entry|Arrow Down|Solid|2|ff4d73|
+sg|4|Sell Exit|Arrow Right|Solid|2|22d3ee|
+sg|5|O|Ignore|Solid|1|3b9dff|
+sg|6|P|Ignore|Solid|1|3b9dff|
+sg|7|Q|Ignore|Solid|1|3b9dff|
+sg|8|R|Ignore|Solid|1|3b9dff|
+sg|9|S|Ignore|Solid|1|3b9dff|
+sg|10|T|Ignore|Solid|1|3b9dff|
+sg|11|U|Ignore|Solid|1|3b9dff|
+sg|12|V|Ignore|Solid|1|3b9dff|
+sg|13|W|Ignore|Solid|1|3b9dff|
+sg|14|X|Ignore|Solid|1|3b9dff|
+sg|15|Y|Ignore|Solid|1|3b9dff|
+sg|16|Z|Ignore|Solid|1|3b9dff|

@@ -1,0 +1,51 @@
+name: Project activity
+
+# Redraws the calendar, the contributors and the totals in the README.
+# The pictures live on a branch of their own called "stats", which holds one commit
+# at a time. That way the history of master stays free of automatic commits, and these
+# runs are never counted as project activity.
+#
+# GitHub pauses the daily run of a public repository after 60 days without activity.
+# The next push to master draws the pictures again, and the Actions tab has a button to
+# switch the daily run back on.
+
+on:
+  push:
+    branches: [master]
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-activity
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Draw
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/stats/draw.py cards "$RUNNER_TEMP/stats"
+
+      - name: Save on the stats branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git --work-tree="$RUNNER_TEMP/stats" checkout --quiet --orphan stats
+          git --work-tree="$RUNNER_TEMP/stats" add --all
+          git --work-tree="$RUNNER_TEMP/stats" commit --quiet -m "Draw project activity"
+          git push --force origin stats

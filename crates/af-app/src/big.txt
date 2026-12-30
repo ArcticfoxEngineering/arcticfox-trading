@@ -1,0 +1,18 @@
+in|1|Minimum Volume (0 = Automatic)|num|0|
+in|2|Automatic: Largest Orders Per Day|num|60|
+in|3|Show|list|0|Buys And Sells;Buys;Sells
+in|4|Milliseconds Between The Trades Of One Order|num|0|
+in|5|Smallest Bubble In Pixels|num|8|
+in|6|Largest Bubble In Pixels|num|54|
+in|7|Size Of The Bubbles|list|0|Compared With All Loaded Bars;Compared With The Visible Bars;The Same For All
+in|8|Transparency In Percent|num|55|
+in|9|Show Volume|list|1|No;When It Fits Into The Bubble;Always
+in|10|Place In The Bar|list|1|Middle;Moment Of The Order
+in|11|Price Of The Bubble|list|0|Average Price Of The Order;Its Last Price
+in|12|Show The Prices An Order Went Through|bool|1|
+in|13|Extend The Price|list|0|No;Until The Price Comes Back;To The Right Edge
+sg|1|Buys|Visible|Solid|1.5|2be3a0|
+sg|2|Sells|Visible|Solid|1.5|ff4d73|
+sg|3|Volume Of The Large Buys|Ignore|Solid|1|2be3a0|
+sg|4|Volume Of The Large Sells|Ignore|Solid|1|ff4d73|
+sg|5|Large Buys - Large Sells|Ignore|Solid|1|3b9dff|

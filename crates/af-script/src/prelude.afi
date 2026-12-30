@@ -1,0 +1,126 @@
+function dema(x, n) {
+    a = ema(x, n)
+    return 2 * a - ema(a, n)
+}
+function tema(x, n) {
+    a = ema(x, n)
+    b = ema(a, n)
+    return 3 * a - 3 * b + ema(b, n)
+}
+function hma(x, n) {
+    a = 2 * wma(x, max(1, int(n / 2))) - wma(x, n)
+    return wma(a, max(1, round(sqrt(n))))
+}
+function vwma(x, n) {
+    return sum(x * volume, n) / sum(volume, n)
+}
+function macd(x, fast, slow) {
+    return ema(x, fast) - ema(x, slow)
+}
+function rsi(x, n) {
+    d = change(x)
+    up = rma(max(d, 0), n)
+    down = rma(max(-d, 0), n)
+    return up + down == 0 ? 50 : 100 * up / (up + down)
+}
+function atr(n) {
+    return rma(tr, n)
+}
+function stoch(n) {
+    a = highest(high, n)
+    b = lowest(low, n)
+    return a == b ? 50 : 100 * (close - b) / (a - b)
+}
+function cci(x, n) {
+    m = sma(x, n)
+    s = 0
+    for k = 0 to n - 1 { s += abs(x[k] - m) }
+    return s == 0 ? 0 : (x - m) / (0.015 * s / n)
+}
+function mfi(n) {
+    d = change(hlc3)
+    up = sum(d > 0 ? hlc3 * volume : 0, n)
+    down = sum(d < 0 ? hlc3 * volume : 0, n)
+    return up + down == 0 ? 50 : 100 * up / (up + down)
+}
+function di_plus(n) {
+    up = change(high)
+    down = -change(low)
+    return 100 * rma(up > down and up > 0 ? up : 0, n) / rma(tr, n)
+}
+function di_minus(n) {
+    up = change(high)
+    down = -change(low)
+    return 100 * rma(down > up and down > 0 ? down : 0, n) / rma(tr, n)
+}
+function adx(n) {
+    a = di_plus(n)
+    b = di_minus(n)
+    return rma(a + b == 0 ? 0 : 100 * abs(a - b) / (a + b), n)
+}
+function roc(x, n) {
+    return 100 * (x / x[n] - 1)
+}
+function zscore(x, n) {
+    return (x - sma(x, n)) / stdev(x, n)
+}
+function rising(x, n) {
+    return count(x > x[1], n) == n
+}
+function falling(x, n) {
+    return count(x < x[1], n) == n
+}
+function day_sum(x) {
+    var s = 0
+    if new_day { s = 0 }
+    s += nz(x)
+    return s
+}
+function vwap() {
+    return day_sum(hlc3 * volume) / day_sum(volume)
+}
+function day_open() {
+    var v = na
+    if new_day { v = open }
+    return v
+}
+function day_high() {
+    var v = na
+    if new_day { v = high }
+    v = max(v, high)
+    return v
+}
+function day_low() {
+    var v = na
+    if new_day { v = low }
+    v = min(v, low)
+    return v
+}
+function last_day_high() {
+    var now = na
+    var before = na
+    if new_day {
+        before = now
+        now = high
+    }
+    now = max(now, high)
+    return before
+}
+function last_day_low() {
+    var now = na
+    var before = na
+    if new_day {
+        before = now
+        now = low
+    }
+    now = min(now, low)
+    return before
+}
+function last_day_close() {
+    var before = na
+    if new_day { before = close[1] }
+    return before
+}
+function in_time(from, until) {
+    return from <= until ? time >= from and time < until : time >= from or time < until
+}

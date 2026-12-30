@@ -1,0 +1,36 @@
+[workspace]
+members = ["crates/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.3.0"
+edition = "2021"
+license = "UNLICENSED"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net"] }
+tokio-tungstenite = "0.30"
+futures-util = "0.3"
+prost = "0.14"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+thiserror = "2"
+
+[profile.dev]
+debug = 0
+[profile.dev.package."*"]
+debug = 0
+
+[profile.quick]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+[profile.quick.package.af-app]
+opt-level = 1
+codegen-units = 64
+
+[profile.fast]
+inherits = "release"
+lto = false
+codegen-units = 16

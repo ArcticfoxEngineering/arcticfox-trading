@@ -1,0 +1,116 @@
+in|16|Column 1 Numbers Bars Text|list|2|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|17|Column 1 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|18|Column 1 Background Coloring Method|list|1|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|19|Column 1 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|20|Column 1 Range 3 Up Color|color|1554815|
+in|21|Column 1 Range 2 Up Color|color|1282919|
+in|22|Column 1 Range 1 Up Color|color|1141071|
+in|23|Column 1 Range 0 Up Color|color|1195832|
+in|24|Column 1 Range 0 Down Color|color|4595759|
+in|25|Column 1 Range 1 Down Color|color|8006211|
+in|26|Column 1 Range 2 Down Color|color|11744858|
+in|27|Column 1 Range 3 Down Color|color|15746924|
+in|28|Column 2 Numbers Bars Text|list|0|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|29|Column 2 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|30|Column 2 Background Coloring Method|list|0|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|31|Column 2 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|32|Column 2 Range 3 Up Color|color|1554815|
+in|33|Column 2 Range 2 Up Color|color|1282919|
+in|34|Column 2 Range 1 Up Color|color|1141071|
+in|35|Column 2 Range 0 Up Color|color|1195832|
+in|36|Column 2 Range 0 Down Color|color|4595759|
+in|37|Column 2 Range 1 Down Color|color|8006211|
+in|38|Column 2 Range 2 Down Color|color|11744858|
+in|39|Column 2 Range 3 Down Color|color|15746924|
+in|40|Column 3 Numbers Bars Text|list|0|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|41|Column 3 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|42|Column 3 Background Coloring Method|list|0|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|43|Column 3 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|44|Column 3 Range 3 Up Color|color|1554815|
+in|45|Column 3 Range 2 Up Color|color|1282919|
+in|46|Column 3 Range 1 Up Color|color|1141071|
+in|47|Column 3 Range 0 Up Color|color|1195832|
+in|48|Column 3 Range 0 Down Color|color|4595759|
+in|49|Column 3 Range 1 Down Color|color|8006211|
+in|50|Column 3 Range 2 Down Color|color|11744858|
+in|51|Column 3 Range 3 Down Color|color|15746924|
+in|52|Pullback Column 1 Numbers Bars Text|list|0|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|53|Pullback Column 1 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|54|Pullback Column 1 Background Coloring Method|list|0|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|55|Pullback Column 1 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|56|Pullback Column 2 Numbers Bars Text|list|0|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|57|Pullback Column 2 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|58|Pullback Column 2 Background Coloring Method|list|0|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|59|Pullback Column 2 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|60|Pullback Column 3 Numbers Bars Text|list|0|No Text;Ask Vol Bid Vol Difference;Volume;Trades;Bid Vol x Ask Vol;Dominant Side Volume Percent;Price;Ask Vol Bid Vol Difference Diagonal
+in|61|Pullback Column 3 Background Type|list|0|Full Background;Background On Dominant Side;Background on Dominant Side Outline;Volume Profile;Volume Profile Outline;Right Aligned Volume Profile;Right Aligned Volume Profile Outline;Ask Bid Difference Profile;Ask Bid Difference Profile Outline;Right Aligned Ask Bid Difference Profile;Right Aligned Ask Bid Difference Profile Outline;Ask/Bid Volume Split Profile;Ask/Bid Volume Split Profile Outline;Ask/Bid Volume Split Profile Across Bid & Ask;Ask/Bid Volume Split Profile Across Bid & Ask Outline;Volume Profile Across All Columns;Volume Profile Outline Across All Columns
+in|62|Pullback Column 3 Background Coloring Method|list|0|None - Transparent;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|63|Pullback Column 3 Text Coloring Method|list|0|None;Based on Volume Percentage;Based on Trades Percentage;Based on AskVol/BidVol Percentage;Based on Dominant AskVol BidVol To Volume At Price Percentage;Based on Above/At or Below Last;Based on Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant Side AskVol BidVol Percentage;Based on Diagonal Dominant AskVol BidVol To Volume At Price Percentage;Based on Diagonal Dominant AskVol BidVol Difference - Actual;Based on AskVol BidVol Diagonal Difference Percentage of Bar Range;Based on Volume - Actual;Based on Trades - Actual;Based on Dominant AskVol BidVol - Actual;Based on AskVol BidVol Difference - Actual;Based on Separate Ask Volume Bid Volume - Actual;Based on Separate Diagonal AskVol BidVol Percentage;Based on Separate AskVol BidVol Percentage;Based on Dominant Total Volume - Actual;Based on AskVol BidVol Difference Percentage of Max Dominant Side;Based on Diagonal Dominant AskVol BidVol - Actual
+in|64|Default Text Color|color|15134197|
+in|65|Highlight Minimum Value In|list|0|No Columns;Column 1;Column 2;Column 3;All Columns
+in|66|Minimum Highlight Color|color|16766282|
+in|67|Minimum Highlight Line Width|num|2|
+in|68|Highlight Maximum Value In|list|0|No Columns;Column 1;Column 2;Column 3;All Columns
+in|69|Maximum Highlight Color|color|16766282|
+in|70|Maximum Highlight Line Width|num|2|
+in|71|Highlight Point Of Control In|list|0|No Columns;Column 1;Column 2;Column 3;All Columns
+in|72|Point Of Control Highlight Color|color|16766282|
+in|73|Point Of Control Highlight Line Width|num|2|
+in|126|Highlight Equal Bid and Ask Volumes In|list|0|No Columns;Column 1;Column 2;Column 3;All Columns
+in|127|Equal Bid and Ask Volumes Highlight Color|color|16766282|
+in|128|Equal Bid and Ask Volumes Line Width|num|2|
+in|74|Open and Close Marker Style|list|1|None;Arrows On Price;Vertical Bars On Price;Open To Close Boxes;Candlestick Body Filled;Candlestick Body Outline;Candlestick Outline
+in|75|Place Open Marker / Boxes In|list|0|No Column;Column 1;Column 2;Column 3
+in|76|Place Close Marker In|list|0|No Column;Column 1;Column 2;Column 3
+in|77|Open Marker / Up Box Color|color|12579466|
+in|78|Close Marker / Down Box Color|color|12579466|
+in|79|Single Value Text Alignment|list|0|Right;Center;Left
+in|80|Bold/Highlight Last Trade Price|list|0|None;Bold Only;Highlight Only;Bold and Highlight
+in|4|Last Trade Bid Highlight Color|color|16731507|
+in|5|Last Trade Ask Highlight Color|color|2876320|
+in|81|Bid / Ask Bold Threshold (0-disables)|num|0|
+in|82|Numbers Separator Character|list|1|x;|;Space;Two Spaces;Three Spaces;Four Spaces;Space x Space
+in|83|Font Size Mode|list|0|Same as Chart Font;Automatic with Minimum/Maximum Limits
+in|2|Maximum Font Size for Automatic Font Size|num|50|
+in|3|Minimum Font Size for Automatic Font Size|num|8|
+in|84|Show Historical Pullback AskVolume BidVolume Difference|bool|0|
+in|85|Historical High Pullback Color|color|3124861|
+in|87|Historical Low Pullback Color|color|14176366|
+in|89|Historical Pullback Font Size|num|0|
+in|90|Draw Historical Pullback Separator|bool|1|
+in|15|Determine Maximum/Minimum Values for Coloring From|list|0|Bar Data;Daily Data
+in|91|Column 1 Percent Compare Thresholds|text|.25, .50, .75|
+in|92|Column 2 Percent Compare Thresholds|text|.25, .50, .75|
+in|93|Column 3 Percent Compare Thresholds|text|.25, .50, .75|
+in|94|Bid/Ask Volume Text Threshold|num|0|
+in|95|Bid/Ask Minimum Volume Compare Threshold|num|0|
+in|96|Enable Diagonal Zero Bid/Ask Compares|bool|0|
+in|99|Highlight Maximum/Minimum Value Based On|list|0|Automatic;Total Volume;Bid Volume;Ask Volume;Bid Volume Or Ask Volume;Ask Volume Bid Volume Difference;Number Of Trades;Price
+in|100|Candlestick Outline Width|num|2|
+in|101|Pullback Column Right Offset in Pixels|num|0|
+in|102|Volume Profile Bars Length Relative to All Visible Bars|bool|0|
+in|103|Use Separate Colors for Text Coloring Method|bool|0|
+in|104|Range 3 Up Color for Text|color|1554815|
+in|105|Range 2 Up Color for Text|color|1282919|
+in|106|Range 1 Up Color for Text|color|1141071|
+in|107|Range 0 Up Color for Text|color|1195832|
+in|108|Range 0 Down Color for Text|color|4595759|
+in|109|Range 1 Down Color for Text|color|8006211|
+in|110|Range 2 Down Color for Text|color|11744858|
+in|111|Range 3 Down Color for Text|color|15746924|
+in|112|Column 1 Actual Volume Compare Thresholds|text|100, 200, 300|
+in|113|Column 2 Actual Volume Compare Thresholds|text|100, 200, 300|
+in|114|Column 3 Actual Volume Compare Thresholds|text|100, 200, 300|
+in|115|Highlight Nonzero Bid&Ask Volume at High/Low|list|0|No Columns;Column 1;Column 2;Column 3;All Columns
+in|125|Highlight Nonzero Bid&Ask at High/Low in Pullback Columns|bool|1|
+in|7|Highlight Nonzero Bid&Ask at High/Low Threshold|num|0|
+in|116|Use Large Number Volume Formatting|bool|0|
+in|117|Default Background Color|color|1713203|
+in|118|Require 1 Tick Intraday Data Storage Time Unit|bool|1|
+in|119|Outline Width for Background Types|num|1|
+in|122|Ignore 0 Values for Minimum Highlight|bool|0|
+in|124|Ignore High and Low Prices for Highlight Minimum Value In|bool|0|
+in|123|Spacing Adjustment Value|num|3|
+sg|1|Pullback Column Divider Line|Visible|Solid|2|808080|
+sg|2|POC Extension Lines Until Future Intersection|Ignore|Solid|1|0000ff|
+sg|3|Nonzero Bid&Ask Vol at High/Low Highlight & Extension Lines|Visible|Solid|2|0000ff|ff8000

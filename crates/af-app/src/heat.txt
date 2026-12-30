@@ -1,0 +1,705 @@
+==|arcticfox.hm_absorption|Heatmap: Absorption|
+in|20|Minimum Volume (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|24|
+in|1|Levels The Price Has To Come Back|num|4|
+in|2|Levels That Hold Together|num|1|
+in|22|Show|list|0|Buyers And Sellers;Buyers Who Held;Sellers Who Held
+in|3|Show A Test That Is Still Going On|bool|1|
+in|23|Text|bool|1|
+in|24|Line From The Level On|list|1|None;Until The Price Goes Through;To The Right Edge
+in|25|Size Of The Largest Mark In Pixels|num|30|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Buyers Held|Visible|Solid|2|2be3a0|
+sg|2|Sellers Held|Visible|Solid|2|ff4d73|
+==|arcticfox.hm_sweeps|Heatmap: Sweeps|
+in|4|Levels One Order Takes At Least|num|3|
+in|20|Minimum Volume (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|30|
+in|22|Show|list|0|Bought And Sold;Bought;Sold
+in|23|Text|bool|1|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Bought|Visible|Solid|3|22d3ee|
+sg|2|Sold|Visible|Solid|3|ff9d4d|
+==|arcticfox.hm_large_lots|Heatmap: Large Lots|
+in|20|Minimum Volume (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|30|
+in|22|Show|list|0|Bought And Sold;Bought;Sold
+in|23|Text|bool|1|
+in|24|Line From The Order On|list|0|None;Until The Price Goes Through;To The Right Edge
+in|25|Size Of The Largest Mark In Pixels|num|28|
+in|5|Newest Orders In A List|num|10|
+in|30|Place Of The List|list|0|Upper Left;Upper Right;Lower Left;Lower Right
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Bought|Visible|Solid|2|7ee0ff|
+sg|2|Sold|Visible|Solid|2|ffb86b|
+==|arcticfox.hm_stop_runs|Heatmap: Stop Runs|
+in|6|Orders Of One Side In A Row At Least|num|6|
+in|4|Levels At Least|num|4|
+in|20|Minimum Volume (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|14|
+in|22|Show|list|0|Up And Down;Up;Down
+in|23|Text|bool|1|
+in|26|Transparency In Percent|num|55|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Up|Visible|Solid|2|b8f34a|
+sg|2|Down|Visible|Solid|2|ff5fa2|
+==|arcticfox.hm_stops_icebergs|Heatmap: Stops And Icebergs|
+in|7|Show|list|0|Stops And Icebergs;Stops;Icebergs
+in|8|Icebergs Come From|list|0|The Exchange, Else Estimated;The Exchange Only;Estimated From The Book
+in|9|Join Executions Within Milliseconds|num|250|
+in|20|Minimum Volume Of Stops (0 = Automatic)|num|0|
+in|10|Minimum Volume Of Icebergs (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|30|
+in|23|Text|bool|1|
+in|24|Line From The Price On|list|0|None;Until The Price Goes Through;To The Right Edge
+in|25|Size Of The Largest Mark In Pixels|num|26|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Stop Orders That Bought|Visible|Solid|2|39d0ff|
+sg|2|Stop Orders That Sold|Visible|Solid|2|ff8a3d|
+sg|3|Iceberg Of A Buyer|Visible|Solid|2|49f2a5|
+sg|4|Iceberg Of A Seller|Visible|Solid|2|ff5c8a|
+==|arcticfox.hm_stops_icebergs_bars|Heatmap: Stops And Icebergs Sub-Chart|below
+in|7|Show|list|0|Stops And Icebergs;Stops;Icebergs
+in|8|Icebergs Come From|list|0|The Exchange, Else Estimated;The Exchange Only;Estimated From The Book
+sg|1|Stop Orders That Bought|Visible|Solid|1|39d0ff|
+sg|2|Stop Orders That Sold|Visible|Solid|1|ff8a3d|
+sg|3|Icebergs Of Buyers|Visible|Solid|1|49f2a5|
+sg|4|Icebergs Of Sellers|Visible|Solid|1|ff5c8a|
+==|arcticfox.hm_strength|Heatmap: Strength|below
+in|31|Seconds|num|30|
+in|11|Weight Of Aggressive Volume|num|40|
+in|12|Weight Of Absorption|num|20|
+in|13|Weight Of Sweeps|num|20|
+in|14|Weight Of Orders Added And Pulled|num|20|
+in|15|Draw|list|0|Bars;Line
+sg|1|Buyers Are Stronger|Visible|Solid|1.5|2be3a0|
+sg|2|Sellers Are Stronger|Visible|Solid|1.5|ff4d73|
+==|arcticfox.hm_imbalance|Heatmap: Book And Volume Imbalance|below
+in|16|Levels Of The Book On Each Side|num|20|
+in|31|Seconds Of Volume|num|30|
+sg|1|Book Imbalance|Line|Solid|1.5|9aa8ff|
+sg|2|Volume Imbalance|Line|Solid|1.5|ffe066|
+==|arcticfox.hm_cvd|Heatmap: CVD By Order Size|below
+in|18|Small Orders Are Below (0 = Automatic)|num|0|
+in|19|Large Orders From (0 = Automatic)|num|0|
+in|32|Begin|list|0|Visible Time;Session;All Data
+sg|1|All Orders|Line|Solid|2|f5e663|
+sg|2|Small Orders|Line|Solid|1|7f8db0|
+sg|3|Middle Orders|Line|Solid|1|3b9dff|
+sg|4|Large Orders|Line|Solid|2|c77dff|
+sg|5|Stop Orders|Hidden|Solid|1.5|39d0ff|
+sg|6|Icebergs|Hidden|Solid|1.5|49f2a5|
+==|arcticfox.hm_liquidity|Heatmap: Liquidity Tracker|below
+in|33|Show|list|0|Added Minus Pulled;Added And Pulled;Sizes At Rest
+in|16|Levels Of The Book On Each Side|num|20|
+in|31|Seconds|num|5|
+sg|1|Bids|Visible|Solid|1.5|2be3a0|
+sg|2|Asks|Visible|Solid|1.5|ff4d73|
+==|arcticfox.hm_liquidity_marks|Heatmap: Liquidity Changes|
+in|34|Show|list|0|Added And Pulled;Added;Pulled
+in|20|Minimum Size (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|60|
+in|16|Levels Of The Book On Each Side|num|60|
+in|23|Text|bool|0|
+in|25|Size Of The Largest Mark In Pixels|num|18|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Added To The Bids|Visible|Solid|2|2be3a0|
+sg|2|Added To The Asks|Visible|Solid|2|ff4d73|
+sg|3|Pulled From The Bids|Visible|Solid|2|8fd6b8|
+sg|4|Pulled From The Asks|Visible|Solid|2|ffa3b5|
+==|arcticfox.hm_liquidity_levels|Heatmap: Liquidity Levels|
+in|35|Levels On Each Side|num|5|
+in|36|Within Percent Of The Price|num|3|
+in|20|Minimum Size (0 = None)|num|0|
+in|37|Show How Long They Have Been There|bool|1|
+in|38|Name Those Out Of View At The Edges|bool|1|
+sg|1|Bids|Visible|Solid|1.5|49f2a5|
+sg|2|Asks|Visible|Solid|1.5|ff5c8a|
+==|arcticfox.hm_flow_map|Heatmap: Orders Without Market Makers|
+in|31|Seconds A Size Has To Stay|num|10|
+in|16|Levels From The Price That Count As Near|num|20|
+in|20|Minimum Size (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|30|
+in|97|Levels That Stay When The Price Comes Near|bool|1|
+in|98|Sizes Added Into The Price|bool|1|
+in|99|Trades Against Them|bool|1|
+in|27|The Rest Of The Heatmap|list|0|Leave As It Is;Dim;Hide;Mark Sizes Of Market Makers
+in|23|Text|bool|1|
+in|26|Transparency In Percent|num|45|
+in|25|Size Of The Largest Mark In Pixels|num|22|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Bids That Stay|Visible|Solid|2|49f2a5|
+sg|2|Asks That Stay|Visible|Solid|2|ff5c8a|
+sg|3|Added To The Bids|Visible|Solid|2|22d3ee|
+sg|4|Added To The Asks|Visible|Solid|2|ff9d4d|
+sg|5|Sold Into Bids That Stay|Visible|Solid|2|b8f34a|
+sg|6|Bought Into Asks That Stay|Visible|Solid|2|c77dff|
+sg|7|Sizes Of Market Makers|Visible|Solid|1|8a96a8|
+==|arcticfox.hm_zones|Heatmap: Zones|
+in|39|Made From|list|3|Stops And Icebergs;Absorption;Large Orders;All Of Them
+in|41|Height In Levels|num|4|
+in|42|Events At Least|num|3|
+in|21|Largest Zones Per Hour|num|4|
+in|43|A Zone Ends When The Price Goes Through By Levels|num|4|
+in|44|Show Zones That Have Ended|bool|1|
+in|23|Text|bool|1|
+in|26|Transparency In Percent|num|78|
+in|40|Alert Sound When The Price Comes Back (0 = None)|num|0|
+sg|1|Buyers Were Active|Visible|Solid|1|2be3a0|
+sg|2|Sellers Were Active|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_profile|Heatmap: Volume Profile|
+in|32|Begin|list|0|Visible Time;Session;Anchor;Last Minutes
+in|45|Anchor Date|date|0|
+in|46|Anchor Time|time|0|
+in|56|Minutes|num|60|
+in|58|Side Of The Heatmap|list|1|Right;Left
+in|59|Width In Percent|num|18|
+in|60|Show|list|0|Volume;Bid And Ask Volume;Delta
+in|61|Value Area In Percent|num|70|
+in|62|Lines Over The Whole Width|bool|1|
+in|63|Show Prices And Volume|bool|1|
+in|26|Transparency In Percent|num|45|
+sg|1|Bid Volume, Volume|Visible|Solid|1|4f7cff|
+sg|2|Ask Volume|Visible|Solid|1|2be3a0|
+sg|3|Point Of Control|Line|Solid|2|ffb020|
+sg|4|Value Area High|Line|Dash|1|9aa8ff|
+sg|5|Value Area Low|Line|Dash|1|9aa8ff|
+==|arcticfox.hm_vwap|Heatmap: VWAP|
+in|32|Begin|list|1|Visible Time;Session;Anchor;Highest Price (Automatic);Lowest Price (Automatic);Largest Volume (Automatic)
+in|45|Anchor Date|date|0|
+in|46|Anchor Time|time|0|
+in|47|Standard Deviations Of Band 1 (0 = None)|num|1|
+in|48|Standard Deviations Of Band 2 (0 = None)|num|2|
+in|49|Standard Deviations Of Band 3 (0 = None)|num|0|
+in|63|Show Prices|bool|1|
+sg|1|VWAP|Line|Solid|2|ffe066|
+sg|2|Band 1|Line|Dash|1|9aa8ff|
+sg|3|Band 2|Line|Dash|1|c77dff|
+sg|4|Band 3|Line|Dot|1|c77dff|
+==|arcticfox.hm_ema_zones|Heatmap: EMA Zones|
+in|100|Seconds Of The First Average|num|60|
+in|101|Seconds Of The Second Average (0 = None)|num|180|
+in|102|Seconds Of The Third Average (0 = None)|num|600|
+in|26|Transparency Of The Zones In Percent|num|75|
+in|63|Show Prices|bool|1|
+in|103|Mark Where They Change Places|bool|1|
+in|23|Text|bool|1|
+in|40|Alert Sound When They Change Places (0 = None)|num|0|
+sg|1|First Average|Line|Solid|1.5|ffe066|
+sg|2|Second Average|Line|Solid|1.5|9aa8ff|
+sg|3|Third Average|Line|Solid|1.5|c77dff|
+sg|4|Quicker Average On Top|Visible|Solid|2|2be3a0|
+sg|5|Slower Average On Top|Visible|Solid|2|ff4d73|
+==|arcticfox.hm_trend_channel|Heatmap: Trend Channel|
+in|56|Minutes|num|10|
+in|104|Borders|list|0|Standard Deviations;Outermost Trades
+in|105|Standard Deviations|num|2|
+in|26|Transparency In Percent|num|85|
+in|106|Mark Where The Price Leaves It|bool|1|
+in|23|Text|bool|1|
+in|40|Alert Sound When The Price Leaves It (0 = None)|num|0|
+sg|1|Rising|Line|Solid|1.5|2be3a0|
+sg|2|Falling|Line|Solid|1.5|ff4d73|
+==|arcticfox.hm_dom|Heatmap: DOM Columns|
+in|50|Bids And Asks|bool|0|
+in|51|Sold And Bought|bool|1|
+in|52|Delta|bool|1|
+in|53|Volume|bool|0|
+in|54|Added And Pulled|bool|1|
+in|32|Traded Since|list|3|Visible Time;Session;All Data;Last Minutes
+in|56|Minutes|num|15|
+in|57|Added And Pulled During Seconds|num|30|
+in|55|Width Of A Column|num|54|
+sg|1|Bids, Bought|Visible|Solid|1|2be3a0|
+sg|2|Asks, Sold|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_pulse|Heatmap: Market Pulse|
+in|31|Seconds|num|30|
+in|16|Levels Of The Book On Each Side|num|20|
+in|30|Place|list|1|Upper Left;Upper Right;Lower Left;Lower Right
+sg|1|Buyers|Visible|Solid|1|2be3a0|
+sg|2|Sellers|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_bars|Heatmap: Bars|
+in|64|A Bar Ends After|list|0|Seconds;Volume;Range In Ticks;Renko Brick In Ticks;Delta
+in|65|Seconds, Volume Or Ticks|num|60|
+in|66|Draw As|list|0|Candles;Heikin Ashi;Footprint: Bid x Ask;Footprint: Volume;Footprint: Delta
+in|67|Imbalance From Percent|num|300|
+in|68|Delta Below The Bars|bool|1|
+in|69|Point Of Control|bool|1|
+in|26|Transparency In Percent|num|40|
+in|122|Mark A Bar With This Many Diagonal Imbalances (0 = None)|num|0|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Up, Ask Volume|Visible|Solid|1|39ff14|
+sg|2|Down, Bid Volume|Visible|Solid|1|bf5fff|
+sg|3|Point Of Control|Visible|Solid|2|ffb020|
+==|arcticfox.hm_prices|Heatmap: Price Levels|
+in|70|Own Prices (7400 Name; 7350.25 Name)|text||
+in|71|Day Before: High, Low, Close|bool|1|
+in|72|Day: Open, High, Low|bool|1|
+in|73|Week: High, Low|bool|0|
+in|74|First Hour: High, Low|bool|0|
+in|40|Alert Sound At Own Prices (0 = None)|num|0|
+in|107|File Of Prices (Price,Name On Each Line)|text||
+sg|1|Own Prices|Line|Solid|1.5|ffe066|
+sg|2|Day Before|Line|Dash|1|9aa8ff|
+sg|3|Day|Line|Dot|1|7ee0ff|
+sg|4|Week|Line|Dash-Dot|1|c77dff|
+sg|5|First Hour|Line|Dash|1|ff9d4d|
+==|arcticfox.hm_divergence|Heatmap: CVD Divergence|
+in|75|Seconds On Each Side Of A Turn|num|30|
+in|76|Turns To Look Back|num|3|
+in|77|Least Distance Of The Prices In Ticks|num|1|
+in|23|Text|bool|1|
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Lower Price, Higher CVD|Line|Solid|2|2be3a0|
+sg|2|Higher Price, Lower CVD|Line|Solid|2|ff4d73|
+==|arcticfox.hm_signals|Heatmap: Order Flow Signals|
+in|78|Absorption: A Level Held Against Heavy Trading|bool|1|
+in|79|Exhaustion: A New High Or Low Without Volume Behind It|bool|1|
+in|80|Momentum: Sweeps, Volume And Book On One Side|bool|1|
+in|81|Book Flip: The Heavy Side Of The Book Changes|bool|1|
+in|31|Seconds Of A Step|num|5|
+in|82|Show What Came After The Signals|bool|1|
+in|83|Seconds Later|num|60|
+in|30|Place|list|2|Upper Left;Upper Right;Lower Left;Lower Right
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Up|Visible|Solid|2|2be3a0|
+sg|2|Down|Visible|Solid|2|ff4d73|
+==|arcticfox.hm_correlation|Heatmap: Correlation|below
+in|84|Symbol|text||
+in|85|Minutes|num|10|
+in|86|Seconds Of A Step|num|5|
+in|87|Draw Its Price Over The Heatmap|bool|1|
+sg|1|Correlation|Line|Solid|1.5|22d3ee|
+sg|2|Price Of The Other Symbol|Line|Solid|1.5|ff9d4d|
+==|arcticfox.hm_exchanges|Heatmap: Best Prices Of Other Exchanges|
+in|88|Symbols (Empty = The Same Coin Elsewhere)|text||
+in|89|Draw|list|0|Best Bid And Ask;Middle
+in|90|Without Their Average Distance|bool|0|
+sg|1|First Symbol|Line|Solid|1.5|ffd166|
+sg|2|Second Symbol|Line|Solid|1.5|22d3ee|
+sg|3|Third Symbol|Line|Solid|1.5|c77dff|
+sg|4|Fourth Symbol|Line|Solid|1.5|ff9d4d|
+sg|5|Fifth Symbol|Line|Solid|1.5|b8f34a|
+sg|6|Sixth Symbol|Line|Solid|1.5|ff5fa2|
+==|arcticfox.hm_arbitrage|Heatmap: Prices Of Exchanges|
+in|88|Symbols (Empty = The Same Coin Elsewhere)|text||
+in|91|Fee Of Each Side In Percent|num|0.1|
+in|30|Place|list|1|Upper Left;Upper Right;Lower Left;Lower Right
+sg|1|Above 0|Visible|Solid|1|2be3a0|
+sg|2|Below 0|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_liquidations|Heatmap: Liquidations|
+in|88|Symbols (Empty = The Futures Of The Coin)|text||
+in|20|Minimum Size In Money (0 = Automatic)|num|0|
+in|21|Automatic: Largest Per Hour|num|60|
+in|23|Text|bool|1|
+in|25|Size Of The Largest Mark In Pixels|num|40|
+in|92|Show Totals|bool|1|
+in|30|Place Of The Totals|list|2|Upper Left;Upper Right;Lower Left;Lower Right
+in|40|Alert Sound (0 = None)|num|0|
+sg|1|Sold Short And Closed (Bought)|Visible|Solid|2|22d3ee|
+sg|2|Bought And Closed (Sold)|Visible|Solid|2|ff9d4d|
+==|arcticfox.hm_pl|Heatmap: P&L Tracker|
+in|30|Place|list|3|Upper Left;Upper Right;Lower Left;Lower Right
+sg|1|Profit|Visible|Solid|1|2be3a0|
+sg|2|Loss|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_trade|Heatmap: Execution Panel|
+in|93|Quantity|num|1|
+in|95|Attach Brackets|bool|1|
+in|94|Brackets In Ticks (Target/Stop; Target/Stop x Quantity)|text|8/6|
+in|96|Break Even Plus Ticks|num|1|
+in|30|Place|list|0|Upper Left;Upper Right;Lower Left;Lower Right
+sg|1|Buy|Visible|Solid|1|2be3a0|
+sg|2|Sell|Visible|Solid|1|ff4d73|
+==|arcticfox.hm_bm_market_explorer|Heatmap: Market Explorer|below
+in|200|Settings (mbo=0; trend=0; version=38)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_imbalance|Heatmap: Imbalance|below
+in|200|Settings (version=38)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_liquidity|Heatmap: Liquidity Tracker (Add-On)|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_hidden_orders|Heatmap: Hidden Orders|
+in|200|Settings (mode=native)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_trend|Heatmap: Trend Analyzer|
+in|200|Settings (atr=14; multiplier=3; bar=300; switch=3)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_price_alert|Heatmap: Price Alert|
+in|200|Settings (prices=)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_size|Heatmap: Size Filter|
+in|200|Settings (minSize=1; maxSize=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_percent|Heatmap: Size Percentage|
+in|200|Settings (percentage=20)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_change|Heatmap: Changed Orders|
+in|200|Settings (isShowOrdersThatChanged=true)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_id|Heatmap: Order ID|
+in|200|Settings (currentPatternType=Contains; patternMap=Contains:1)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_bysize|Heatmap: Distribution By Size|
+in|200|Settings (isSplit=true)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_invert|Heatmap: Price Inversion|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_bot|Heatmap: Bot Remover|
+in|200|Settings (sizeThreshold=5; priceChangesThreshold=3; lifeTimeThreshold=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_perprice|Heatmap: Orders Per Price|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_average|Heatmap: Average Order Size|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_duration|Heatmap: Duration Filter|
+in|200|Settings (seconds=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_of_canceled|Heatmap: Canceled Orders|
+in|200|Settings (seconds=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_stops_icebergs|Heatmap: Stops And Icebergs On Chart|
+in|200|Settings (version=0)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_icebergs|Heatmap: Icebergs On Chart|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_sit_subchart|Heatmap: Stops And Icebergs Sub-Chart (Add-On)|below
+in|200|Settings (version=0)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_stops_icebergs_tracker|Heatmap: Stops And Icebergs Tracker|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_stops_icebergs_alerts|Heatmap: Stops And Icebergs Alerts|
+in|200|Settings (auto=0)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_absorption|Heatmap: Absorption (Add-On)|
+in|200|Settings (version=0)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_absorption_fv|Heatmap: FV Absorption|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_block_orders|Heatmap: FV Block Orders|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_cvd_volume|Heatmap: FV CVD Volume|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_imbalance_fv|Heatmap: FV Imbalance|below
+in|200|Settings (percent=200; from=1; to=3)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_mph_alert|Heatmap: FV MPH Alert|below
+in|200|Settings (percent=300; ticks=6; count=2)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_pace_of_tape_fv|Heatmap: FV Pace Of Tape|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_range_bars|Heatmap: FV Footprint Range Bars|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_acvd|Heatmap: ACVD|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_agaggr|Heatmap: AG Aggressors|below
+in|200|Settings (threshold=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_agma|Heatmap: AG Moving Averages|
+in|200|Settings (seconds=30; price=1)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_deltaq|Heatmap: AG DeltaQ|below
+in|200|Settings (levels=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_paceoftape|Heatmap: Pace Of Tape|below
+in|200|Settings (a=3; b=100; seconds=2)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_balance|Heatmap: Balance Meter|below
+in|200|Settings (levels=5; mode=0)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_bookbracket|Heatmap: Book Bracket|
+in|200|Settings (volume=5)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_htape|Heatmap: Horizontal Tape|
+in|200|Settings (pro=1)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_footprint|Heatmap: Footprint|
+in|200|Settings (seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_liquidity_tracker|Heatmap: Liquidity Tracker Pro|below
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_marketwatch|Heatmap: Market Watch|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_wma|Heatmap: Book WMA|
+in|200|Settings (levels=5)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_bollinger|Heatmap: Bollinger|
+in|200|Settings (period=20; deviation=2; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_keltner|Heatmap: Keltner|
+in|200|Settings (period=20; atr=10; width=1.5; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_dtrend|Heatmap: D-Trend|
+in|200|Settings (length=20; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_sma|Heatmap: SMA|
+in|200|Settings (period=21; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_ema|Heatmap: EMA|
+in|200|Settings (period=21; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_lwma|Heatmap: LWMA|
+in|200|Settings (period=21; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_aema|Heatmap: AEMA|
+in|200|Settings (period=21; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_cci|Heatmap: CCI|below
+in|200|Settings (period=20; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_vwap|Heatmap: VWAP (Add-On)|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_vwap_moving|Heatmap: Moving VWAP|
+in|200|Settings (period=1000)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_valines|Heatmap: Value Area Lines|
+in|200|Settings (percent=70)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_stochastic|Heatmap: Stochastic|below
+in|200|Settings (k=5; d=3; slowing=3; seconds=60)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_stochpower|Heatmap: StochPower|below
+in|200|Settings (period=10; seconds=30)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_heikin|Heatmap: Heikin Ashi|
+in|200|Settings (seconds=5)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_renko|Heatmap: Renko|
+in|200|Settings (ticks=10)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_mazones|Heatmap: MA Zones|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_consolidate|Heatmap: Consolidated Trades|
+in|200|Settings (min=1)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_notes|Heatmap: Price Lines From File|
+in|200|Settings (file=price-lines.csv; symbol=)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_kb_vwap|Heatmap: Session VWAP (KB)|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_dom|Heatmap: DOM Ladder|
+in|200|Settings (resetMs=5000)|text||
+in|23|Text|bool|1|
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_multi|Heatmap: Arb Monitor|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+in|88|Symbols (empty: the other contract)|text||
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_overlay|Heatmap: Price Overlay|
+in|200|Settings (name=value; name=value)|text||
+in|23|Text|bool|1|
+in|88|Symbol (empty: the related future)|text||
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|
+==|arcticfox.hm_bm_multibook|Heatmap: Multibook|
+in|200|Settings (multiplier=0)|text||
+in|23|Text|bool|1|
+in|88|Symbols (empty: the other contract)|text||
+sg|1|Buy Or Bid|Visible|Solid|1.5|2be3a0|
+sg|2|Sell Or Ask|Visible|Solid|1.5|ff4d73|
+sg|3|Other|Visible|Solid|1.5|ffe066|

@@ -1,0 +1,19 @@
+use af_sdk::*;
+
+fn simple_ma(sc: &mut Ctx) {
+    let n = sc.input_int(0, "Length", 20, 1..=5000) as usize;
+    sc.subgraph(0, "MA", Draw::Line, rgb(255, 170, 0), 2);
+    if sc.set_defaults() {
+        return;
+    }
+    let i = sc.index();
+    if i + 1 < n {
+        return;
+    }
+    let s: f64 = (0..n).map(|k| sc.close(i - k)).sum();
+    sc.sg(0)[i] = s / n as f64;
+}
+
+export_studies! {
+    ("user.{{NAME}}", "{{NAME}}", 1, simple_ma),
+}

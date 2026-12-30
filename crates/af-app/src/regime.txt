@@ -1,0 +1,27 @@
+in|1|Mode|list|0|Master;Follower
+in|2|Regime Source Chart Number|chart|1|
+in|3|Regime Source Study ID (0 = First)|num|0|
+in|4|Profile Study ID 1 (0 = Automatic)|num|0|
+in|5|Profile Study ID 2 (0 = Automatic)|num|0|
+in|6|Profile Study ID 3 (0 = Automatic)|num|0|
+in|7|Most Profiles Back|num|20|
+in|8|When A Line Is Touched|list|0|Remove;Dim
+in|9|Medium Value Area From (Ticks)|num|30|
+in|10|Medium Value Area To (Ticks)|num|60|
+in|11|Wide Value Area From (Ticks)|num|70|
+in|15|Font Size Of The Labels|num|9|
+in|16|Place Of The Regime Panel|list|0|Upper Left;Upper Right;Lower Left;Lower Right
+in|17|Alert When An Untouched Line Is Touched|bool|0|
+in|18|Alert Sound|num|1|
+in|19|Show Levels Out Of View (Tags At The Edge)|bool|1|
+in|20|Show Actions FD/BRK|bool|1|
+sg|1|Era|Ignore|Solid|1|2d8cf5|
+sg|2|Market|Ignore|Solid|1|22d3ee|
+sg|3|Trend10|Ignore|Solid|1|8b7cff|
+sg|4|META|Ignore|Solid|1|ffb020|
+sg|5|ER60|Ignore|Solid|1|2be3a0|
+sg|6|ER60 Threshold|Ignore|Solid|1|ff9d4d|
+sg|7|FD|Line|Solid|2|2d8cf5|
+sg|8|BRK|Line|Solid|2|f59123|
+sg|9|Neutral|Line|Dash|1|8c94a0|
+sg|10|Touched|Line|Dot|1|5f6673|

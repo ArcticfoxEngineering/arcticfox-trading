@@ -1,0 +1,127 @@
+name=Français
+book=Manuel
+news=Nouveautés
+keys=Menus et raccourcis
+lang=Langue
+find=Rechercher
+none=Aucun résultat
+intro=Du premier lancement à vos propres indicateurs. Les menus et réglages portent les noms affichés par le programme.
+hint=Les ordres sont simulés. Rien n'est envoyé à un courtier.
+menu=Commande
+key=Raccourci
+only=La liste des changements est en anglais.
+# Lancer le programme
+Décompressez le programme dans un dossier où vous pouvez écrire et gardez ses fichiers ensemble. Réglages, chartbooks et données restent dans ce dossier.
+1. Lancez `arcticfox.exe`.
+1. Un second lancement ramène la fenêtre ouverte au premier plan.
+! `File > New Instance` ouvre un second programme avec ses propres réglages et données.
+# S'y retrouver
+La ligne du haut trouve tout : symboles, commandes, indicateurs et réglages. Les graphiques d'un chartbook sont côte à côte.
+1. Appuyez sur `Space`, tapez un mot comme `replay` ou `bollinger`, puis Enter. La ligne vide montre tous les menus.
+1. Tapez des lettres sur un graphique, par exemple `NQ`, pour changer son symbole ou ouvrir un nouveau graphique.
+1. `1` à `9` vont à un graphique. `Enter`, ou un double-clic sur son titre, l'affiche seul puis revient.
+1. Faites glisser un titre sur un autre graphique pour les échanger. Faites glisser l'espace entre les graphiques, ou appuyez sur `Shift` avec une flèche, pour changer leur taille.
+1. `Global Settings > General Settings > GUI`, ligne `Display`, rétablit les menus et les barres de contrôle. `Ctrl-F10` n'affiche que la barre de menus.
+1. La barre du bord gauche contient les outils de dessin dans tous les affichages. Les deux boutons à son extrémité inférieure changent l'affichage et les couleurs. `Window > Control Bars > Drawing Tools at the Left` la masque.
+! Deux cases sur la même page activent un effet de verre pour les fenêtres et pour les graphiques. Il s'arrête de lui-même quand le dessin devient lent.
+# Se connecter aux données
+Le programme a besoin d'un service de données. Deux d'entre eux ne demandent aucun compte.
+1. Ouvrez `Global Settings > Data/Trade Service Settings`.
+1. Choisissez `Simulated Data` pour des prix fictifs, `Free Exchanges` pour les marchés crypto en direct, ou `Rithmic Trading` avec votre propre identifiant.
+1. Avec Rithmic, ne laissez qu'une seule carte réseau active, une carte physique, avant la première connexion.
+1. Appuyez sur OK, puis `File > Connect to Data Feed` (`F11`).
+! Un identifiant Rithmic ne fonctionne que dans un programme à la fois. Fermez d'abord l'autre programme.
+# Connexion Rithmic (code 13)
+Rithmic lie un compte à la carte réseau de la première connexion réussie. Si une autre carte est lue plus tard, par exemple celle d'un VPN, la connexion est en général refusée avec le code 13 (permission denied).
+1. Désactivez les cartes VPN, virtuelles et Bluetooth dans les connexions réseau de Windows.
+1. Laissez active une seule carte physique, celle de la première connexion.
+1. Vérifiez l'identifiant, le mot de passe et le serveur. S'ils sont faux, le même code peut apparaître.
+1. Reconnectez-vous avec `F11`.
+1. `Global Settings > Data/Trade Service Settings`, page `Rithmic Connection Helper`, affiche les cartes et indique si la carte a changé depuis la dernière connexion réussie. `Make Primary` demande à Windows d'en placer une en premier.
+! `Make Primary` ne change que l'ordre des cartes, jamais une adresse MAC. Cela peut aider, sans garantie. Avec un VPN actif, le trafic peut alors passer en dehors du VPN. `Undo` rétablit l'ordre précédent.
+# Ouvrir un graphique
+Un graphique montre un symbole. Les graphiques sont rangés dans des chartbooks, affichés en onglets.
+1. `File > Find Symbol` : tapez un symbole comme `ESH7-CME` ou `BTCUSDT-BINANCE`, ou un produit comme `ES`, puis appuyez sur Search.
+1. Choisissez le contrat et ouvrez un graphique intrajournalier ou historique.
+1. `Ctrl-S` enregistre le chartbook.
+# Déplacer et mettre à l'échelle
+1. Faites glisser le graphique pour le déplacer. La molette fait défiler ; avec `Ctrl`, elle change l'écart entre les barres.
+1. Faites glisser l'échelle des prix ou du temps pour l'étirer.
+1. Un double-clic sur une échelle rétablit la plage automatique.
+1. `End` revient à la dernière barre.
+! Le bouton à gauche du titre du graphique, ou un clic droit, ouvre le menu du graphique.
+# Barres et réglages
+1. `Chart > Bar Periods` contient les périodes courantes. `Custom` propose aussi des barres en ticks, volume, range, Renko et autres.
+1. `Chart > Chart Settings` (`F5`) a des pages pour le symbole, les jours à charger, les horaires, l'échelle et plus.
+1. Tapez un mot dans Search pour trouver un réglage sur n'importe quelle page.
+# Indicateurs
+1. Ouvrez `Analysis > Indicators` (`F6`).
+1. Cherchez un nom, par exemple `Moving Average`, et ajoutez-le.
+1. Settings permet de changer les entrées, les couleurs et la région où il est dessiné.
+! Enregistrez un groupe d'indicateurs comme collection. Elle figure ensuite dans le menu Analysis de chaque graphique.
+# Volume et profil de marché
+1. `Volume Profile` montre le volume à chaque prix, avec le point de contrôle et la zone de valeur.
+1. `TPO Profile Chart` transforme le graphique en profil de marché.
+1. `Numbers Bars` écrit le volume au bid et à l'ask dans chaque barre.
+1. Dans `Chart Settings`, `Footprint When Zoomed In` montre le footprint dès qu'une barre atteint la largeur donnée par `Footprint From Bar Spacing`. En dézoomant, les barres reviennent.
+1. `Tools > Draw Volume Profile` et `Tools > Draw Anchored VWAP` mesurent à partir de l'endroit choisi.
+! Le volume par prix demande des données tick. Le service décide du nombre de jours disponibles.
+# Carte thermique du marché
+`Chart > Market Heatmap` montre le carnet d'ordres dans le temps : les lignes claires sont de gros ordres en attente, les boules sont des transactions.
+1. Connectez-vous et ouvrez un graphique intrajournalier.
+1. Activez la carte thermique et laissez-la tourner.
+1. Quand vous dézoomez, la colonne du carnet d'ordres à droite regroupe les prix voisins pour que les nombres restent lisibles. `x10` en tête signifie dix ticks par ligne. `Chart Settings`, `Order Book Column: Ticks Per Row`, fixe un nombre ; `1` désactive le regroupement.
+! La plupart des services ne fournissent pas le carnet passé : l'image commence donc quand le programme a vu le marché.
+# Dessiner
+1. Choisissez un outil dans le menu `Tools` ou dans la barre de gauche, puis cliquez sur le graphique.
+1. Cliquez sur un dessin pour le sélectionner, faites glisser ses points pour le modifier, double-cliquez pour ses réglages.
+1. `Delete` supprime le dessin sélectionné. `Ctrl-Alt-Z` annule le dernier changement.
+# Trading simulé
+Chaque ordre est exécuté dans le programme aux prix du marché. Aucun ordre ne peut atteindre un courtier.
+1. `Trade > Open Trade Window For Chart` : fixez quantité, objectif et stop, puis achetez ou vendez.
+1. `Trade > Trading Chart DOM On` place le carnet d'ordres et vos ordres à côté du graphique.
+1. `Trade > General Trade Settings` limite la position et la perte du jour, et peut exiger un stop.
+! `Trade > AutoTrade System Bar Based BackTest` teste les indicateurs de trading d'un graphique sur le passé.
+# Alertes et tableaux de cotations
+1. `Chart > Add Symbol Alert` prévient quand un prix est atteint.
+1. Dans les réglages d'un graphique ou d'un indicateur, page Alert, une formule comme `=C > ID2.SG1` déclenche une alerte.
+1. `File > New Quote Board` liste des symboles avec leurs prix en direct. Le menu Quote enregistre et charge la liste.
+# Choisir un affichage
+`Global Settings > General Settings > GUI`, ligne `Display`, en propose dix. Graphiques, indicateurs et fonctions sont les mêmes partout, et chacun garde sa propre disposition.
+1. `One Chart, Functions At The Edges` : maintenez `Space` pour les fonctions sur les quatre bords, `Tab` pour voir tous les graphiques.
+1. `Events Of All Charts` : l'événement le plus récent de tous les graphiques est en tête. `J` avance, `K` recule.
+1. `One Price Axis For All Lanes` : lettres du profil, graphique, footprint et ordres en attente partagent une échelle de prix. `Tab` passe à la bande suivante.
+1. `Table: Symbols And Views` : une ligne par symbole, une colonne par type de graphique. Un indicateur ajouté vaut pour toute la colonne.
+1. `Tracks On One Time Axis` : tous les graphiques bougent ensemble dans le temps, avec les nouvelles et vos ordres en dessous.
+1. `Journal: A Page For Every Day` : écrivez votre plan au-dessus des graphiques. Un prix qui y figure devient une ligne sur le graphique.
+1. `Boxes And Wires` : tirez un câble d'un indicateur vers un autre et celui-ci le lit à la place du prix.
+1. `Map: Every Chart Has A Place` : faites glisser le fond pour vous déplacer, tournez la molette pour vous approcher. `1` à `4` vont du bureau entier aux détails.
+! `Command Line And Tiles` est le premier affichage et `Menus And Control Bars` l'affichage classique.
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`) répond à ce que vous tapez avec des mots simples. Chaque réponse s'ouvre à droite de la précédente.
+1. Tapez une question, par exemple `gold`, `calendar today`, `es chart 5m`, puis appuyez sur Enter. `Backspace` dans la ligne vide ferme la dernière colonne.
+1. `help` affiche toutes les commandes. L'étoile garde une page dans les favoris.
+1. Ajoutez l'indicateur `Economic Calendar` à un graphique : une carte annonce une publication cinq minutes avant, puis affiche le résultat.
+1. `Global Settings > General Settings`, ligne `Terminal Display`, en propose quatre : une suite de réponses, des panneaux fixes, une page de une avec des rubriques et un bureau pour les publications.
+! Les prévisions viennent de Forex Factory, les résultats des organismes officiels. Un tiret signifie qu'aucune source officielle n'est lue.
+# Sociétés, portefeuille et comptes personnels
+Tout cela se tape dans le Terminal. La plupart ne demandent aucun compte.
+1. `company aapl`, `financials aapl` et `owners aapl` lisent les rapports officiels des sociétés. `screen` cherche parmi elles.
+1. `portfolio` garde vos positions sur cet ordinateur. `performance` et `scenario` montrent le résultat et l'effet d'un choc.
+1. `export` écrit la page dans un fichier Excel. `excel on` permet à Excel, sur cet ordinateur, de lire des pages tant que le programme tourne.
+1. `accounts` montre quels comptes personnels peuvent ajouter actions, options sur actions, titres de presse, obligations et une IA, et le nom de chaque clé.
+1. `sample` après une telle commande, par exemple `stocks sample`, montre la page avec des chiffres inventés.
+! Les clés se trouvent dans `config.toml`. Ne partagez pas ce fichier. Les questions à l'IA sont payantes chez son fournisseur.
+# Relecture
+1. `Chart > Replay Chart > Replay Chart (Control Panel)` (`Ctrl-R`) : choisissez le début et la vitesse.
+1. Les ordres passés pendant une relecture vont sur un compte à part.
+# Vos indicateurs
+1. Ouvrez `Analysis > Indicator Editor` (`Ctrl-F6`).
+1. Un script tient en quelques lignes et fonctionne dès que vous l'enregistrez.
+1. Les projets en Rust ou C++ deviennent des DLL ; il vous faut votre propre compilateur.
+! Une DLL a tous les droits du programme. N'utilisez que celles que vous avez compilées ou que vous connaissez.
+# Enregistrer, sauvegarder, trouver de l'aide
+1. `File > Save All` enregistre tous les chartbooks.
+1. `Global Settings > Make Backup` copie réglages et chartbooks dans le dossier Backups. Les données de marché n'y sont pas.
+1. `Window > Message Log` (`Ctrl-M`) dit ce que fait le programme et pourquoi quelque chose a échoué.
+! Le fichier de réglages contient votre identifiant sous forme chiffrée. Ne le partagez pas.

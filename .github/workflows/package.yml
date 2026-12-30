@@ -1,0 +1,43 @@
+name: Package
+
+# Puts the files of the latest release on GitHub Packages (NuGet feed).
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  push:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Push the release files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -eu
+          tag=$(gh release view --repo "$REPO" --json tagName --jq .tagName)
+          gh release download "$tag" --repo "$REPO" --dir pkg/files
+          version=${tag#v}
+          cat > pkg/Arcticfox.Trading.nuspec <<EOF
+          <?xml version="1.0"?>
+          <package>
+            <metadata>
+              <id>Arcticfox.Trading</id>
+              <version>$version</version>
+              <authors>The Professor</authors>
+              <description>Arcticfox Trading for Windows: installer and zip of the release.</description>
+              <repository type="git" url="https://github.com/$REPO" />
+            </metadata>
+          </package>
+          EOF
+          (cd pkg && zip -qr ../Arcticfox.Trading.$version.nupkg .)
+          dotnet nuget push Arcticfox.Trading.$version.nupkg --api-key "$GH_TOKEN" --source "https://nuget.pkg.github.com/$OWNER/index.json"

@@ -1,0 +1,134 @@
+in|1|Letter/Block Price Increment in Ticks|num|0|
+in|2|Profile Time Period Length|num|1|
+in|3|Profile Time Period Length Unit|list|1|Minutes;Days;Weeks;Months;Years;Seconds;Quarters
+in|4|Number of TPO Profile Periods|list|0|Multiple Periods Based On Fixed Time;One Period of Fixed Time Length at End;From Start Date-Time to End;From Start Date-Time + Time Length;From Start Date-Time to End Date-Time
+in|5|TPO Letter/Block Time Period Length (For Intraday Charts)|num|30|
+in|110|TPO Letter/Block Time Period Length Unit|list|0|Minutes;Seconds
+in|6|Letters Always Start At Primary Session Start Time|bool|1|
+in|7|Align Volume Profiles To TPO Profiles|bool|0|
+in|8|Display Total TPO Count|bool|0|
+in|9|Highlight Open In Profile|bool|1|
+in|10|Highlight TPO Value Area|bool|1|
+in|48|Highlight TPO POC|bool|1|
+in|11|Value Area Highlight Based On Volume|bool|0|
+in|12|Point Of Control Highlight Based On Volume|bool|0|
+in|13|TPO Value Area %|num|70|
+in|125|Color TPO Row Based on Percentage of POC Volume|bool|0|
+in|126|Number of POC Ranges to Color|num|10|
+in|32|Count 2 Levels at a Time for Value Area|bool|0|
+in|14|Extend Value Area|list|0|None;End Of Period;End Of Window;Until Future Intersection
+in|15|Extend TPO Point of Control|list|0|None;End Of Period;End Of Window;Until Future Intersection
+in|46|Extend Singles|list|0|None;End Of Period;End Of Window;Until Future Intersection
+in|49|Extend Poor High/Poor Low|list|0|None;End Of Period;End Of Window;Until Future Intersection
+in|51|Profiles Used For Poor High/Poor Low|list|0|Within Same Profile and To Prior Profile;Within Same Profile;To Prior Profile
+in|50|Price Increments For Poor High/Poor Low Comparison|num|0|
+in|16|Volume Value Area %|num|70|
+in|17|TPO Letter/Block Colors|list|0|Single Solid Color;Use Letter/Block Color 1-18;Use Letter/Block Color 1-18 for Periods;Use Letter/Block Color 1-18 for Days of Week;Separate Colors for Day and Evening Sessions
+in|18|Shade TPO Letters/Blocks Based On Time|bool|0|
+in|19|Sub Period Price Display Style|list|0|Blocks;Letters;Horizontal Bars
+in|20|Letter Font Size (0=Auto)|num|10|
+in|25|Percent Width For Volume Profile|num|50|
+in|45|Minimum Width For Volume Profile in Bars|num|3|
+in|26|New Period At Day Session Start When Using Evening Session (1 Day Period Only)|bool|0|
+in|109|Exclude Evening Session Profiles Except For Last Day|bool|0|
+in|27|Color Letters For Value Area And Point Of Control Instead Of Background|bool|1|
+in|121|Use Reverse Colors for Letters|bool|0|
+in|28|Highlight Open Of Each New Sub Period Within TPO Profile|bool|0|
+in|33|Highlight Sub Period Midpoint Letter/Block|bool|0|
+in|29|Highlight Midpoint In Profile|bool|1|
+in|21|Initial Balance Range|num|2|
+in|108|IBR Extension Display Mode|list|1|None;Horizontal Lines;Vertical Bar;Horizontal Lines and Vertical Bar
+in|30|IBR 1 Extension Percentage|num|50|
+in|31|IBR 2 Extension Percentage|num|0|
+in|101|IBR 3 Extension Percentage|num|0|
+in|102|IBR 4 Extension Percentage|num|0|
+in|35|Single Profile Start Date-Time|time|0|
+in|36|Single Profile End Date-Time|time|0|
+in|52|Number of Custom Intraday Sessions|num|0|
+in|53|Custom Intraday Session 1 Begin Time|time|0|
+in|54|Custom Intraday Session 1 End Time|time|0|
+in|55|Custom Intraday Session 2 Begin Time|time|0|
+in|56|Custom Intraday Session 2 End Time|time|0|
+in|57|Custom Intraday Session 3 Begin Time|time|0|
+in|58|Custom Intraday Session 3 End Time|time|0|
+in|59|Custom Intraday Session 4 Begin Time|time|0|
+in|60|Custom Intraday Session 4 End Time|time|0|
+in|61|Custom Intraday Session 5 Begin Time|time|0|
+in|62|Custom Intraday Session 5 End Time|time|0|
+in|37|Use Custom Sub Periods 1 and 2|bool|0|
+in|38|Custom Sub Period 1 Start Time|time|55800|
+in|39|Custom Sub Period 1 End Time|time|28799|
+in|40|Custom Sub Period 2 Start Time|time|28800|
+in|41|Custom Sub Period 2 End Time|time|30599|
+in|42|Highlight Opening Range on TPO Profiles|bool|0|
+in|43|Opening Range Time Length in Minutes|num|5|
+in|122|Highlight Closing Range on TPO Profiles|bool|0|
+in|123|Closing Range Time Length in Minutes|num|5|
+in|44|TPO Midpoint Calculation Method|list|0|Midpoint of TPO High and TPO Low;TPO Letter/Block Midpoint
+in|103|30 Minute Letter/Block SubPeriod Handling|list|0|Standard;Merge Odd SubPeriod with Next;Start New SubPeriods at Even 30 Minute Time Blocks
+in|104|Draw Peaks & Valleys|list|0|None;Both Peaks & Valleys;Peaks Only;Valleys Only
+in|105|Extend Peaks & Valleys|list|0|End Of Period;End Of Window;Until Future Intersection
+in|106|Peaks & Valleys Sensitivity|num|8|
+in|107|Include High/Low in Peaks & Valleys|bool|0|
+in|119|Use TPO Peaks and Valleys Sensitivity for Associated VbP|bool|0|
+in|47|Ignore Singles in TPOs above/below POC|bool|0|
+in|81|Letter/Block Color 1|color|16711680|
+in|82|Letter/Block Color 2|color|16744448|
+in|83|Letter/Block Color 3|color|16776960|
+in|84|Letter/Block Color 4|color|65280|
+in|85|Letter/Block Color 5|color|33023|
+in|86|Letter/Block Color 6|color|12583167|
+in|87|Letter/Block Color 7|color|16711680|
+in|88|Letter/Block Color 8|color|16744448|
+in|89|Letter/Block Color 9|color|16776960|
+in|90|Letter/Block Color 10|color|65280|
+in|91|Letter/Block Color 11|color|33023|
+in|92|Letter/Block Color 12|color|12583167|
+in|93|Letter/Block Color 13|color|16711680|
+in|94|Letter/Block Color 14|color|16744448|
+in|95|Letter/Block Color 15|color|16776960|
+in|96|Letter/Block Color 16|color|65280|
+in|97|Letter/Block Color 17|color|33023|
+in|98|Letter/Block Color 18|color|12583167|
+in|111|Highlight Close in Profile|bool|0|
+in|112|Highlight Close Of Each New Sub Period Within TPO Profile|bool|0|
+in|113|Show Chart Values On Profile|list|0|Do Not Show Chart Values on Profile;Show Chart Values on Profile With Labels in Single Row;Show Chart Values on Profile With Labels;Show Chart Values on Profile Without Labels in Single Row;Show Chart Values on Profile Without Labels
+in|120|Show Chart Values On Last Profile Only|bool|0|
+in|114|Chart Values Position On Profile|list|0|Top of the Graph;Bottom of the Graph;Bottom of the Window
+in|115|Chart Value 1 to be Displayed on Profile|list|0|None;Period Start;Open;Last;Opening Range High;Opening Range Low;IB Range High;IB Range Low;IB Range Width;IB Extension %;IB Extension High;IB Extension Low;TPO VA %;Total TPO Count;TPO Midpoint;TPO POC;TPO VA High;TPO VA Low;TPOs Above / Below POC;TPOs Above / Below POC %;Total Volume;Volume POC;Volume VA High;Volume VA Low;Volume Above/Below Volume POC;TPO Count / Range (TFF);AverageSubPeriodRange;Rotation Factor;TPO VA Range;Volume VA Range;Maximum Value;Upper 90%;Upper Quartile 75 %;Mean;Median;Mode;Lower 25%;Lower 10%;Minimum Value;Range;Standard Deviation;Variance Coefficient;Error of the Mean;Volume Above/Below TPO POC
+in|116|Chart Value 2 to be Displayed on Profile|list|0|None;Period Start;Open;Last;Opening Range High;Opening Range Low;IB Range High;IB Range Low;IB Range Width;IB Extension %;IB Extension High;IB Extension Low;TPO VA %;Total TPO Count;TPO Midpoint;TPO POC;TPO VA High;TPO VA Low;TPOs Above / Below POC;TPOs Above / Below POC %;Total Volume;Volume POC;Volume VA High;Volume VA Low;Volume Above/Below Volume POC;TPO Count / Range (TFF);AverageSubPeriodRange;Rotation Factor;TPO VA Range;Volume VA Range;Maximum Value;Upper 90%;Upper Quartile 75 %;Mean;Median;Mode;Lower 25%;Lower 10%;Minimum Value;Range;Standard Deviation;Variance Coefficient;Error of the Mean;Volume Above/Below TPO POC
+in|117|Chart Value 3 to be Displayed on Profile|list|0|None;Period Start;Open;Last;Opening Range High;Opening Range Low;IB Range High;IB Range Low;IB Range Width;IB Extension %;IB Extension High;IB Extension Low;TPO VA %;Total TPO Count;TPO Midpoint;TPO POC;TPO VA High;TPO VA Low;TPOs Above / Below POC;TPOs Above / Below POC %;Total Volume;Volume POC;Volume VA High;Volume VA Low;Volume Above/Below Volume POC;TPO Count / Range (TFF);AverageSubPeriodRange;Rotation Factor;TPO VA Range;Volume VA Range;Maximum Value;Upper 90%;Upper Quartile 75 %;Mean;Median;Mode;Lower 25%;Lower 10%;Minimum Value;Range;Standard Deviation;Variance Coefficient;Error of the Mean;Volume Above/Below TPO POC
+in|118|Chart Value 4 to be Displayed on Profile|list|0|None;Period Start;Open;Last;Opening Range High;Opening Range Low;IB Range High;IB Range Low;IB Range Width;IB Extension %;IB Extension High;IB Extension Low;TPO VA %;Total TPO Count;TPO Midpoint;TPO POC;TPO VA High;TPO VA Low;TPOs Above / Below POC;TPOs Above / Below POC %;Total Volume;Volume POC;Volume VA High;Volume VA Low;Volume Above/Below Volume POC;TPO Count / Range (TFF);AverageSubPeriodRange;Rotation Factor;TPO VA Range;Volume VA Range;Maximum Value;Upper 90%;Upper Quartile 75 %;Mean;Median;Mode;Lower 25%;Lower 10%;Minimum Value;Range;Standard Deviation;Variance Coefficient;Error of the Mean;Volume Above/Below TPO POC
+in|127|Default Column Display Style (For All Profiles)|list|0|Standard Profile;Letters/Blocks In Own Column;Letters/Blocks In Own Column And Standard Profile
+in|124|For Profile in Own Column and Standard Profile, Standard Profile on Left|bool|0|
+in|0|TPO Letter Sequence|text|ABCDEFGHIJKLMNOPQRSTUVWXabcdefghijklmnopqrstuvwx|
+sg|1|Open|Visible|Solid|0|ffffff|
+sg|2|High|Visible|Solid|0|ffffff|
+sg|3|Low|Visible|Solid|0|ffffff|
+sg|4|Last|Visible|Solid|0|ffffff|
+sg|5|Volume|Ignore|Solid|0|ffffff|
+sg|10|BidVol|Ignore|Solid|0|ffffff|
+sg|11|AskVol|Ignore|Solid|0|ffffff|
+sg|13|TPO Letter/Block Color|Ignore|Solid|0|00ff00|00ff00
+sg|14|Point Of Control Color|Ignore|Solid|0|ff00ff|
+sg|15|Value Area Color|Ignore|Solid|0|c0c0c0|505050
+sg|16|Value Area Extension Lines|Visible|Solid|2|0000ff|
+sg|17|Point of Control Extension Line|Visible|Solid|2|0000ff|
+sg|18|Open Marker Color|Ignore|Solid|0|ff8000|
+sg|19|Midpoint Marker Color|Ignore|Solid|0|ff00ff|
+sg|20|Last Trade Arrow Color|Ignore|Solid|0|ff0000|
+sg|21|Initial Balance Range Color|Ignore|Solid|0|00ffff|
+sg|22|IBR Extension 1 Line Above/Below|Visible|Solid|2|00ff00|ff0000
+sg|23|IBR Extension 2 Line Above/Below|Visible|Solid|2|00ff00|ff0000
+sg|24|New Sub Period Letter/Block Highlight Color|Ignore|Solid|0|ffff00|
+sg|25|Opening Range Highlight Color|Ignore|Solid|0|800080|
+sg|26|IBR Extension 3 Line Above/Below|Visible|Solid|2|00ff00|ff0000
+sg|27|IBR Extension 4 Line Above/Below|Visible|Solid|2|00ff00|ff0000
+sg|28|Peak Color|Visible|Solid|2|00ff00|
+sg|29|Valley Color|Visible|Solid|2|800000|
+sg|30|Sub Period Midpoint Letter/Block Highlight|Visible|Solid|2|ffff00|
+sg|31|Singles Extension Line|Visible|Solid|2|ffffff|
+sg|32|Close Marker Color|Ignore|Solid|0|800000|
+sg|33|Close Sub Period Letter/Block Highlight Color|Ignore|Solid|0|697800|
+sg|34|Poor High/Poor Low Extension Line|Visible|Solid|2|ffffff|ffffff
+sg|35|Closing Range Highlight Color|Ignore|Solid|0|808080|

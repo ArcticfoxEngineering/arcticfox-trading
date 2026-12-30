@@ -1,0 +1,127 @@
+name=한국어
+book=사용 설명서
+news=새로운 기능
+keys=메뉴와 단축키
+lang=언어
+find=검색
+none=찾을 수 없습니다
+intro=첫 실행부터 나만의 지표 만들기까지. 메뉴와 설정 이름은 프로그램에 표시되는 그대로 적었습니다.
+hint=모든 주문은 모의 주문입니다. 브로커로 전송되지 않습니다.
+menu=명령
+key=단축키
+only=변경 목록은 영어로 제공됩니다.
+# 프로그램 시작
+쓰기 권한이 있는 폴더에 압축을 풀고 파일을 함께 두세요. 설정, 차트북, 데이터가 그 폴더에 저장됩니다.
+1. `arcticfox.exe`를 실행합니다.
+1. 다시 실행하면 이미 열린 창이 앞으로 나옵니다.
+! `File > New Instance`는 별도의 설정과 데이터를 가진 두 번째 프로그램을 엽니다.
+# 화면 익히기
+위쪽 입력줄에서 종목, 명령, 지표, 설정을 모두 찾을 수 있습니다. 차트북의 차트는 나란히 표시됩니다.
+1. `Space`를 누르고 `replay`나 `bollinger` 같은 단어를 입력한 뒤 Enter를 누릅니다. 입력줄이 비어 있으면 모든 메뉴가 나옵니다.
+1. 차트 위에서 `NQ`처럼 글자를 입력하면 종목을 바꾸거나 새 차트를 열 수 있습니다.
+1. `1`부터 `9`까지는 해당 차트로 이동합니다. `Enter`를 누르거나 제목을 두 번 클릭하면 그 차트만 표시하고, 다시 하면 돌아옵니다.
+1. 제목을 다른 차트로 드래그하면 자리가 바뀝니다. 차트 사이를 드래그하거나 `Shift`와 화살표 키를 누르면 크기가 바뀝니다.
+1. `Global Settings > General Settings > GUI`의 `Display`에서 메뉴와 컨트롤 바 화면으로 되돌릴 수 있습니다. `Ctrl-F10`은 메뉴 막대만 보여 줍니다.
+1. 왼쪽 가장자리의 막대에는 모든 화면에서 그리기 도구가 있습니다. 아래쪽 끝의 두 버튼으로 화면과 색상을 바꿉니다. `Window > Control Bars > Drawing Tools at the Left`로 숨길 수 있습니다.
+! 같은 페이지의 두 확인란으로 창과 차트에 유리 효과를 켤 수 있습니다. 그리기가 느려지면 자동으로 꺼집니다.
+# 데이터 연결
+데이터 서비스가 필요합니다. 그중 두 가지는 계정이 없어도 됩니다.
+1. `Global Settings > Data/Trade Service Settings`를 엽니다.
+1. 가상 가격은 `Simulated Data`, 실시간 암호화폐 시장은 `Free Exchanges`, 본인의 로그인이 있으면 `Rithmic Trading`을 선택합니다.
+1. Rithmic은 첫 연결 전에 네트워크 어댑터를 물리적 어댑터 하나만 켜 둡니다.
+1. OK를 누른 뒤 `File > Connect to Data Feed`(`F11`)를 선택합니다.
+! Rithmic 로그인은 한 번에 한 프로그램에서만 작동합니다. 다른 프로그램을 먼저 닫으세요.
+# Rithmic 연결 (코드 13)
+Rithmic은 처음 성공한 로그인의 네트워크 어댑터에 계정을 묶습니다. 나중에 VPN 같은 다른 어댑터가 읽히면 로그인은 대개 코드 13(permission denied)으로 거부됩니다.
+1. Windows 네트워크 연결에서 VPN, 가상, Bluetooth 어댑터를 끕니다.
+1. 첫 로그인에 쓴 물리적 어댑터 하나만 켜 둡니다.
+1. 사용자 이름, 비밀번호, 서버를 확인합니다. 틀리면 같은 코드가 나올 수 있습니다.
+1. `F11`로 다시 연결합니다.
+1. `Global Settings > Data/Trade Service Settings`의 `Rithmic Connection Helper` 페이지는 어댑터 목록과 마지막으로 성공한 로그인 이후 어댑터가 바뀌었는지를 보여 줍니다. `Make Primary`는 Windows에 그중 하나를 맨 앞에 두도록 요청합니다.
+! `Make Primary`는 어댑터 순서만 바꾸며 MAC 주소는 절대 바꾸지 않습니다. 도움이 될 수 있지만 보장은 아닙니다. VPN이 켜져 있으면 트래픽이 VPN을 거치지 않을 수 있습니다. `Undo`는 이전 순서로 되돌립니다.
+# 차트 열기
+차트 하나는 종목 하나를 보여 줍니다. 차트는 차트북에 저장되며 탭으로 표시됩니다.
+1. `File > Find Symbol`: `ESH7-CME`나 `BTCUSDT-BINANCE` 같은 종목 또는 `ES` 같은 상품을 입력하고 Search를 누릅니다.
+1. 계약을 고르고 일중 차트나 과거 차트를 엽니다.
+1. `Ctrl-S`로 차트북을 저장합니다.
+# 이동과 확대
+1. 차트를 드래그하면 이동합니다. 휠은 스크롤하고, `Ctrl`과 함께 쓰면 봉 간격이 바뀝니다.
+1. 가격 축이나 시간 축을 드래그하면 늘어나거나 줄어듭니다.
+1. 축을 두 번 클릭하면 자동 범위로 돌아갑니다.
+1. `End`는 최신 봉으로 돌아갑니다.
+! 차트 제목 왼쪽의 버튼이나 마우스 오른쪽 클릭으로 차트 메뉴를 엽니다.
+# 봉과 설정
+1. `Chart > Bar Periods`에 자주 쓰는 주기가 있습니다. `Custom`에서는 틱, 거래량, 레인지, 렌코 봉 등도 고를 수 있습니다.
+1. `Chart > Chart Settings`(`F5`)에는 종목, 불러올 일수, 세션 시간, 축 등의 페이지가 있습니다.
+1. Search에 단어를 입력하면 어느 페이지의 설정이든 찾을 수 있습니다.
+# 지표
+1. `Analysis > Indicators`(`F6`)를 엽니다.
+1. `Moving Average` 같은 이름을 검색해 추가합니다.
+1. Settings에서 입력값, 색상, 그려질 영역을 바꿉니다.
+! 지표 묶음을 컬렉션으로 저장하면 모든 차트의 Analysis 메뉴에서 쓸 수 있습니다.
+# 거래량과 마켓 프로파일
+1. `Volume Profile`은 가격별 거래량과 POC, 밸류 에어리어를 보여 줍니다.
+1. `TPO Profile Chart`는 차트를 마켓 프로파일로 바꿉니다.
+1. `Numbers Bars`는 각 봉 안에 매도호가와 매수호가 거래량을 적습니다.
+1. `Chart Settings`의 `Footprint When Zoomed In`은 봉의 폭이 `Footprint From Bar Spacing` 값에 이르면 풋프린트를 보여 줍니다. 축소하면 일반 봉으로 돌아옵니다.
+1. `Tools > Draw Volume Profile`과 `Tools > Draw Anchored VWAP`은 선택한 지점부터 계산합니다.
+! 가격별 거래량에는 틱 데이터가 필요합니다. 사용할 수 있는 일수는 서비스가 정합니다.
+# 마켓 히트맵
+`Chart > Market Heatmap`은 시간에 따른 호가창을 보여 줍니다. 밝은 선은 큰 대기 주문, 공은 체결입니다.
+1. 연결한 뒤 일중 차트를 엽니다.
+1. 히트맵을 켜고 계속 실행해 둡니다.
+1. 오른쪽 호가 열은 축소하면 이웃한 가격을 묶어 숫자를 계속 읽을 수 있게 합니다. 위쪽의 `x10`은 한 줄이 10틱이라는 뜻입니다. `Chart Settings`의 `Order Book Column: Ticks Per Row`에서 고정 값을 정하며, `1`이면 꺼집니다.
+! 대부분의 서비스는 과거 호가창을 제공하지 않으므로, 그림은 프로그램이 시장을 보기 시작한 때부터입니다.
+# 그리기
+1. `Tools` 메뉴나 왼쪽 막대에서 도구를 고르고 차트를 클릭합니다.
+1. 그림을 클릭해 선택하고, 점을 드래그해 바꾸고, 두 번 클릭해 설정을 엽니다.
+1. `Delete`는 선택한 그림을 지우고, `Ctrl-Alt-Z`는 마지막 변경을 취소합니다.
+# 모의 거래
+모든 주문은 시장 가격을 기준으로 프로그램 안에서 체결됩니다. 브로커에 전달될 수 없습니다.
+1. `Trade > Open Trade Window For Chart`: 수량, 목표가, 손절을 정하고 매수하거나 매도합니다.
+1. `Trade > Trading Chart DOM On`은 호가창과 내 주문을 차트 옆에 보여 줍니다.
+1. `Trade > General Trade Settings`에서 포지션과 하루 손실을 제한하고 손절을 필수로 할 수 있습니다.
+! `Trade > AutoTrade System Bar Based BackTest`는 차트의 매매 지표를 과거 데이터로 시험합니다.
+# 알림과 시세판
+1. `Chart > Add Symbol Alert`는 가격에 도달하면 알려 줍니다.
+1. 차트나 지표 설정의 Alert 페이지에서 `=C > ID2.SG1` 같은 수식으로 알림을 만들 수 있습니다.
+1. `File > New Quote Board`는 종목과 실시간 가격을 나열합니다. Quote 메뉴로 목록을 저장하고 불러옵니다.
+# 화면 고르기
+`Global Settings > General Settings > GUI`의 `Display`에 열 가지가 있습니다. 차트, 지표, 기능은 어디서나 같고, 배치는 화면마다 따로 저장됩니다.
+1. `One Chart, Functions At The Edges`: `Space`를 누르고 있으면 네 가장자리에 기능이, `Tab`을 누르고 있으면 모든 차트가 나옵니다.
+1. `Events Of All Charts`: 모든 차트의 가장 새로운 사건이 맨 위에 있습니다. `J`는 다음, `K`는 이전입니다.
+1. `One Price Axis For All Lanes`: 프로파일 글자, 차트, 풋프린트, 대기 주문이 하나의 가격 축을 씁니다. `Tab`은 다음 레인으로 갑니다.
+1. `Table: Symbols And Views`: 종목마다 행, 차트 종류마다 열이 있습니다. 추가한 지표는 열 전체에 들어갑니다.
+1. `Tracks On One Time Axis`: 모든 차트가 시간에 맞춰 함께 움직이고, 그 아래에 뉴스와 내 주문이 있습니다.
+1. `Journal: A Page For Every Day`: 차트 위에 계획을 적습니다. 적은 가격은 차트의 선이 됩니다.
+1. `Boxes And Wires`: 한 지표에서 다른 지표로 선을 끌면 가격 대신 그 지표를 읽습니다.
+1. `Map: Every Chart Has A Place`: 바탕을 끌어 움직이고 휠을 돌려 다가갑니다. `1`부터 `4`까지는 전체에서 세부로 갑니다.
+! `Command Line And Tiles`는 처음 화면, `Menus And Control Bars`는 기존 방식의 화면입니다.
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`)은 평범한 말로 입력한 질문에 답합니다. 답은 이전 답의 오른쪽에 차례로 열립니다.
+1. `gold`, `calendar today`, `es chart 5m`처럼 입력하고 Enter를 누르세요. 빈 줄에서 `Backspace`를 누르면 마지막 열이 닫힙니다.
+1. `help`는 모든 명령을 보여 줍니다. 별표로 페이지를 즐겨찾기에 둘 수 있습니다.
+1. 차트에 지표 `Economic Calendar`를 추가하면 발표 5분 전에 카드가 나타나고 이후 결과를 보여 줍니다.
+1. `Global Settings > General Settings`의 `Terminal Display`에 네 가지가 있습니다. 이어지는 답, 고정 패널, 분야별 첫 면, 발표용 데스크입니다.
+! 예상치는 Forex Factory, 결과는 공식 발표 기관의 것입니다. 줄표는 읽는 공식 출처가 없다는 뜻입니다.
+# 기업, 포트폴리오, 내 계좌
+모두 Terminal에 입력합니다. 대부분은 계좌가 필요 없습니다.
+1. `company aapl`, `financials aapl`, `owners aapl`은 기업의 공식 보고서를 읽습니다. `screen`은 그 가운데서 찾습니다.
+1. `portfolio`는 보유 종목을 이 컴퓨터에 저장합니다. `performance`는 성과를, `scenario`는 충격의 영향을 보여 줍니다.
+1. `export`는 페이지를 Excel 파일로 저장합니다. `excel on`을 쓰면 프로그램이 실행되는 동안 이 컴퓨터의 Excel이 페이지를 읽을 수 있습니다.
+1. `accounts`는 주식, 주식 옵션, 뉴스, 채권, AI를 더할 수 있는 내 계좌와 각 키의 이름을 보여 줍니다.
+1. `stocks sample`처럼 이런 명령 뒤에 `sample`을 붙이면 지어낸 숫자로 페이지를 보여 줍니다.
+! 키는 `config.toml`에 있습니다. 이 파일을 공유하지 마세요. AI에 묻는 질문은 제공 업체가 요금을 받습니다.
+# 리플레이
+1. `Chart > Replay Chart > Replay Chart (Control Panel)`(`Ctrl-R`): 시작 시점과 속도를 고릅니다.
+1. 리플레이 중의 주문은 별도 계좌로 들어갑니다.
+# 나만의 지표
+1. `Analysis > Indicator Editor`(`Ctrl-F6`)를 엽니다.
+1. 스크립트는 몇 줄이면 되고 저장하면 바로 실행됩니다.
+1. Rust나 C++ 프로젝트는 DLL이 됩니다. 컴파일러는 직접 준비해야 합니다.
+! DLL은 프로그램의 모든 권한을 가집니다. 직접 만들었거나 믿을 수 있는 것만 사용하세요.
+# 저장, 백업, 도움말
+1. `File > Save All`은 모든 차트북을 저장합니다.
+1. `Global Settings > Make Backup`은 설정과 차트북을 Backups 폴더에 복사합니다. 시장 데이터는 포함되지 않습니다.
+1. `Window > Message Log`(`Ctrl-M`)는 프로그램이 하는 일과 실패한 이유를 알려 줍니다.
+! 설정 파일에는 암호화된 로그인 정보가 있습니다. 공유하지 마세요.

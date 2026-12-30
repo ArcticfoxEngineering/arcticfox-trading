@@ -1,0 +1,137 @@
+S|Auto Harmonic Pattern|0|0|0
+i|0|list|0|||Swing Size In|Average Range Multiple;Percent of Price;Ticks
+i|1|f|3|0.1|100|Swing Size (Average Range Multiple)|
+i|2|f|0.5|0.01|50|Swing Size (Percent of Price)|
+i|3|f|40|1|1000000|Swing Size (Ticks)|
+i|4|int|14|1|1000|Average Range Length|
+i|5|int|4|1|8|Number of Swing Sizes|
+i|6|f|1.5|1.05|5|Each Swing Size Is Larger By|
+i|7|int|3000|50|20000|Bars to Search|
+i|8|f|5|0.5|25|Ratio Tolerance in Percent|
+i|9|f|70|0|100|Lowest Score to Show|
+i|10|list|0|||Show Patterns|Completed and Forming;Completed Only;Forming Only
+i|11|list|0|||Direction|Bullish and Bearish;Bullish Only;Bearish Only
+i|12|int|8|0|200|Completed Patterns to Show|
+i|13|yes|1|||Gartley|
+i|14|yes|1|||Bat|
+i|15|yes|1|||Alternate Bat|
+i|16|yes|1|||Butterfly|
+i|17|yes|1|||Crab|
+i|18|yes|1|||Deep Crab|
+i|19|yes|1|||Shark|
+i|20|yes|1|||Cypher|
+i|21|yes|1|||5-0|
+i|22|yes|1|||Three Drives|
+i|23|yes|0|||AB=CD|
+i|24|yes|1|||Fill Patterns|
+i|25|yes|1|||Show Ratios|
+i|26|yes|1|||Show Point Letters|
+i|27|yes|1|||Show Potential Reversal Zone|
+i|28|yes|1|||Show Targets and Stop|
+i|29|f|0.382|0|10|Target 1 (Part of the Way From D Back to A)|
+i|30|f|0.618|0|10|Target 2 (Part of the Way From D Back to A)|
+i|31|f|0.13|0|10|Stop Beyond D (Part of X to A)|
+i|32|alert|0|||Alert When a Pattern Is Completed|
+i|33|alert|0|||Alert When Price Enters a Potential Reversal Zone|
+g|0|5|Bullish Pattern|0|2745246||2|0|1
+g|1|5|Bearish Pattern|0|15554904||2|0|1
+g|2|5|Potential Reversal Zone|0|16757024||1|0|1
+g|3|5|Targets|0|2282478||1|0|1
+g|4|5|Stop|0|16731507||1|0|1
+g|5|5|Texts|0|14278897||9|0|1
+g|6|5|Bullish Pattern Completed|0|2745246||3|0|1
+g|7|5|Bearish Pattern Completed|0|15554904||3|0|1
+g|8|5|Pattern Number|0|14278897||1|0|1
+g|9|5|Score|0|14278897||1|0|1
+g|10|5|Target 1|0|2282478||1|0|1
+g|11|5|Target 2|0|2282478||1|0|1
+g|12|5|Stop Price|0|16731507||1|0|1
+S|Auto Elliott Wave|0|0|0
+i|0|list|0|||Visual Style|Clean Labels and Next Wave;Full With Fibonacci Ladder
+i|1|list|0|||Swing Size|Follows the Volatility;Fixed Average Range Multiples
+i|2|int|14|1|1000|Average Range Length|
+i|3|f|0.95|0.1|100|Micro Degree Swing Size (Average Range Multiple)|
+i|4|f|2.35|0.1|100|Minor Degree Swing Size (Average Range Multiple)|
+i|5|f|4.75|0.1|100|Major Degree Swing Size (Average Range Multiple)|
+i|6|int|1500|50|20000|Bars to Search|
+i|7|list|1|||Degree of the Scenario|Micro;Minor;Major
+i|8|yes|1|||Show Micro Waves|
+i|9|int|150|0|20000|Micro Waves Only in the Last Bars (0 = All)|
+i|10|yes|1|||Show Minor Waves|
+i|11|yes|1|||Show Major Waves|
+i|12|yes|1|||Show Channel|
+i|13|yes|1|||Show Channel Breakout|
+i|14|yes|1|||Show Invalidation|
+i|15|yes|0|||Show Swing Lines|
+i|16|yes|1|||Show Next Wave|
+i|17|yes|0|||Show Alternate Scenario|
+i|18|list|0|||Commentary|Scenario and Probabilities;Scenario Only;Hidden
+i|19|int|2|0|150|Commentary Horizontal Position (1-150)|
+i|20|int|88|0|100|Commentary Vertical Position (1-100)|
+i|21|alert|0|||Alert When the Scenario Changes|
+i|22|alert|0|||Alert When the Scenario Is Invalidated|
+g|0|5|Micro Waves|0|9218473||8|0|1
+g|1|5|Minor Waves|0|2282478||10|0|1
+g|2|5|Major Waves|0|16757024||12|0|1
+g|3|5|Channel|0|6056834||1|0|1
+g|4|5|Next Wave and Targets|0|2876832||2|0|1
+g|5|5|Invalidation|0|16731507||1|0|1
+g|6|5|Commentary|0|14278897||9|0|1
+g|7|5|Direction of the Scenario|0|14278897||1|0|1
+g|8|5|Probability of the Scenario|0|14278897||1|0|1
+g|9|5|Wave Number|0|14278897||1|0|1
+g|10|5|Target 1|0|2282478||1|0|1
+g|11|5|Target 2|0|2282478||1|0|1
+g|12|5|Target 3|0|2282478||1|0|1
+g|13|5|Invalidation Price|0|16731507||1|0|1
+S|Auto Divergence Detector|0|0|0
+i|0|list|0|||Compare the Price at|Highs and Lows;Closes
+i|1|int|5|1|200|Bars Before a Turn|
+i|2|int|3|0|200|Bars After a Turn|
+i|3|int|5|1|50|Earlier Turns to Compare With|
+i|4|int|5|1|1000|Fewest Bars Between Two Turns|
+i|5|int|100|2|5000|Most Bars Between Two Turns|
+i|6|list|2|||Divergences|Regular;Hidden;Regular and Hidden
+i|7|list|0|||Direction|Bullish and Bearish;Bullish Only;Bearish Only
+i|8|int|2|1|13|Least Number of Indicators That Agree|
+i|9|yes|1|||Price and Indicator Must Not Cross the Line|
+i|10|yes|1|||Show a Divergence Before the Turn Is Complete|
+i|11|yes|1|||RSI|
+i|12|int|14|1|500|RSI Length|
+i|13|yes|1|||MACD|
+i|14|yes|1|||MACD Difference|
+i|15|int|12|1|500|MACD Fast Length|
+i|16|int|26|1|500|MACD Slow Length|
+i|17|int|9|1|500|MACD Average Length|
+i|18|yes|1|||Stochastic|
+i|19|int|14|1|500|Stochastic Length|
+i|20|int|3|1|500|Stochastic Average Length|
+i|21|yes|1|||CCI|
+i|22|int|20|1|500|CCI Length|
+i|23|yes|1|||Momentum|
+i|24|int|10|1|500|Momentum Length|
+i|25|yes|1|||On Balance Volume|
+i|26|yes|1|||Money Flow Index|
+i|27|int|14|1|500|Money Flow Index Length|
+i|28|yes|1|||Chaikin Money Flow|
+i|29|int|21|1|500|Chaikin Money Flow Length|
+i|30|yes|1|||Cumulative Delta Volume|
+i|31|yes|0|||Awesome Oscillator|
+i|32|yes|0|||Williams %R|
+i|33|int|14|1|500|Williams %R Length|
+i|34|yes|0|||An Indicator of This Chart|
+i|35|sg|0,1|||Indicator of This Chart|
+i|36|yes|1|||Show Lines|
+i|37|list|1|||Text|None;Names of the Indicators;Number of the Indicators
+i|38|int|0|0|10000|Completed Divergences to Show (0 = All)|
+i|39|alert|0|||Alert When a Divergence Is Complete|
+g|0|5|Bullish Divergence|0|2876832||2|0|1
+g|1|5|Bearish Divergence|0|16731507||2|0|1
+g|2|5|Hidden Bullish Divergence|0|2282478||1|0|1
+g|3|5|Hidden Bearish Divergence|0|16757024||1|0|1
+g|4|5|Texts|0|14278897||8|0|1
+g|5|5|Bullish: Number of Indicators|0|2876832||1|0|1
+g|6|5|Bearish: Number of Indicators|0|16731507||1|0|1
+g|7|5|Hidden Bullish: Number of Indicators|0|2282478||1|0|1
+g|8|5|Hidden Bearish: Number of Indicators|0|16757024||1|0|1
+g|9|5|Signal When Complete (1 Bullish, -1 Bearish)|0|14278897||1|0|1

@@ -1,0 +1,25 @@
+Neon Violet|0b112c 171a45 272a5e 363a7c 30346a 0f1538 3f2c86 eaedff a2a8d8 60669e 39ff8f a66bff 2bee8c ff4272 ffab3d|4f8bff e25cff 39ff8f ff5c8a
+Arctic Dark|090d14 0f1520 182232 213047 223047 0a1019 123a4c d9e4f1 8496ae 4d5d75 22d3ee 8b7cff 2be3a0 ff4d73 ffb020|3b82f6 f472b6 38bdf8 fb7185
+Arctic Light|ffffff eef2f8 ffffff dce6f2 c6d1e0 ffffff c5e4f7 14202f 52637a 95a3b5 0277b8 6a45f0 0a8f60 dc2a55 b86a00|2563eb db2777 0277b8 dc2a55
+Violet Light|ffffff f1edff ffffff e0d8fd cabff2 ffffff d9ceff 1d183d 5f5889 9f97c9 6a35f2 00935c 00935c dc2a55 b86a00|4f46e5 c026d3 00935c dc2a55
+Midnight Blue|061126 0b1a38 142a57 1d3a73 1c3565 08152f 164590 dce8ff 8aa4d4 4d669b 4da3ff 6ff0e6 34d8a5 ff5f78 ffc04d|4da3ff ff7ad1 6ff0e6 ff7f91
+Deep Ocean|03141a 07212a 0d343f 144856 124350 05191f 0b5866 dbf8f6 82bbbd 45797e 1de9d0 5aa9ff 22e2ae ff6b6b ffcb47|3aa0ff ff8bc2 1de9d0 ff7b7b
+Carbon|0f0f0f 191919 262626 353535 343434 131313 553a10 ebebeb a3a3a3 636363 ff9f1c 41d3c6 45d27c f5505b ffd166|5b9bff f08cc0 41d3c6 ff7a83
+Matrix|010501 061006 0d1f0d 173417 174317 020802 0c4f1e c4ffcd 63bb77 33713f 00ff66 c0ff33 00f060 ff4040 f2ff3a|2fd6ff ff63d8 00ff66 ff5a5a
+Ember|130a08 1f100d 301a15 45271f 43261f 180c0a 5f2616 ffece2 c79f8e 80594c ff7a3d ffc24d ffb733 e8374f ffd84d|6aa5ff f28bc4 ffc24d ff5b6e
+Plum Rose|150a1b 220f2a 351a40 4b275a 47244f 1a0c21 641f58 ffe9fb c99fc6 835a85 ff5fb8 8f7bff 52efbf ff4f6f ffc857|6f9bff ff7bd5 52efbf ff6d86
+Nordic|242933 2e3440 3b4252 4a5468 485266 272c36 47617f eceff4 b0bacb 74819a 88c0d0 c49bbb a9ca8f e0707b ebcb8b|81a1f1 d58bc4 88c0d0 e88791
+Classic Black|000000 131517 1f2327 2e343a 2e343a 070809 1d3f69 e0e0e0 a0a5ab 62686f 4bacff ffd400 00d400 ff3030 ffb000|4b8cff ff6fd0 4bacff ff6060
+High Contrast|000000 0a0a0a 1c1c1c 3a3a3a 8c8c8c 000000 0058a8 ffffff e0e0e0 a8a8a8 ffff00 00ffff 00ff00 ff4848 ffa500|3aa0ff ff70ff 00ffff ff7070
+Sand|fffaf0 f3ead7 fffcf5 e9dcc0 d3c4a5 fffdf8 f0d9a0 352d20 6f624d a89a80 a4530f 1f7584 217a49 c0322b a06410|2563c9 b8337f 1f7584 c0322b
+Graphite Amber|16181d 23262e 32343b 404248 363b46 16181d 684e1c f3f1ea aeb2bb 868c98 ffb21a 5fd0ff 3dff1f c46bff ffb020|5fd0ff ffb21a 3dff1f c46bff
+Snow Blue|ffffff eceff2 dde0e3 cdd0d3 c6ccd3 ffffff c5ccf9 0f1318 4d5763 68727e 1533e6 1533e6 0a9a3f 8a2be0 b86a00|1533e6 d9480f 0a9a3f 8a2be0
+Tundra|0e3038 18454f 27515a 365e65 2c606b 0e3038 62553d f0f5ea b3cbc8 8dada9 ff9a45 7fd4ff 66f255 dba6ff ffb020|7fd4ff ffd75e 66f255 dba6ff
+Sea And Yellow|0a1930 182c50 273a5c 374868 2c4674 0a1930 605e3d f4f7fb b6c3d9 8a9ab8 ffdd55 7cc4ff 4fe3ac ff9bb8 ffb020|7cc4ff ff9b6b 4fe3ac ff9bb8
+Stone|f7f8f9 d3d6db c5c8cd b8bbbf a4a9b2 f7f8f9 e2bbb3 101216 3f454e 59606b b82d0c 1a4fd0 077d38 7a1fd0 a86202|1a4fd0 a83f00 077d38 7a1fd0
+Aurora|20142f 33234a 413156 4e4063 4b3866 20142f 6e3451 f6f0fb c3b3d6 9c8ab3 ff6f91 6fd3ff 5cf26a d79bff ffb020|6fd3ff ffc857 5cf26a d79bff
+Paper|fbfcfd e7edf1 d8dee2 c9cfd3 bfc9d2 fbfcfd bcd6dc 14181c 444d56 616c77 006578 2f5fb0 00754f b2341b b86a00|2f5fb0 8a4b00 00754f b2341b
+Slate|f4f6f8 dde3e9 cfd5db c0c6cc aeb9c4 f4f6f8 bbceeb 10161d 404b57 5a6672 0f56c4 0f56c4 08803c bf3416 b86a00|0f56c4 a24d00 08803c bf3416
+Moss|f3f6ef dfe6d9 d1d8cb c2c9bd a9b6a2 f3f6ef eabccf 121a13 43503f 5f6d5a cf0f6e 0b5cad 0a8a3a 8428d6 b86a00|0b5cad b34700 0a8a3a 8428d6
+Print|ffffff eef0f2 dee0e2 ced0d2 c9cdd2 ffffff c2c2c3 0b0c0e 41464d 646a72 0b0c0e 1c5fd4 077a3d c02a14 b86a00|1c5fd4 b5420e 077a3d c02a14
+Forest|0c271d 16392b 254639 345447 2a5a46 0c271d 3a626c eef7f0 b0cdbd 86a896 8fd0ff 8fd0ff 7dee95 ffab7a ffb020|8fd0ff ffe27a 7dee95 ffab7a

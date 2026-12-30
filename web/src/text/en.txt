@@ -1,0 +1,127 @@
+name=English
+book=Handbook
+news=What's New
+keys=Menus and Shortcuts
+lang=Language
+find=Search
+none=Nothing found
+intro=From the first start to your own indicators. Names of menus and settings are written as the program shows them.
+hint=Orders are simulated. Nothing is sent to a broker.
+menu=Command
+key=Shortcut
+only=The list of changes is in English.
+# Start the program
+Unpack the program into a folder you may write to and keep its files together. Settings, chartbooks and data stay in that folder.
+1. Run `arcticfox.exe`.
+1. A second start brings the open window to the front.
+! `File > New Instance` starts a second program with its own settings and data.
+# Find your way
+The line at the top finds everything: symbols, commands, indicators and settings. All charts of a chartbook stand side by side.
+1. Press `Space`, type a word such as `replay` or `bollinger` and press Enter. The empty line lists all menus.
+1. Type letters on a chart, for example `NQ`, to change its symbol or to open a new chart.
+1. `1` to `9` go to a chart. `Enter`, or a double click on its title, shows it alone and back.
+1. Drag a title onto another chart to swap them. Drag the gap between charts, or press `Shift` with an arrow, to change their size.
+1. `Global Settings > General Settings > GUI`, row `Display`, brings back menus and control bars. `Ctrl-F10` shows only the menu bar.
+1. The bar at the left edge has the drawing tools in every display. The two buttons at its lower end change the display and the colours. `Window > Control Bars > Drawing Tools at the Left` hides it.
+! Two check boxes on the same page switch on a glass effect for windows and for charts. It gives way by itself when drawing gets slow.
+# Connect to data
+The program needs a data service. Two of them need no account.
+1. Open `Global Settings > Data/Trade Service Settings`.
+1. Choose `Simulated Data` for made-up prices, `Free Exchanges` for live crypto markets, or `Rithmic Trading` with your own login.
+1. With Rithmic, leave only one network adapter active, a physical one, before the first connection.
+1. Press OK, then `File > Connect to Data Feed` (`F11`).
+! A Rithmic login works in one program at a time. Close the other program first.
+# Rithmic Connection (code 13)
+Rithmic ties an account to the network adapter of its first successful login. If another adapter is read later, for example that of a VPN, the login is usually refused with code 13, permission denied.
+1. Turn off VPN, virtual and Bluetooth adapters in the network connections of Windows.
+1. Leave one physical adapter active, the one of the first login.
+1. Check username, password and server. Wrong ones can give the same code.
+1. Connect again with `F11`.
+1. `Global Settings > Data/Trade Service Settings`, page `Rithmic Connection Helper`, lists the adapters and says whether the adapter changed since the last successful login. `Make Primary` asks Windows to list one of them first.
+! `Make Primary` changes only the order of the adapters, never a MAC address. It may help, it is no guarantee. With a VPN on, traffic may then go past the VPN. `Undo` sets the old order again.
+# Open a chart
+A chart shows one symbol. Charts are kept in chartbooks, shown as tabs.
+1. `File > Find Symbol`: type a symbol such as `ESH7-CME` or `BTCUSDT-BINANCE`, or a product such as `ES`, and press Search.
+1. Choose the contract and open an intraday or a historical chart.
+1. `Ctrl-S` saves the chartbook.
+# Move and scale
+1. Drag the chart to move it. The wheel scrolls; with `Ctrl` it changes the distance between bars.
+1. Drag the price scale or the time scale to stretch it.
+1. Double-click a scale to go back to the automatic range.
+1. `End` returns to the latest bar.
+! The button at the left of a chart's title bar, or a right click, opens the menu of the chart.
+# Bars and settings
+1. `Chart > Bar Periods` has the usual periods. `Custom` also offers tick, volume, range, Renko and other bars.
+1. `Chart > Chart Settings` (`F5`) has pages for symbol, days to load, session times, scale and more.
+1. Type a word into Search there to find a setting on any page.
+# Indicators
+1. Open `Analysis > Indicators` (`F6`).
+1. Search for a name, for example `Moving Average`, and add it.
+1. Press Settings to change inputs, colours and the region it is drawn in.
+! Save a set of indicators as a collection. It then stands in the Analysis menu for every chart.
+# Volume and market profile
+1. `Volume Profile` shows the volume at each price, with the point of control and the value area.
+1. `TPO Profile Chart` turns the chart into a market profile.
+1. `Numbers Bars` writes bid and ask volume into each bar.
+1. In `Chart Settings`, `Footprint When Zoomed In` shows the footprint once a bar is as wide as `Footprint From Bar Spacing` says. Zoomed out, the bars come back.
+1. `Tools > Draw Volume Profile` and `Tools > Draw Anchored VWAP` measure from a place you choose.
+! Volume at price needs tick data. The service decides how many days of it there are.
+# Market heatmap
+`Chart > Market Heatmap` shows the order book over time: bright lines are large resting orders, balls are trades.
+1. Connect and open an intraday chart.
+1. Switch the heatmap on and leave it running.
+1. The order book column at the right joins neighbouring prices when you zoom out, so its numbers stay readable. `x10` at its head means ten ticks per row. `Chart Settings`, `Order Book Column: Ticks Per Row`, sets a fixed number; `1` switches it off.
+! Most services give no past order book, so the picture begins when the program saw the market.
+# Draw
+1. Choose a tool in the `Tools` menu or in the bar at the left, then click on the chart.
+1. Click a drawing to select it, drag its points to change it, double-click it for its settings.
+1. `Delete` removes the selected drawing. `Ctrl-Alt-Z` undoes the last change.
+# Simulated trading
+Every order fills inside the program against the prices of the market. No order can reach a broker.
+1. `Trade > Open Trade Window For Chart`: set quantity, target and stop, then buy or sell.
+1. `Trade > Trading Chart DOM On` puts the order book with your orders beside the chart.
+1. `Trade > General Trade Settings` limits position and daily loss and can require a stop.
+! `Trade > AutoTrade System Bar Based BackTest` tests the trading indicators of a chart over the past.
+# Alerts and quote boards
+1. `Chart > Add Symbol Alert` tells you when a price is reached.
+1. In the settings of a chart or indicator, page Alert, a formula such as `=C > ID2.SG1` gives an alert.
+1. `File > New Quote Board` lists symbols with live prices. The Quote menu saves and loads the list.
+# Choose a display
+`Global Settings > General Settings > GUI`, row `Display`, offers ten. The same charts, indicators and functions are in all of them, and each keeps its own arrangement.
+1. `One Chart, Functions At The Edges`: hold `Space` for the functions at the four edges, hold `Tab` to see all charts.
+1. `Events Of All Charts`: the newest event of any chart stands first. `J` goes on, `K` goes back.
+1. `One Price Axis For All Lanes`: letters, chart, footprint and waiting orders share one price scale. `Tab` goes to the next lane.
+1. `Table: Symbols And Views`: a row for each symbol, a column for each kind of chart. An indicator you add goes to the whole column.
+1. `Tracks On One Time Axis`: all charts move together in time, with news and your orders below them.
+1. `Journal: A Page For Every Day`: write your plan above the charts. A price in it becomes a line on the chart.
+1. `Boxes And Wires`: pull a wire from one indicator to another and it reads that one instead of the price.
+1. `Map: Every Chart Has A Place`: drag the ground to move, turn the wheel to come nearer. `1` to `4` go from the desk to the details.
+! `Command Line And Tiles` is the first display and `Menus And Control Bars` the classic one.
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`) answers what you type in plain words. Each answer opens to the right of the last one.
+1. Type a question, for example `gold`, `calendar today`, `es chart 5m`, and press Enter. `Backspace` in the empty line closes the last column.
+1. `help` lists all commands. The star keeps a page among the favourites.
+1. Add the indicator `Economic Calendar` to a chart: a card announces a release five minutes before and then shows its result.
+1. `Global Settings > General Settings`, row `Terminal Display`, offers four: a trail of answers, fixed panels, a front page with sections, and a desk for releases.
+! Forecasts come from Forex Factory, results from the official publishers. A dash means that no official source is read.
+# Companies, portfolio and own accounts
+Every one of these is typed in the Terminal. Most need no account.
+1. `company aapl`, `financials aapl` and `owners aapl` read the reports that companies file. `screen` searches among them.
+1. `portfolio` keeps your holdings on this computer. `performance` and `scenario` show how they did and what a shock would do.
+1. `export` writes the page to an Excel file. `excel on` lets Excel on this computer read pages while the program runs.
+1. `accounts` shows which accounts of your own can add stocks, options of stocks, headlines, bonds and an AI, and the name of each key.
+1. `sample` behind such a command, for example `stocks sample`, shows its page with made-up numbers.
+! Keys stand in `config.toml`. Do not share that file. Questions to the AI cost money with its provider.
+# Replay
+1. `Chart > Replay Chart > Replay Chart (Control Panel)` (`Ctrl-R`): choose start and speed.
+1. Orders during a replay go to an account of their own.
+# Own indicators
+1. Open `Analysis > Indicator Editor` (`Ctrl-F6`).
+1. A script needs a few lines and runs as soon as you save it.
+1. Projects in Rust or C++ become DLLs; you need your own compiler for them.
+! A DLL has all rights of the program. Use only those you built or know.
+# Save, back up, get help
+1. `File > Save All` saves every chartbook.
+1. `Global Settings > Make Backup` copies settings and chartbooks to the folder Backups. Market data is not in it.
+1. `Window > Message Log` (`Ctrl-M`) says what the program does and why something failed.
+! The settings file holds your login in encrypted form. Do not share it.

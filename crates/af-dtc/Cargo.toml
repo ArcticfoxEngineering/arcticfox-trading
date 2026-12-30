@@ -1,0 +1,10 @@
+[package]
+name = "af-dtc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+af-core = { path = "../af-core" }
+serde_json = "1"
+tokio = { workspace = true }

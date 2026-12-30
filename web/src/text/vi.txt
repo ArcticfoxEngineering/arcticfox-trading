@@ -1,0 +1,127 @@
+name=Tiếng Việt
+book=Hướng dẫn
+news=Có gì mới
+keys=Menu và phím tắt
+lang=Ngôn ngữ
+find=Tìm kiếm
+none=Không tìm thấy
+intro=Từ lần mở đầu tiên đến chỉ báo của riêng bạn. Tên menu và cài đặt được viết đúng như trong chương trình.
+hint=Mọi lệnh đều là mô phỏng. Không có gì được gửi tới nhà môi giới.
+menu=Lệnh
+key=Phím tắt
+only=Danh sách thay đổi được viết bằng tiếng Anh.
+# Khởi động chương trình
+Giải nén chương trình vào thư mục bạn có quyền ghi và giữ các tệp cùng nhau. Cài đặt, chartbook và dữ liệu nằm trong thư mục đó.
+1. Chạy `arcticfox.exe`.
+1. Nếu chạy lần nữa, cửa sổ đang mở sẽ hiện lên trước.
+! `File > New Instance` mở chương trình thứ hai với cài đặt và dữ liệu riêng.
+# Làm quen giao diện
+Dòng nhập ở trên cùng tìm được mọi thứ: mã, lệnh, chỉ báo và cài đặt. Các biểu đồ trong một chartbook nằm cạnh nhau.
+1. Nhấn `Space`, gõ một từ như `replay` hoặc `bollinger` rồi nhấn Enter. Dòng trống liệt kê tất cả menu.
+1. Gõ chữ trên biểu đồ, ví dụ `NQ`, để đổi mã hoặc mở biểu đồ mới.
+1. `1` đến `9` chuyển tới một biểu đồ. `Enter`, hoặc nhấp đúp vào tiêu đề, chỉ hiện biểu đồ đó và quay lại.
+1. Kéo tiêu đề sang biểu đồ khác để đổi chỗ. Kéo khe giữa các biểu đồ, hoặc nhấn `Shift` cùng phím mũi tên, để đổi kích thước.
+1. `Global Settings > General Settings > GUI`, dòng `Display`, đưa menu và thanh điều khiển trở lại. `Ctrl-F10` chỉ hiện thanh menu.
+1. Thanh ở mép trái có các công cụ vẽ trong mọi kiểu hiển thị. Hai nút ở đầu dưới đổi kiểu hiển thị và màu sắc. `Window > Control Bars > Drawing Tools at the Left` ẩn thanh này.
+! Hai ô đánh dấu trên cùng trang bật hiệu ứng kính cho cửa sổ và cho biểu đồ. Hiệu ứng tự tắt khi việc vẽ bị chậm.
+# Kết nối dữ liệu
+Chương trình cần một dịch vụ dữ liệu. Hai trong số đó không cần tài khoản.
+1. Mở `Global Settings > Data/Trade Service Settings`.
+1. Chọn `Simulated Data` cho giá giả lập, `Free Exchanges` cho thị trường tiền mã hóa trực tiếp, hoặc `Rithmic Trading` với tài khoản của bạn.
+1. Với Rithmic, chỉ để một bộ điều hợp mạng hoạt động, loại vật lý, trước lần kết nối đầu tiên.
+1. Nhấn OK, rồi `File > Connect to Data Feed` (`F11`).
+! Một tài khoản Rithmic chỉ hoạt động trong một chương trình tại một thời điểm. Hãy đóng chương trình kia trước.
+# Kết nối Rithmic (mã 13)
+Rithmic gắn tài khoản với bộ điều hợp mạng của lần đăng nhập thành công đầu tiên. Nếu sau đó một bộ điều hợp khác được đọc, ví dụ của VPN, đăng nhập thường bị từ chối với mã 13 (permission denied).
+1. Tắt các bộ điều hợp VPN, ảo và Bluetooth trong phần kết nối mạng của Windows.
+1. Để một bộ điều hợp vật lý hoạt động, đúng cái đã dùng khi đăng nhập lần đầu.
+1. Kiểm tra tên người dùng, mật khẩu và máy chủ. Nếu sai, có thể gặp cùng mã này.
+1. Kết nối lại bằng `F11`.
+1. `Global Settings > Data/Trade Service Settings`, trang `Rithmic Connection Helper`, liệt kê các bộ điều hợp và cho biết bộ điều hợp có thay đổi kể từ lần đăng nhập thành công gần nhất hay không. `Make Primary` yêu cầu Windows đưa một bộ điều hợp lên đầu.
+! `Make Primary` chỉ đổi thứ tự các bộ điều hợp, không bao giờ đổi địa chỉ MAC. Cách này có thể giúp nhưng không bảo đảm. Khi VPN đang bật, lưu lượng có thể không đi qua VPN. `Undo` đặt lại thứ tự cũ.
+# Mở biểu đồ
+Mỗi biểu đồ hiển thị một mã. Biểu đồ được lưu trong chartbook, hiện dưới dạng thẻ.
+1. `File > Find Symbol`: gõ mã như `ESH7-CME` hoặc `BTCUSDT-BINANCE`, hoặc sản phẩm như `ES`, rồi nhấn Search.
+1. Chọn hợp đồng và mở biểu đồ trong ngày hoặc lịch sử.
+1. `Ctrl-S` lưu chartbook.
+# Di chuyển và co giãn
+1. Kéo biểu đồ để di chuyển. Bánh xe chuột dùng để cuộn; giữ `Ctrl` thì đổi khoảng cách giữa các nến.
+1. Kéo thang giá hoặc thang thời gian để kéo giãn.
+1. Nhấp đúp vào thang để trở về phạm vi tự động.
+1. `End` trở về nến mới nhất.
+! Nút bên trái tiêu đề biểu đồ, hoặc nhấp chuột phải, mở menu của biểu đồ.
+# Nến và cài đặt
+1. `Chart > Bar Periods` có các chu kỳ thông dụng. `Custom` còn có nến tick, khối lượng, range, Renko và loại khác.
+1. `Chart > Chart Settings` (`F5`) có các trang cho mã, số ngày tải, giờ phiên, thang và nhiều mục khác.
+1. Gõ một từ vào Search để tìm cài đặt ở bất kỳ trang nào.
+# Chỉ báo
+1. Mở `Analysis > Indicators` (`F6`).
+1. Tìm tên, ví dụ `Moving Average`, rồi thêm vào.
+1. Nhấn Settings để đổi tham số, màu sắc và vùng vẽ.
+! Lưu một nhóm chỉ báo thành bộ sưu tập. Nó sẽ có trong menu Analysis của mọi biểu đồ.
+# Khối lượng và hồ sơ thị trường
+1. `Volume Profile` cho thấy khối lượng ở từng mức giá, kèm điểm kiểm soát và vùng giá trị.
+1. `TPO Profile Chart` biến biểu đồ thành hồ sơ thị trường.
+1. `Numbers Bars` ghi khối lượng bid và ask vào từng nến.
+1. Trong `Chart Settings`, `Footprint When Zoomed In` hiện footprint khi nến rộng bằng giá trị `Footprint From Bar Spacing`. Thu nhỏ lại thì nến thường trở về.
+1. `Tools > Draw Volume Profile` và `Tools > Draw Anchored VWAP` tính từ vị trí bạn chọn.
+! Khối lượng theo giá cần dữ liệu tick. Dịch vụ quyết định có bao nhiêu ngày.
+# Bản đồ nhiệt thị trường
+`Chart > Market Heatmap` hiển thị sổ lệnh theo thời gian: vạch sáng là lệnh chờ lớn, quả bóng là giao dịch.
+1. Kết nối và mở biểu đồ trong ngày.
+1. Bật bản đồ nhiệt và để nó chạy.
+1. Khi thu nhỏ, cột sổ lệnh bên phải gộp các mức giá liền kề để các con số vẫn đọc được. `x10` ở đầu cột nghĩa là mười tick mỗi hàng. `Chart Settings`, `Order Book Column: Ticks Per Row`, đặt số cố định; `1` để tắt.
+! Hầu hết dịch vụ không cung cấp sổ lệnh quá khứ, nên hình bắt đầu từ lúc chương trình nhìn thấy thị trường.
+# Vẽ
+1. Chọn công cụ trong menu `Tools` hoặc thanh bên trái, rồi nhấp lên biểu đồ.
+1. Nhấp vào hình để chọn, kéo các điểm để sửa, nhấp đúp để mở cài đặt.
+1. `Delete` xóa hình đang chọn. `Ctrl-Alt-Z` hoàn tác thay đổi gần nhất.
+# Giao dịch mô phỏng
+Mọi lệnh được khớp bên trong chương trình theo giá thị trường. Không lệnh nào có thể tới nhà môi giới.
+1. `Trade > Open Trade Window For Chart`: đặt khối lượng, mục tiêu và cắt lỗ, rồi mua hoặc bán.
+1. `Trade > Trading Chart DOM On` đặt sổ lệnh cùng lệnh của bạn bên cạnh biểu đồ.
+1. `Trade > General Trade Settings` giới hạn vị thế và lỗ trong ngày, và có thể bắt buộc cắt lỗ.
+! `Trade > AutoTrade System Bar Based BackTest` kiểm tra các chỉ báo giao dịch của biểu đồ trên dữ liệu quá khứ.
+# Cảnh báo và bảng giá
+1. `Chart > Add Symbol Alert` báo khi giá đạt tới mức đặt trước.
+1. Trong cài đặt của biểu đồ hoặc chỉ báo, trang Alert, công thức như `=C > ID2.SG1` tạo ra cảnh báo.
+1. `File > New Quote Board` liệt kê các mã với giá trực tiếp. Menu Quote lưu và tải danh sách.
+# Chọn kiểu hiển thị
+`Global Settings > General Settings > GUI`, dòng `Display`, có mười kiểu. Biểu đồ, chỉ báo và chức năng giống nhau ở mọi kiểu, và mỗi kiểu giữ cách sắp xếp riêng.
+1. `One Chart, Functions At The Edges`: giữ `Space` để hiện chức năng ở bốn cạnh, giữ `Tab` để xem mọi biểu đồ.
+1. `Events Of All Charts`: sự kiện mới nhất của mọi biểu đồ nằm trên cùng. `J` đi tiếp, `K` quay lại.
+1. `One Price Axis For All Lanes`: chữ của hồ sơ, biểu đồ, footprint và lệnh chờ dùng chung một thang giá. `Tab` sang làn kế tiếp.
+1. `Table: Symbols And Views`: mỗi mã một hàng, mỗi loại biểu đồ một cột. Chỉ báo bạn thêm áp dụng cho cả cột.
+1. `Tracks On One Time Axis`: mọi biểu đồ cùng di chuyển theo thời gian, bên dưới là tin tức và lệnh của bạn.
+1. `Journal: A Page For Every Day`: viết kế hoạch phía trên biểu đồ. Mức giá trong đó thành một đường trên biểu đồ.
+1. `Boxes And Wires`: kéo dây từ chỉ báo này sang chỉ báo khác thì chỉ báo sau đọc nó thay cho giá.
+1. `Map: Every Chart Has A Place`: kéo nền để di chuyển, lăn bánh xe để lại gần. `1` đến `4` đi từ toàn cảnh tới chi tiết.
+! `Command Line And Tiles` là kiểu đầu tiên, `Menus And Control Bars` là kiểu cổ điển.
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`) trả lời những gì bạn gõ bằng từ ngữ thông thường. Mỗi câu trả lời mở ra bên phải câu trước.
+1. Gõ câu hỏi, ví dụ `gold`, `calendar today`, `es chart 5m`, rồi nhấn Enter. `Backspace` ở dòng trống đóng cột cuối cùng.
+1. `help` liệt kê mọi lệnh. Ngôi sao lưu trang vào mục yêu thích.
+1. Thêm chỉ báo `Economic Calendar` vào biểu đồ: một thẻ báo trước năm phút khi có số liệu, sau đó hiện kết quả.
+1. `Global Settings > General Settings`, dòng `Terminal Display`, có bốn kiểu: chuỗi câu trả lời, các ô cố định, trang nhất với các mục, và bàn theo dõi số liệu công bố.
+! Dự báo lấy từ Forex Factory, kết quả từ cơ quan công bố chính thức. Dấu gạch nghĩa là không đọc nguồn chính thức nào.
+# Công ty, danh mục và tài khoản riêng
+Tất cả đều gõ trong Terminal. Phần lớn không cần tài khoản.
+1. `company aapl`, `financials aapl` và `owners aapl` đọc báo cáo chính thức của công ty. `screen` tìm trong số đó.
+1. `portfolio` lưu các khoản nắm giữ trên máy này. `performance` và `scenario` cho biết kết quả và tác động của một cú sốc.
+1. `export` ghi trang ra tệp Excel. `excel on` cho phép Excel trên máy này đọc các trang khi chương trình đang chạy.
+1. `accounts` cho biết tài khoản nào của bạn có thể thêm cổ phiếu, quyền chọn cổ phiếu, tin nhanh, trái phiếu và AI, cùng tên của từng khóa.
+1. `sample` sau một lệnh như vậy, ví dụ `stocks sample`, hiện trang với số liệu bịa.
+! Khóa nằm trong `config.toml`. Đừng chia sẻ tệp đó. Câu hỏi gửi AI bị nhà cung cấp tính phí.
+# Phát lại
+1. `Chart > Replay Chart > Replay Chart (Control Panel)` (`Ctrl-R`): chọn điểm bắt đầu và tốc độ.
+1. Lệnh trong lúc phát lại vào một tài khoản riêng.
+# Chỉ báo của riêng bạn
+1. Mở `Analysis > Indicator Editor` (`Ctrl-F6`).
+1. Một script chỉ cần vài dòng và chạy ngay khi bạn lưu.
+1. Dự án Rust hoặc C++ trở thành DLL; bạn cần trình biên dịch của riêng mình.
+! DLL có mọi quyền của chương trình. Chỉ dùng DLL bạn tự biên dịch hoặc biết rõ.
+# Lưu, sao lưu, tìm trợ giúp
+1. `File > Save All` lưu mọi chartbook.
+1. `Global Settings > Make Backup` sao chép cài đặt và chartbook vào thư mục Backups. Không gồm dữ liệu thị trường.
+1. `Window > Message Log` (`Ctrl-M`) cho biết chương trình đang làm gì và vì sao có lỗi.
+! Tệp cài đặt chứa thông tin đăng nhập đã mã hóa. Đừng chia sẻ tệp này.

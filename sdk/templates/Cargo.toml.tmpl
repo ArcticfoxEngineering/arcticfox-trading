@@ -1,0 +1,15 @@
+[package]
+name = "{{NAME}}"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+af-sdk = { path = "{{SDK_PATH}}/af-sdk" }
+
+[profile.release]
+panic = "unwind"

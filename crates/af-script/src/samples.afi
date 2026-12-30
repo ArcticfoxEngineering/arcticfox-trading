@@ -1,0 +1,185 @@
+//// Moving Average In Two Colors
+// A moving average that is green while it rises and red while it falls.
+indicator("Moving Average In Two Colors", over)
+
+length = input("Length", 20, 1, 1000)
+type = input.average("Type", "Exponential")
+price = input("Price", close)
+
+ma = average(price, length, type)
+plot(ma, "Average", color = ma > ma[1] ? green : red, width = 2)
+
+//// RSI With Alerts
+// RSI with two levels. It tells when it comes back from them.
+indicator("RSI With Alerts", below)
+
+length = input("Length", 14, 1, 500)
+top = input("Upper Level", 70)
+bottom = input("Lower Level", 30)
+sound = input("Alert Sound", 1, 0, 50)
+
+r = rsi(close, length)
+plot(r, "RSI", color = r > top ? red : r < bottom ? green : blue, width = 2)
+hline(top, "Upper Level")
+hline(bottom, "Lower Level")
+
+alert(crossunder(r, top), "RSI is back below " + text(top), sound)
+alert(crossover(r, bottom), "RSI is back above " + text(bottom), sound)
+
+//// Day Delta
+// Buying against selling: of each bar, and added up since the start of the day.
+indicator("Day Delta", below)
+
+total = day_sum(delta)
+plot(delta, "Bar Delta", style = bar, color = delta >= 0 ? green : red, width = 3)
+plot(total, "Day Delta", color = total >= 0 ? green : red, width = 2)
+hline(0, "Zero")
+
+//// VWAP Bands
+// The average price of the day weighted by volume, with bands around it.
+indicator("VWAP Bands", behind)
+
+width = input("Band Width In Deviations", 2.0, 0.1, 10)
+shade = input("Fill", true)
+
+v = day_sum(volume)
+mid = day_sum(hlc3 * volume) / v
+dev = sqrt(max(0, day_sum(hlc3 * hlc3 * volume) / v - mid * mid))
+upper = mid + width * dev
+lower = mid - width * dev
+
+plot(mid, "VWAP", orange, 2)
+plot(upper, "Upper Band", gray)
+plot(lower, "Lower Band", gray)
+fill(shade ? upper : na, shade ? lower : na, "Band", blue)
+
+//// Opening Range
+// High and low of the first minutes of the day session, kept for the rest of the day.
+indicator("Opening Range", over)
+
+from = input("From", 09:30)
+until = input("Until", 10:00)
+
+inside = in_time(from, until)
+var top = na
+var bottom = na
+if inside and not inside[1] {
+    top = high
+    bottom = low
+} else if inside {
+    top = max(top, high)
+    bottom = min(bottom, low)
+}
+ready = not inside and date == value_when(inside, date)
+
+plot(ready ? top : na, "Range High", green, 2)
+plot(ready ? bottom : na, "Range Low", red, 2)
+mark(ready and crossover(close, top), low, "Break Up", green, 3)
+mark(ready and crossunder(close, bottom), high, "Break Down", red, 3, style = arrow_down)
+
+//// Supertrend
+// A stop line that follows the price and changes sides with the trend.
+indicator("Supertrend", over)
+
+n = input("ATR Length", 10, 1, 500)
+factor = input("Factor", 3.0, 0.1, 50)
+
+a = factor * atr(n)
+var up = na
+var down = na
+var trend = 1
+up = close[1] > up[1] ? max(hl2 - a, up[1]) : hl2 - a
+down = close[1] < down[1] ? min(hl2 + a, down[1]) : hl2 + a
+trend = close > down[1] ? 1 : close < up[1] ? -1 : trend
+
+plot(trend > 0 ? up : down, "Supertrend", color = trend > 0 ? green : red, width = 2)
+mark(trend > 0 and trend[1] < 0, up, "Up", green, 3)
+mark(trend < 0 and trend[1] > 0, down, "Down", red, 3, style = arrow_down)
+alert(trend != trend[1], trend > 0 ? "The trend is up now" : "The trend is down now")
+
+//// Engulfing Bars
+// Colors and marks bars whose body covers the body of the bar before.
+indicator("Engulfing Bars", over)
+
+least = input("Smallest Body In Ticks", 4, 1, 1000)
+texts = input("Show Texts", true)
+
+body = abs(close - open)
+big = body >= least * tick and body > body[1]
+bull = big and close > open and close[1] < open[1] and close >= open[1] and open <= close[1]
+bear = big and close < open and close[1] > open[1] and close <= open[1] and open >= close[1]
+
+bar_color(bull ? cyan : bear ? orange : na)
+mark(bull, low, "Bullish", cyan, 3, style = triangle_up)
+mark(bear, high, "Bearish", orange, 3, style = triangle_down)
+if texts and bull { label(low, text(body / tick, 0) + " ticks", cyan, place = below, gap = 1) }
+if texts and bear { label(high, text(body / tick, 0) + " ticks", orange, place = above, gap = 1) }
+
+//// Large Volume At A Price
+// Writes the volume next to the prices inside a bar at which very much was traded.
+indicator("Large Volume At A Price", over)
+
+least = input("Smallest Volume", 500, 1, 1000000)
+
+plot(poc, "Point Of Control", yellow, 3, style = dash)
+for k = 0 to levels() - 1 {
+    v = level_bid(k) + level_ask(k)
+    if v >= least {
+        label(level_price(k), text(v, 0), level_ask(k) >= level_bid(k) ? green : red, 8, place = center)
+    }
+}
+
+//// Two Averages Trading
+// Buys when the fast average has come above the slow one, sells when it has fallen below it.
+// Orders are simulated, and only sent while automatic trading is switched on in the Trade menu.
+indicator("Two Averages Trading", over)
+
+n1 = input("Fast Length", 9, 1, 1000)
+n2 = input("Slow Length", 21, 1, 1000)
+quantity = input("Quantity", 1, 1, 1000)
+stop = input("Stop In Ticks", 40, 0, 10000)
+goal = input("Target In Ticks", 80, 0, 10000)
+
+fast = ema(close, n1)
+slow = ema(close, n2)
+up = crossover(fast, slow)
+down = crossunder(fast, slow)
+
+plot(fast, "Fast", cyan, 2)
+plot(slow, "Slow", orange, 2)
+mark(up, low, "Buy", green, 3)
+mark(down, high, "Sell", red, 3, style = arrow_down)
+
+// up[1]: the bar with the crossing is over
+if up[1] and position <= 0 {
+    if position < 0 { close_position() }
+    buy(quantity, target = goal * tick, loss = stop * tick)
+}
+if down[1] and position >= 0 {
+    if position > 0 { close_position() }
+    sell(quantity, target = goal * tick, loss = stop * tick)
+}
+status("Position " + text(position) + "   Open P/L " + text(open_profit, 2), color = position > 0 ? green : position < 0 ? red : gray)
+
+//// Compare With Another Chart
+// Draws the price of another chart over this one, stretched to its scale.
+indicator("Compare With Another Chart", over)
+
+other = input.chart("Other Chart")
+n = input("Bars", 50, 2, 1000)
+
+x = chart(other, close)
+plot(sma(close, n) + zscore(x, n) * stdev(close, n), "Other Chart", purple, 2)
+status("Correlation " + text(correlation(change(close), change(x), n), 2), y = 8, color = purple)
+
+//// Order Book Balance
+// Bids against asks in the order book during each bar. Needs recorded market depth.
+indicator("Order Book Balance", below)
+
+n = input("Average Of Bars", 5, 1, 500)
+
+b = book_balance
+plot(b, "Balance", style = bar, color = b >= 0 ? green : red, width = 3)
+plot(ema(b, n), "Average", yellow, 2)
+hline(0, "Zero")
+status("Bids " + text(book_bids, 0) + "   Asks " + text(book_asks, 0), y = 85)

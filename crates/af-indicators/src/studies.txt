@@ -1,0 +1,4702 @@
+S|1 Divided by Price|0|2|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|Num Trades / OpenInterest|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|3/10 Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|3|1|1000000|Fast Moving Average Length|
+i|2|int|10|1|1000000|Slow Moving Average Length|
+i|3|int|16|1|1000000|3/10 Moving Average Length|
+g|0|0|3/10|0|2667630||1|0|0
+g|1|0|Mov Avg 3/10|0|13133030||1|0|0
+g|2|1|3/10 Diff|0|15127120||1|0|0
+g|3|0|Line|0|16750130||1|0|0
+S|AC/DC Histogram|1|0|0
+i|0|src|3|||Input Data|
+i|2|int|34|1|1000000|Moving Average 1 Length|
+i|3|int|5|1|1000000|Moving Average 2 Length|
+i|4|int|34|1|1000000|Moving Average 3 Length|
+i|5|int|5|1|1000000|Moving Average 4 Length|
+g|0|1|AC/DC|1||14435920|1|1|0
+S|ADX|1|0|0
+i|3|int|14|1|2000000000|DX Length|
+i|4|int|14|1|2000000000|DX Mov Avg Length|
+g|0|0|ADX|0|2667630||1|0|0
+S|ADXR|1|0|0
+i|3|int|14|1|2000000000|DX Length|
+i|4|int|14|1|2000000000|DX Mov Avg Length|
+i|5|int|14|1|2000000000|ADXR Interval|
+g|0|0|ADXR|0|2667630||1|0|0
+S|Account Balance Graph - External Service|1|0|0
+g|0|0|Balance|0|2667630||1|0|0
+S|Account Balance Text - External Service|0|0|0
+i|0|int|20|1||Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1||Initial Vertical Position From Bottom (1-100)|
+i|4|yes|0|||Transparent Label Background|
+g|0|23|Cash Balance|1|1053720|16750130|20|0|1
+S|Accumulation/Distribution|1|0|0
+g|0|0|A/D|0|2667630||1|0|0
+S|Accumulation/Distribution (Williams)|1|0|0
+g|0|0|AD|0|2667630||1|0|0
+S|Accumulation/Distribution Flow|1|0|0
+i|3|int|10|1|1000000|Moving Average Length|
+i|4|yes|1|||Use Previous Close|
+g|0|0|A/D Flow|0|2667630||1|0|0
+g|1|0|A/D Flow Avg|0|13133030||1|0|0
+S|Action When Time is Encountered|1|0|0
+S|Adaptive Center of Gravity Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+g|3|0|Adaptive Center of Gravity Oscillator|0|2667630||1|0|0
+g|4|0|Trigger Line|0|5278975||1|0|0
+g|5|0|Center Line|0|8421376||1|0|0
+S|Adaptive Cyber Cycle|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+g|3|0|Adaptive Cyber Cycle|0|2667630||1|0|0
+g|4|0|Trigger Line|0|5278975||1|0|0
+g|5|0|Center Line|0|8421376||1|0|0
+S|Adaptive RSI Moving Average With Smoothing|0|0|0
+i|0|int|35|3|300|ARSI Period|
+i|1|ma|0|||ARSI Moving Average Type|
+i|2|src|3|||Input Data|
+i|3|yes|0|||Set Price Smoothing|
+i|4|int|3|2|50|Price Smoothing Period|
+i|5|ma|0|||Price Smoothing Moving Average Type|
+i|6|yes|1|||Set RSI Smoothing|
+i|7|int|5|2|50|RSI Smoothing Period|
+i|8|ma|0|||RSI Smoothing Moving Average Type|
+i|9|f|1|0.1|200.0|ARSI Scale Factor|
+g|0|0|ARSI|0|5278975||2|0|0
+S|Adaptive Relative Vigor Index|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+g|3|0|Adaptive Relative Vigor Index|0|5278975||1|0|0
+g|4|0|Trigger Line|0|14435920||1|0|0
+g|5|0|Center Line|0|8421376||1|0|0
+S|Adjust User Drawn Drawing Example|0|0|0
+i|0|color|16711935|||Line Color|
+S|Advance Decline Line|1|0|0
+i|1|yes|0|||Reset at Start of Trading Day|
+g|0|0|ADL|0|2667630||1|0|0
+S|Advance Decline Line - 2 Chart|1|0|0
+g|0|0|ADL|0|2667630||1|0|0
+S|Apply Study Collection Example|1|0|0
+S|Arms Ease of Movement|1|0|0
+i|0|int|100000000|||Volume Divisor|
+i|1|int|14|1|1000000|Fast Moving Average Length|
+i|2|ma|2|||Moving Average Type|
+g|0|0|EMV|0|2667630||1|0|0
+g|1|0|MA of EMV|0|5278975||1|0|0
+S|Aroon Indicator|1|0|0
+i|0|src|1|||Input Data High|
+i|1|int|5|1|1000000|Length|
+i|2|src|2|||Input Data Low|
+g|0|0|Aroon Up|0|2667630||1|0|0
+g|1|0|Aroon Down|0|13133030||1|0|0
+S|Aroon Oscillator|1|0|0
+i|0|src|1|||Input Data High|
+i|1|int|5|1|1000000|Length|
+i|2|src|2|||Input Data Low|
+g|0|0|Aroon Oscillator|0|2667630||1|0|0
+S|Array Value At Nth Occurrence Sample|1|0|0
+i|3|int|10|1|10000|%K Length|
+i|5|f|70|||Line1 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data|
+i|9|src|2|||Input Data|
+i|10|src|3|||Input Data|
+i|11|int|10|1|10000|Number Of Occurrences|
+g|0|0|%K|0|2667630||1|0|0
+g|1|0|Value At Nth Occurrence|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+S|Ask Volume|1|0|0
+g|0|1|Ask Vol|0|2667630||1|0|0
+S|Ask Volume Bid Volume Difference Text|0|0|0
+i|0|list|0|||Display Location|Top of Bar;Bottom of Bar
+i|1|int|1|||Offset In Ticks|
+g|0|58|Difference|1|1999445|10498620|8|2|0
+S|Ask/Bid Volume Difference Bars|1|1|0
+i|0|yes|0|||Include Pullback Column|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|1999445||1|0|0
+g|2|0|Low|0|14435920||1|0|0
+g|3|0|Close|0|10498620||1|0|0
+S|Auto Loop Example|1|0|0
+g|0|0|Average|0|2667630||1|0|0
+g|1|0|Back Reference Example|0|13133030||1|0|0
+g|2|0|Forward Reference Example|0|15127120||1|0|0
+S|Auto Retracement/Projection|0|0|0
+i|0|per|1|||Time Period Unit|
+i|1|int|1|||Time Period Unit Length|
+i|2|list|1|||Calculation Method|Projection;Retracement
+i|18|yes|0|||New Period at Day Session Start when Using Evening Session|
+i|19|list|1|||Calculation Reference Value|Automatic;Use High;Use Low
+i|20|yes|0|||Round To Nearest Tick Size|
+i|21|yes|0|||Reference Single Subgraph|
+i|22|int|120|1|1000000|Number of Days to Calculate|
+i|3|f|0.236|||Level 1 Percentage .01 = 1%|
+i|4|f|0.382|||Level 2 Percentage .01 = 1%|
+i|5|f|0.5|||Level 3 Percentage .01 = 1%|
+i|6|f|0.618|||Level 4 Percentage .01 = 1%|
+i|7|f|0|||Level 5 Percentage .01 = 1%|
+i|8|f|0|||Level 6 Percentage .01 = 1%|
+i|9|f|0|||Level 7 Percentage .01 = 1%|
+i|10|f|0|||Level 8 Percentage .01 = 1%|
+i|11|f|0|||Level 9 Percentage .01 = 1%|
+i|12|f|0|||Level 10 Percentage .01 = 1%|
+i|13|f|0|||Level 11 Percentage .01 = 1%|
+i|14|f|0|||Level 12 Percentage .01 = 1%|
+i|15|f|0|||Level 13 Percentage .01 = 1%|
+i|16|f|0|||Level 14 Percentage .01 = 1%|
+g|0|0|Period High|0|15377444||2|0|0
+g|1|0|Period Low|0|15377444||2|0|0
+g|2|3|Level1|0|4638935||2|0|0
+g|3|3|Level2|0|4638935||2|0|0
+g|4|3|Level3|0|4638935||2|0|0
+g|5|3|Level4|0|4638935||2|0|0
+g|6|3|Level5|0|4638935||2|0|0
+g|7|3|Level6|0|4638935||2|0|0
+g|8|3|Level7|0|4638935||2|0|0
+g|9|3|Level8|0|4638935||2|0|0
+g|10|3|Level9|0|4638935||2|0|0
+g|11|3|Level10|0|4638935||2|0|0
+g|12|3|Level11|0|4638935||2|0|0
+g|13|3|Level12|0|4638935||2|0|0
+g|14|3|Level13|0|4638935||2|0|0
+g|15|3|Level14|0|4638935||2|0|0
+S|AutoLoop / Shorthand SubGraph Example|1|0|0
+S|Automatic Trendlines|0|0|0
+i|0|int|50|2|1000000|Length|
+i|1|int|0|0|1000000|Skip Last N Bars|
+i|3|yes|1|||Show Up Trendline|
+i|4|yes|1|||Show Down Trendline|
+i|5|int|5|0|1000000|Number Of New Bars Before Auto-Adjustment|
+i|6|yes|1|||Forward Project Automatic Trendlines|
+i|8|src|1|||Input Data High|
+i|9|src|2|||Input Data Low|
+i|10|yes|0|||Ignore Zero Values|
+g|0|0|Up Trendline|0|4626155||2|0|0
+g|1|0|Down Trendline|0|4626155||2|0|0
+S|Average - Continuous|1|0|0
+i|0|sg|1,0|||Study and Subgraph to Reference|
+i|1|yes|0|||Reset at Start of Trading Day|
+g|0|0|Average|0|2667630||2|0|0
+S|Average Daily Range|1|0|0
+i|0|int|30|1|1000000|Length|
+g|0|0|ADR|0|2667630||2|0|0
+S|Average Price For Bar|0|0|0
+i|0|list|0|||Average Formula|(High+Low)/2;(High+Low+Close)/3;(Open+High+Low+Close)/4;(High+Low+Close+Close)/4
+g|0|3|Average|0|16750130||2|0|0
+S|Average True Range|1|0|0
+i|0|ma|2|||Moving Average Type|
+i|3|int|14|1|1000000|Moving Average Length|
+g|0|0|ATR|0|2667630||1|0|0
+S|Average True Range - Normalized|1|0|0
+i|0|ma|2|||Moving Average Type|
+i|1|int|14|1|1000000|Moving Average Length|
+g|0|5|ATR|0|||1|0|0
+g|1|0|NATR|0|2667630||1|0|0
+S|Average True Range Example|1|0|0
+i|1|int|14|1|1000000|Moving Average Length|
+g|0|0|ATR|0|2667630||1|0|0
+S|Average of Average|1|0|0
+i|0|int|10|1|2000000000|Length|
+i|1|int|10|1|2000000000|ExpMA Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Awesome Oscillator|1|0|0
+i|2|int|34|1|1000000|Moving Average 1 Length|
+i|3|int|5|1|1000000|Moving Average 2 Length|
+i|4|ma|2|||Moving Average Type|
+g|0|1|AO|1||14435920|2|1|0
+g|1|0|Zero Line|0|13133030||1|0|0
+S|Background Coloring|0|0|0
+g|0|36|Top|0|2667630||1|0|0
+g|1|5|Bottom|0|||1|0|0
+S|Background DrawStyle Example|0|0|1
+g|0|36|Background|1|8454016||1|2|0
+g|1|36|Background DataColor|0|13133030||1|0|0
+S|Balance of Power|1|0|0
+i|0|int|10|1|1000000|Moving Average Length|
+g|0|0|BOP|0|2667630||2|0|0
+g|1|0|BOP Average|0|5278975||2|0|0
+S|Bands/Envelope|0|0|0
+i|0|src|3|||Input Data|
+i|3|f|0.05|0.00001|1000000|Percentage/Fixed Value/Ticks|
+i|4|list|0|||Bands Type|Percentage;Fixed Value;Number of Ticks
+g|0|0|TopBand|0|2667630||1|0|0
+g|1|0|BottomBand|0|13133030||1|0|0
+S|Bar Delta Below Bar|0|0|0
+i|1|int|1|||Offset In Ticks|
+g|0|58|Bar Delta|1|1999445|14435920|1|2|0
+S|Bar Difference|1|0|0
+i|0|src|1|||Input Data 1|
+i|1|src|2|||Input Data 2|
+i|2|int|0|0|1000000|Input Data 1 Offset|
+i|3|int|0|0|1000000|Input Data 2 Offset|
+i|4|yes|0|||Calculate Difference in Price Ticks|
+g|0|0|Difference|0|2667630||1|0|0
+S|Bar End Time|1|0|0
+g|0|1|BET|0|2667630||1|0|0
+S|Bar Has Closed|1|0|0
+S|Bar Highlight|0|0|0
+g|0|36|Fill Top|0|8323072||1|0|0
+g|1|5|Fill Bottom|0|8323072||1|0|0
+S|Bar Numbering|0|0|0
+i|0|yes|0|||Display At Bottom|
+i|1|int|2|0|10000|Text Labels Tick Offset|
+i|2|int|2|1|1000000|Number Every N Bars|
+i|4|yes|0|||Do Not Reset at Start of New Day|
+i|5|yes|0|||Display Bar Indexes|
+i|6|yes|0|||Reset at Start of Each Session|
+g|0|58|Number|0|2667630||8|0|0
+S|Bar Period Parameters Test|0|0|0
+S|Bar Price Change Difference - 2 Chart|1|0|0
+i|3|chart|1|||Chart 2 Number|
+g|0|0|Difference|0|2667630||1|0|0
+S|Bar Time Duration|1|0|0
+i|1|yes|0|||Use Maximum Duration|
+i|2|time|0|||Maximum Duration|
+i|3|yes|0|||Use Actual Bar Ending Date-Time|
+g|0|1|Duration|0|2667630||1|0|0
+S|Bar/Daily Price Change Display|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|2|yes|0|||Lock Symbol Position|
+i|3|yes|0|||Transparent Label Background|
+i|4|yes|0|||Draw Above Main Price Graph|
+i|5|list|0|||Data To Display|Bar To Bar Price Change;Daily Price Change From Quote Data
+g|0|23|Symbol Text|1|1053720|16750130|20|0|0
+S|Bars in Ticks|1|1|0
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|0|Volume|0|||1|0|0
+g|5|0|# of Trades|0|||1|0|0
+g|6|0|OHLC Avg|0|||1|0|0
+g|7|0|HLC Avg|0|||1|0|0
+g|8|0|HL Avg|0|||1|0|0
+g|9|0|Bid Vol|0|||1|0|0
+g|10|0|Ask Vol|0|||1|0|0
+S|Bid & Ask Prices|0|0|0
+i|0|yes|1|||Use Current Bid Ask Prices for Last Bar|
+g|0|0|Bid|0|16750130||1|0|0
+g|1|0|Ask|0|15127120||1|0|0
+S|Bid Ask Volume Ratio|1|0|0
+i|0|int|14|1|1000000|Length|
+i|1|ma|0|||Moving Average Type|
+i|2|list|0|||Difference Calculation Method|Ask Volume - Bid Volume;Bid Volume - Ask Volume
+g|0|0|Vol Ratio Avg|0|2667630||1|0|0
+g|1|0|Zero Line|0|13133030||1|0|0
+S|Bid Volume|1|0|0
+g|0|1|Bid Vol|0|2667630||1|0|0
+S|BidVolume vs. AskVolume|1|0|0
+i|3|yes|0|||Invert Study|
+i|4|yes|0|||Show Bid Volume As Positive|
+i|5|yes|0|||Try Use Non-Zero Bid/Ask Volumes for Difference|
+g|0|1|Ask Volume|0|2667630||1|0|0
+g|1|1|Bid Volume|0|14435920||1|0|0
+g|3|0|Zero Line|0|16750130||1|0|0
+g|4|0|Difference|0|15127120||1|0|0
+S|Bill Williams AC|1|0|0
+i|0|int|34|1|2000000000|Long Moving Average Length|
+i|1|int|5|1|2000000000|Short Moving Average Length|
+i|2|int|5|1|2000000000|Signal Moving Average Length|
+i|3|list|0|||Moving Average Type|Bill Williams Smoothed;Exponential;Simple
+g|0|3|Up|0|2667630||1|0|0
+g|1|3|Down|0|13133030||1|0|0
+g|2|3|Flat|0|12632256||1|0|0
+g|3|5|All|0|16750130||1|0|0
+S|Bill Williams Alligator|0|0|0
+i|0|src|8|||Input Data|
+i|1|int|13|1|1000000|Jaw Length|
+i|3|int|8|1|1000000|Teeth Length|
+i|5|int|5|1|1000000|Lips Length|
+i|8|ma|6|||Moving Average Type|
+g|0|0|Jaw|0|5278975||1|0|0
+g|1|0|Teeth|0|14435920||1|0|0
+g|2|0|Lips|0|2667630||1|0|0
+S|Bill Williams Awesome Oscillator|1|0|0
+i|2|int|34|1|1000000|Moving Average 1 Length|
+i|3|int|5|1|1000000|Moving Average 2 Length|
+i|4|ma|2|||Moving Average Type|
+g|0|1|AO|1||14435920|2|1|0
+g|1|0|Zero Line|0|13133030||1|0|0
+S|Bill Williams Fractals|0|0|0
+i|0|f|2|||Arrow Offset Percentage|
+g|0|32|Buy|0|2667630||5|0|0
+g|1|33|Sell|0|14435920||5|0|0
+S|Bill Williams Moving Average|0|0|0
+i|0|src|3|||Input Data|
+i|2|int|34|1|2000000000|MovAvg Length|
+i|4|list|2|||Moving Average Type|;Bill Willams EMA;Smoothed Moving Average
+g|0|0|MovAvg|0|2667630||1|0|0
+S|Bollinger Bands|0|0|0
+i|0|src|7|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|f|2|.0001|1000000|Standard Deviations|
+i|6|ma|2|||Moving Average Type|
+g|0|0|Top Band|0|2667630||1|0|0
+g|1|0|Middle Band|0|13133030||1|0|0
+g|2|0|Bottom Band|0|15127120||1|0|0
+S|Bollinger Bands %B|1|0|0
+i|0|src|7|||Input Data|
+i|1|ma|2|||Moving Average Type|
+i|3|int|10|1|1000000|Length|
+i|4|f|2|||Standard Deviations|
+i|5|list|0|||Base Band|Lower Band;Middle Band
+i|6|f|0|||Upper Line Threshold Value|
+i|7|f|0|||Lower Line Threshold Value|
+g|0|0|%B|0|2667630||1|0|0
+g|2|0|Upper Threshold|0|9212315||1|0|0
+g|3|0|Lower Threshold|0|9212315||1|0|0
+S|Bollinger Bands - StandardDeviationOfAverage|0|0|0
+i|0|src|7|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|f|2|.0001||Standard Deviations|
+i|3|ma|2|||Moving Average Type|
+g|0|0|Top Band|0|2667630||1|0|0
+g|1|0|Middle Band|0|13133030||1|0|0
+g|2|0|Bottom Band|0|15127120||1|0|0
+S|Bollinger Bands: Bandwidth|1|0|0
+i|0|src|7|||Input Data|
+i|1|ma|2|||Moving Average Type|
+i|3|int|5|1|1000000|Length|
+i|4|f|2|0.00001||Standard Deviations|
+g|0|0|BollingerBands: Bandwidth|0|2667630||1|0|0
+S|Bollinger Squeeze|1|0|0
+i|0|src|3|||Input Data|
+i|1|ma|2|||Moving Average Type for Internal Calculations|
+i|2|int|20|1|1000000|Keltner Bands Length|
+i|3|int|20|1|1000000|Keltner True Range MovAvg Length|
+i|4|f|2|||Keltner Bands Multiplier|
+i|5|int|20|1|1000000|Bollinger Bands Length|
+i|6|f|2|||Bollinger Bands Multiplier|
+g|0|1|Bands Ratio|1|2667630|14435920|1|0|0
+g|1|2|Squeeze Indicator|1|2667630|14435920|3|0|0
+S|Bollinger Squeeze 2|1|0|0
+i|0|src|3|||Input Data|
+i|1|ma|2|||Moving Average Type for Internal Calculations|
+i|2|int|20|1|1000000|Keltner Bands Length|
+i|3|int|20|1|1000000|Keltner True Range MovAvg Length|
+i|4|f|2|.001||Keltner Bands Multiplier|
+i|5|int|20|1|1000000|Bollinger Bands Length|
+i|6|f|10|.001||Bollinger Bands Multiplier|
+i|7|int|20|1|1000000|Momentum Length|
+g|0|1|Momentum Avg|1|2667630|14435920|1|0|0
+g|1|2|Squeeze Indicator|1|2667630|14435920|3|0|0
+g|2|5|Keltner Average|0|||1|0|0
+g|4|5|ATR|0|||1|0|0
+g|5|5|Momentum|0|||1|0|0
+g|6|5|Top Bollinger Band|0|||1|0|0
+g|7|5|Bottom Bollinger Band|0|||1|0|0
+g|8|5|Top Keltner Band|0|||1|0|0
+g|9|5|Bottom Keltner Band|0|||1|0|0
+S|Bollinger Squeeze 3|1|0|0
+i|0|src|3|||Input Data|
+i|1|ma|2|||Moving Average Type for  Calculations|
+i|2|int|20|1|1000000|Study Length|
+i|3|f|1.5|||Moving Average Multiplier|
+i|4|f|2|||Standard Deviation Multiplier|
+g|0|1|Ratio|0|2667630|14435920|1|0|0
+g|1|2|Squeeze Indicator|1|2667630|14435920|3|0|0
+S|Buffy's MA Lines|1|0|0
+i|0|src|1|||SMA1 Input Data|
+i|1|int|12|1|1000000|SMA1 Length|
+i|2|src|2|||SMA2 Input Data|
+i|3|int|12|1|1000000|SMA2 Length|
+i|4|src|1|||WMA1 Input Data|
+i|5|int|6|1|1000000|WMA1 (Rounded To Tick): Length|
+i|6|src|2|||WMA2 Input Data|
+i|7|int|6|1|1000000|WMA2 (Rounded To Tick): Length|
+g|0|6|SMA1Dn|0|5278975||5|0|0
+g|1|6|SMA2Up|0|15127120||5|0|0
+g|2|6|WMA1Up|0|5922665||2|0|0
+g|3|6|WMA2Dn|0|5922665||2|0|0
+S|Buffys B-Line|1|0|0
+i|0|yes|0|||MA Type: Use Simple instead of Ensign Exponential|
+i|1|int|21|||Length|
+i|2|int|10|||K|
+i|3|int|4|||D|
+i|4|yes|0|||Use HL Average Instead of Close|
+g|0|0|Baseline|0|15132908||1|0|0
+g|1|2|Oversold|0|2667630||1|0|0
+g|2|2|Overbought|0|14435920||1|0|0
+S|Butterworth Filter|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|15|1|1000000|Length|
+i|2|list|0|||Number of Poles|2;3
+g|0|0|Butterworth Filter|0|2667630||1|0|0
+S|CCI Predictor|1|0|0
+i|0|int|14|||CCI Length|
+g|0|11|CCI Proj High|0|15132908||3|0|0
+g|1|10|CCI Proj Low|0|15132908||3|0|0
+S|CalculateTimeSpanAcrossChartBars Example|1|0|0
+g|0|1|Duration|0|2667630||1|0|0
+S|CandleStick Patterns Finder|0|0|0
+i|0|list|0|||Pattern 1|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|1|list|0|||Pattern 2|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|2|list|0|||Pattern 3|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|3|list|0|||Pattern 4|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|4|list|0|||Pattern 5|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|5|list|0|||Pattern 6|None;Hammer;Hanging Man;Bullish Engulfing;Bearish Engulfing;Dark-cloud Cover;Piercing Line;Morning Star;Evening Star;Morning Doji Star;Evening Doji Star;Bullish Abandoned Baby;Bearish Abandoned Baby;Shooting Star;Inverted Hammer;Bearish Harami;Bullish Harami;Bearish Harami Cross;Bullish Harami Cross;Tweezer Top;Tweezer Bottom;Bearish Belt-Hold Line;Bullish Belt-Hold Line;Upside-Gap Two Crows;Three Black Crows;Bearish Counterattack Line;Bullish Counterattack Line;Three Inside Up;Three Outside Up;Three Inside Down;Three Outside Down;Kicker;Kicking;Three White Soldiers;Advance Block;Deliberation;Bearish Tri Star;Bullish Tri Star;Unique Three River Bottom;Bearish Doji Star;Bullish Doji Star;Bearish Dragonfly Doji;Bullish Dragonfly Doji;Bearish Gravestone Doji;Bullish Gravestone Doji;Bearish Long Legged Doji;Bullish Long Legged Doji;Bearish Side-By-Side White Lines;Bullish Side-By-Side White Lines;Falling Three Methods;Rising Three Methods;Bearish Separating Lines;Bullish Separating Lines;Downside Tasuki Gap;Upside Tasuki Gap;Bearish Three-Line Strike;Bullish Three-Line Strike;Downside Gap Three Methods;Upside Gap Three Methods;On Neck;In Neck;Bearish Thrusting;Mat Hold;Doji;Bullish Engulfing-Body Only;Bearish Engulfing-Body Only
+i|6|yes|0|||Use Numeric Values Instead of Letter Codes|
+i|7|int|5|||Distance Between the Codes and the Candle as a Percentage|
+i|8|int|100|||Number of Bars for Price Range Detection (Used for Trend Detection)|
+i|9|f|0.01|||Price Range Multiplier for Determining Value Per Point|
+i|10|yes|0|||Use Trend Detection|
+i|11|int|4|1|1000000|Number of Bars Used For Trend Detection|
+i|12|yes|1|||Display Text|
+i|13|yes|0|||Display Above Candles|
+g|0|23|Pattern 1|1|15127120|5922665|8|0|0
+g|1|5|Pattern 2|0|15132908||1|0|0
+g|2|5|Pattern 3|0|15132908||1|0|0
+g|3|5|Pattern 4|0|15132908||1|0|0
+g|4|5|Pattern 5|0|15132908||1|0|0
+g|5|5|Pattern 6|0|15132908||1|0|0
+g|6|5|Trend Up|0|1999445||1|0|0
+g|7|5|Trend Down|0|14435920||1|0|0
+S|Candles without Tails|0|2|0
+g|0|0|Open|0|2667630||1|0|0
+g|3|0|Last|0|16750130||1|0|0
+g|4|0|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Candlestick Body Gap Extend|1|0|0
+g|0|18|Line Extension|0|2667630||1|0|0
+S|Center of Gravity Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|CG|0|2667630||1|0|0
+g|1|0|Trigger|0|5278975||1|0|0
+g|2|0|Center Line|0|8421376||1|0|0
+S|Chaikin Money Flow|1|0|0
+i|3|int|10|1|1000000|Length|
+g|0|0|CMF|0|2667630||1|0|0
+S|Chaikin Oscillator|1|0|0
+i|2|int|10|1|1000000|Long MovAvg Length|
+i|3|int|3|1|1000000|Short MovAvg Length|
+i|4|f|1|.00001||Divisor|
+i|5|int|0|||Overbought|
+i|6|int|0|||Oversold|
+g|0|0|Oscillator|0|2667630||1|0|0
+g|2|0|Overbought|0|15127120||1|0|0
+g|3|0|Oversold|0|16750130||1|0|0
+S|Chande Forecast Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Period|
+g|0|0|Chande Forecast Oscillator|0|1999445||2|0|0
+g|1|0|Zero|0|||1|0|1
+S|Chande Momentum Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|||CMO Length|
+i|2|f|50|||Line 1 level|
+i|3|f|0|||Line 2 level|
+i|4|f|-50|||Line 3 level|
+g|0|0|CMO|0|2667630||1|0|0
+g|1|0|Line 2|0|14435920||1|0|0
+g|2|0|Line 1|0|14435920||1|0|0
+g|3|0|Line 3|0|14435920||1|0|0
+S|Change For Day|1|0|0
+i|0|f|0.25|||Tick Size|
+g|0|3|Change|1||14435920|1|0|0
+S|Change Settings Example|1|0|0
+S|Change Study Input Example|0|0|0
+S|Changing Continuous Futures Contract Chart Option|1|0|0
+S|Chart Bars with Zero Values|0|2|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|13133030||1|0|0
+g|2|0|Low|0|15127120||1|0|0
+g|3|0|Last|0|16750130||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Chart Graphics Settings Example|0|0|0
+g|0|0|Simple Moving Average|0|2667630||1|0|0
+S|Chart Recalculation - Periodic|0|0|0
+i|0|int|3600|1|86400|Recalculation Time in Seconds|
+i|1|yes|0|||Update Always|
+S|Chikou Span|0|0|0
+i|0|int|26|1|1000000|Chikou Span Length|
+i|1|src|3|||Input Data|
+g|0|0|Chikou Span|0|3387615||2|0|0
+S|Chop Zone|1|0|0
+i|0|src|3|||Input Data|
+i|2|f|100|||Y Pos CZI 1|
+i|3|f|-100|||Y Pos CZI 2|
+i|5|int|34|1|1000000|EMA Length|
+i|6|f|0|||Tick Value (Enter number to override default)|
+g|0|0|CZI Top|1|15127120|11206485|2|0|0
+g|1|0|CZI Bottom|1|5636010|4638935|2|0|0
+g|2|5|Output for Spreadsheets|0|15132908||1|0|0
+g|4|5|Down Colors 1 & 2|1|13281316|11162880|1|0|0
+g|5|5|Down Color 3|0|10498620||1|0|0
+S|Choppiness Index|1|0|0
+i|0|int|14|2|1000000|Summation Period|
+i|1|int|1|1|1000000|ATR Period|
+g|0|0|Choppiness Index|0|||1|0|0
+S|Clear Method Swing Line|0|0|0
+g|0|0|SwingLine|1|4638935|13133030|1|0|0
+S|Clock - RealTime|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|3|yes|0|||Use A.M. and P.M.|
+i|4|yes|0|||Draw Above Main Price Graph|
+i|5|yes|1|||Use Bold Font|
+i|7|yes|0|||Transparent Label Background|
+i|8|int|0|||Hour Offset|
+g|0|23|Clock|1|1053720|4228324|20|0|0
+S|Close Chart|0|0|0
+i|0|chart|0|||Chart To Close|
+S|Close Chartbook|0|0|0
+i|60|text|0|||#-1 Chartbook File Name To Close|
+S|Color Bar Based On Above/Below Study|0|0|0
+i|0|src|3|||Input Data|
+i|1|sg|1,0|||Study Reference|
+i|3|list|0|||Mode|Color Above/Below;Color Below;Color Above
+i|4|yes|0|||Output Input Data Values Instead of 1.0|
+i|5|int|0|||Study Reference Displacement|
+g|0|18|Color Bar|1|2667630|14435920|1|0|0
+S|Color Bar Based On Slope|0|0|0
+i|0|src|0|||Input Data|
+i|1|yes|0|||Use +1 (+slope) and -1 (-slope) for Color Bar Values|
+g|0|18|Color Bar|1|2667630|14435920|1|0|0
+S|Color Bar HH/LL|0|0|0
+g|0|18|Color Bar|1|2667630|14435920|1|0|0
+g|1|18|Average Color|0|16750130||1|0|0
+S|Color Bar Open/Close|0|0|0
+g|0|18|Color Bar|1|2667630|14435920|1|0|0
+S|Color Bars Based on Moving Average|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|||1|0|0
+g|1|18|Color SMA|0|2667630||1|0|0
+g|2|10|Arrow SMA|0|2667630||3|0|0
+S|Color Volume Based On Slope|1|0|0
+i|0|src|0|||Input Data|
+g|0|1|Color Volume|1|2667630|32512|1|0|0
+S|Colored CCI|1|0|0
+i|0|src|7|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|f|0.015|||Multiplier|
+i|5|f|100|||Line2 Value|
+i|6|f|-100|||Line3 Value|
+g|0|1|CCI|1|4638935|2667630|1|0|0
+g|1|4|Line 1|0|13133030||1|0|0
+g|2|0|Line 2|0|15127120||1|0|0
+g|3|0|Line 3|0|16750130||1|0|0
+S|Colored Candlesticks|0|1|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|13133030||1|0|0
+g|2|0|Low|0|15127120||1|0|0
+g|3|0|Close|0|16750130||1|0|0
+S|Colored Price Graph|1|1|0
+g|0|0|Open|1|2667630|32512|1|0|0
+g|1|0|High|1|13133030|8323199|1|0|0
+g|2|0|Low|1|15127120|8355584|1|0|0
+g|3|0|Close|1|16750130|8339200|1|0|0
+S|Combination Symbol Chart|1|1|0
+i|0|yes|0|||Use Latest Source Data For Last Bar|
+i|1|f|1|||Chart 1 Multiplier|
+i|2|yes|1|||Use Chart 2|
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 2 Multiplier|
+i|5|yes|1|||Use Chart 3|
+i|6|chart|1|||Chart 3 Number|
+i|7|f|1|||Chart 3 Multiplier|
+i|8|yes|1|||Use Chart 4|
+i|9|chart|1|||Chart 4 Number|
+i|10|f|1|||Chart 4 Multiplier|
+i|11|yes|1|||Use Chart 5|
+i|12|chart|1|||Chart 5 Number|
+i|13|f|1|||Chart 5 Multiplier|
+i|14|yes|1|||Use Chart 6|
+i|15|chart|1|||Chart 6 Number|
+i|16|f|1|||Chart 6 Multiplier|
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|5|5|# of Trades|0|||1|0|0
+g|6|5|OHLC Avg|0|||1|0|0
+g|7|5|HLC Avg|0|||1|0|0
+g|8|5|HL Avg|0|||1|0|0
+g|9|5|Bid Vol|0|||1|0|0
+g|10|5|Ask Vol|0|||1|0|0
+S|Commodity Channel Index|1|0|0
+i|0|src|7|||Input Data|
+i|3|int|10|1|10000|Length|
+i|4|f|0.015|||Multiplier|
+i|5|f|100|||Line2 Value|
+i|6|f|-100|||Line3 Value|
+i|7|ma|2|||Moving Average Type|
+g|0|1|CCI|0|2667630||1|0|0
+g|1|4|Line 1|0|13133030||1|0|0
+g|2|0|Line 2|0|15127120||1|0|0
+g|3|0|Line 3|0|16750130||1|0|0
+S|Connie Brown's Composite Index|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|RSI Length 1|
+i|2|int|3|1|1000000|RSI Length 2|
+i|3|int|9|1|1000000|Momentum Length|
+i|4|int|3|1|1000000|Moving Average Length 1|
+i|5|int|13|1|1000000|Moving Average Length 2|
+i|6|int|33|1|1000000|Moving Average Length 3|
+i|7|ma|2|||Moving Average Type 1|
+i|8|ma|2|||Moving Average Type 2|
+i|9|ma|2|||Moving Average Type 3|
+g|0|5|RSI 1|0|||1|0|0
+g|1|5|RSI 2|0|||1|0|0
+g|2|5|Momentum of RSI|0|||1|0|0
+g|3|5|Moving Average of RSI|0|||1|0|0
+g|4|0|Connie Brown Index 1|0|14435920||1|0|0
+g|5|0|Connie Brown Index 2|0|2667630||1|0|0
+g|6|0|Connie Brown Index 3|0|5278975||1|0|0
+S|Control Bar Button, Menu and Pointer Interaction Example|0|0|0
+S|Coppock Curve|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Moving Average Length|
+g|0|0|CC|0|2667630||1|0|0
+S|Copy of BaseGraph Example|0|1|0
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|5|5|# of Trades / OI|0|||1|0|0
+g|6|5|OHLC Avg|0|||1|0|0
+g|7|5|HLC Avg|0|||1|0|0
+g|8|5|HL Avg|0|||1|0|0
+S|Correlation Coefficient|1|0|0
+i|0|sg|0,0|||Input Array 1|
+i|1|sg|0,0|||Input Array 2|
+i|2|int|200|||Length|
+g|0|0|CC|0|2667630||1|0|0
+S|CountDown Timer|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|3|yes|0|||Display Value Only|
+i|4|yes|0|||Display Continuous Time Countdown Based on Real-Time Clock|
+i|5|yes|0|||Display Remaining Range in Ticks|
+i|6|yes|0|||Alert on New Bar|
+i|7|yes|0|||Transparent Label Background|
+i|8|yes|0|||Alert for Every New Bar|
+i|9|yes|0|||Display Remaining Time as Seconds Only|
+i|11|yes|0|||Use Current Price For Vertical Position|
+i|12|yes|1|||Draw Above Main Price Graph|
+i|13|yes|1|||Use Bold Font|
+g|0|23|CountDown|1|1053720|16750130|20|0|0
+S|Covariance|1|0|0
+i|0|sg|0,0|||Input Array 1|
+i|1|sg|0,0|||Input Array 2|
+i|2|int|200|||Input_Length|
+g|0|0|Covariance|0|2667630||1|0|0
+S|Cumulative Adjusted Value|2|0|0
+i|0|src|6|||Input Data|
+i|1|int|10000|1|1000000|Long Term Smoothing Length|
+g|0|0|Cumulative Value|0|2667630||1|0|0
+S|Cumulative Daily Volume|1|0|0
+g|0|0|Volume|0|2667630||2|0|0
+S|Cumulative Delta Bars - Trades|1|1|0
+i|2|yes|1|||Reset at Start of Trading Day|
+i|3|yes|0|||Reset at Both Session Start Times|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|1999445||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Close|0|10498620||1|0|0
+g|6|5|OHLC Avg|0|1999445||1|0|0
+g|7|5|HLC Avg|0|1999445||1|0|0
+g|8|5|HL Avg|0|1999445||1|0|0
+S|Cumulative Delta Bars - Up/Down Tick Volume|1|1|0
+i|2|yes|1|||Reset at Start of Trading Day|
+i|3|yes|0|||Reset at Both Session Start Times|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|1999445||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Close|0|10498620||1|0|0
+g|6|5|OHLC Avg|0|1999445||1|0|0
+g|7|5|HLC Avg|0|1999445||1|0|0
+g|8|5|HL Avg|0|1999445||1|0|0
+S|Cumulative Delta Bars - Volume|1|1|0
+i|0|yes|0|||Perform Rolling Calculation|
+i|1|int|10|||Rolling Calculation Length|
+i|2|yes|1|||Reset at Start of Trading Day|
+i|3|yes|0|||Reset at Both Session Start Times|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|1999445||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Close|0|10498620||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|6|5|OHLC Avg|0|1999445||1|0|0
+g|7|5|HLC Avg|0|1999445||1|0|0
+g|8|5|HL Avg|0|1999445||1|0|0
+S|Cumulative Sum Over N Bars|1|0|0
+i|1|sg|1,0|||Study and Subgraph to Reference|
+i|2|int|20|||Length|
+g|0|0|Sum|0|2667630||2|0|0
+S|Cumulative Sum of Study|1|0|0
+i|2|yes|0|||Reset at Start of Trading Day|
+i|3|sg|1,0|||Study and Subgraph to Reference|
+g|0|0|Sum|0|2667630||2|0|0
+S|Current Bid Ask Lines|0|0|0
+i|0|int|0|0|1000000|Number of Bars to Display On. 0=Current Day|
+i|1|yes|1|||Display Current Lines on Chart Bars|
+i|2|yes|0|||Forward Project Bid and Ask Lines|
+i|3|int|10|||Number of Forward Projection Bars|
+g|0|0|Bid|0|2667630||2|0|0
+g|1|0|Ask|0|14435920||2|0|0
+S|Current Price Line|0|0|0
+i|0|int|0|0|1000000|Number of Bars to Display On. 0 = Current Day|
+i|1|src|3|||Input Data|
+i|3|yes|1|||Display Current Price Line on Chart Bars|
+i|4|yes|0|||Forward Project Current Price Line|
+i|5|yes|0|||Use Last Trade Price From Current Quote Data|
+i|6|int|10|||Number of Forward Projection Bars|
+i|7|int|0|0|1000000|Number of Bars Back to Reference|
+g|0|0|CPL|0|2667630||1|0|0
+S|Custom Chart Bars Example|0|0|0
+i|0|int|1000|1|2000000000|Volume Per Bar|
+S|Custom Range Chart Bars Example|0|0|0
+i|0|int|10|1|2000000000|Range Per Bar in Ticks|
+S|Custom Scale Control|0|0|0
+i|0|f|30|1.0|100.0|Percentage|
+i|1|f|0.1|0.00001|1e30|Default Range|
+g|0|4|Top|0|2667630||1|0|0
+g|1|4|Bottom|0|13133030||1|0|0
+S|Custom Strings Input Example|1|0|0
+i|0|list|1|||Ice Cream Flavor|Vanilla;Chocolate;Strawberry
+i|1|list|0|||Topping|None;Cherry;Sprinkles;Hot Fudge Sauce
+S|Custom Tick Index|1|0|0
+i|60|text|0|||#-1 List of Chart Numbers (comma separated)|
+g|0|3|Tick|0|||1|0|0
+S|Cyber Cycle|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|int|9|1|1000000|Lag|
+g|0|0|Cyber Cycle|0|2667630||1|0|0
+g|1|0|Trigger Line|0|5278975||1|0|0
+g|2|0|Center Line|0|8421376||1|0|0
+S|Cycle Period|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Cyber Cycle Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+g|2|0|Cycle Period|0|2667630||1|0|0
+S|DMI & ADX & ADXR|1|0|0
+i|3|int|14|1|2000000000|Length|
+i|4|int|14|1|2000000000|Mov Avg Length|
+i|5|int|14|1|2000000000|ADXR Interval|
+g|0|0|DI+|0|2667630||1|0|0
+g|1|0|DI-|0|13133030||1|0|0
+g|2|0|ADX|0|15127120||1|0|0
+g|3|0|ADXR|0|16750130||1|0|0
+S|DT Oscillator|1|0|0
+i|0|int|13|||RSI Length|
+i|1|ma|2|||RSI Average Type|
+i|2|int|8|||Stochastic Length|
+i|3|int|5|||SK Length|
+i|4|ma|2|||SK Average Type|
+i|5|int|3|||SD Length|
+i|6|ma|2|||SD Average Type|
+i|7|f|75|||Upper Line Value|
+i|8|f|25|||Lower Line Value|
+g|0|0|DT Osc SK|0|14435920||1|0|0
+g|1|0|DT Osc SD|0|1999445||1|0|0
+g|2|0|Upper|0|9212315||1|0|1
+g|3|5|Zero|0|9212315||1|0|1
+g|4|0|Lower|0|9212315||1|0|1
+S|Daily OHLC|0|0|0
+i|0|yes|1|||Use this Intraday Chart|
+i|1|chart|1|||Daily Chart Number|
+i|2|int|0|0|1000000|Reference Days Back|
+i|3|yes|0|||Graph High and Low Historically (Reference Days Back=0)|
+i|4|yes|0|||Use Saturday Data|
+i|5|int|50|1|1000000|Number of Days To Calculate|
+i|6|yes|0|||Round to Tick Size|
+i|7|yes|0|||Use Day Session Only|
+i|8|yes|0|||Graph Open and Close Historically (Reference Days Back=0)|
+i|9|yes|0|||Display on Day Session Only|
+i|10|yes|0|||Display Total Daily Volume Only|
+i|11|yes|0|||Draw Zeros|
+i|12|yes|0|||Use Previous Values Until New Day Session When Based on Day Session Only|
+i|13|yes|0|||Include Friday Evening with Sunday Evening Session|
+i|14|yes|1|||Always Use Same As Region For Scale Range|
+i|15|yes|0|||Use Sunday Data|
+g|0|3|Open|0|16750130||1|0|0
+g|1|3|High|0|2667630||2|0|0
+g|2|3|Low|0|14435920||2|0|0
+g|3|3|Close|0|8856810||1|0|0
+g|4|5|Volume|0|9212315||1|0|0
+g|6|5|OHLC Avg|0|9212315||1|0|0
+g|7|5|HLC Avg|0|9212315||1|0|0
+g|8|5|HL Avg|0|9212315||1|0|0
+S|Daily OHLC - Single Point|0|0|0
+i|0|yes|1|||Use this Intraday Chart|
+i|1|chart|1|||Daily Chart Number|
+i|4|yes|0|||Use Saturday Data|
+i|5|int|50|1|1000000|Number of Days To Calculate|
+i|7|yes|0|||Use Day Session Only|
+i|8|yes|0|||Display High/Low Price Labels|
+i|9|yes|0|||Draw Extension Lines|
+i|10|yes|0|||Use Sunday Data|
+g|0|4|Open|0|16750130||1|0|0
+g|1|33|High|0|2667630||5|0|0
+g|2|32|Low|0|14435920||5|0|0
+g|3|4|Close|0|8856810||1|0|0
+g|4|53|Extension Line Properties|0|13133030||1|0|0
+S|Daily Range Bands|0|0|0
+i|0|csg|1,1,0|||Range Study Reference Subgraph|
+i|1|yes|1|||Gap Adjust With Yesterdays Close|
+i|2|int|0|0|1000000|Number of Days To Display (0=All)|
+i|3|f|1|0|1e30|Band Multiplier|
+i|4|yes|0|||Use High/Low From Historical Daily Chart|
+i|5|int|0|0|1000|Daily Range Displacement|
+i|6|yes|0|||Stop Updating High/Low When Projected Range Met|
+g|0|6|Upper Range Band|0|32960||1|0|0
+g|1|6|Lower Range Band|0|12582912||1|0|0
+S|Data Delay Text|0|0|0
+i|0|int|20|1||Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1||Initial Vertical Position From Bottom (1-100)|
+i|2|yes|0|||Draw Above Main Price Graph|
+i|3|yes|1|||Use Bold Font|
+i|4|yes|0|||Transparent Label Background|
+g|0|23|Delay|1|1053720|16750130|20|0|1
+S|Date and Time Example|1|0|0
+S|Date-Time Line|0|0|0
+i|0|date|0|||Date-Time of Line|
+i|1|yes|0|||Display Custom Label|
+i|2|int|5|0|100|Label Vertical Position %.|
+i|4|yes|0|||Display in Forward Projection Area|
+i|5|int|10|||Allowed Range for Match in Minutes|
+i|6|list|0|||Matching Method|Nearest;Containing
+i|60|text|0|||#-1 Custom Label Text|
+g|0|36|TimeLine|0|8355711||1|0|0
+g|1|5|TimeLine|0|8355711||1|0|0
+g|2|23|Custom Label Color and Text Size|0|8355711||0|0|0
+S|DeMarker Oscillator Type I|1|0|0
+i|0|src|1|||Input Data High|
+i|1|src|2|||Input Data Low|
+i|2|int|1|1|8|DeM Length 1|
+i|3|int|8|1|1000000|DeM Length 2|
+i|4|yes|0|||Use Smoothing?|
+i|5|int|3|1|8|Smoothing Length|
+i|6|ma|2|||Smoothing MA Type|
+i|7|yes|0|||Use Moving Average?|
+i|8|int|8|1|1000000|Average DeM MA Length|
+i|9|ma|2|||Average DeM MA Type|
+i|10|int|16|1|1000000|Duration Length|
+i|11|f|1|||Arrow Offset Percentage|
+i|12|f|60|||Overbought Line Value|
+i|13|f|40|||Oversold Line Value|
+g|0|5|Max DeMarker I|0|||1|0|0
+g|1|5|Min DeMarker I|0|||1|0|0
+g|2|0|DeMarker I|0|5278975||1|0|0
+g|3|0|Overbought Line|0|2667630||1|0|0
+g|4|0|Oversold Line|0|14435920||1|0|0
+g|5|11|Duration Exceeded in Overbought Area|0|2667630||2|0|0
+g|6|10|Duration Exceeded in Oversold Area|0|14435920||2|0|0
+S|DeMarker Oscillator Type II|1|0|0
+i|0|src|1|||Input Data High|
+i|1|src|2|||Input Data Low|
+i|2|src|3|||Input Data Close|
+i|3|int|1|1|8|DeM Length 1|
+i|4|int|8|1|1000000|DeM Length 2|
+i|5|yes|0|||Use Smoothing?|
+i|6|int|3|1|8|Smoothing Length|
+i|7|ma|2|||Smoothing MA Type|
+i|8|yes|0|||Use Moving Average?|
+i|9|int|8|1|1000000|Average DeM MA Length|
+i|10|ma|2|||Average DeM MA Type|
+i|11|int|16|1|1000000|Duration Length|
+i|12|f|1|||Arrow Offset Percentage|
+i|13|f|60|||Overbought Line Value|
+i|14|f|40|||Oversold Line Value|
+g|0|5|Max DeMarker II|0|||1|0|0
+g|1|5|Min DeMarker II|0|||1|0|0
+g|2|0|DeMarker II|0|5278975||1|0|0
+g|3|0|Overbought Line|0|2667630||1|0|0
+g|4|0|Oversold Line|0|14435920||1|0|0
+g|5|11|Duration Exceeded in Overbought Area|0|2667630||2|0|0
+g|6|10|Duration Exceeded in Oversold Area|0|14435920||2|0|0
+S|Delete ACS Chart Drawing Example|0|0|0
+S|Demand Index|1|0|0
+i|0|int|19|1|100|Buy/Sell Power Length|
+i|1|int|19|1|100|Buy/Sell Power Moving Average Length|
+i|2|int|30|1|100|Demand Index Moving Average Length|
+i|3|ma|0|||Demand Index Moving Average Type|
+g|0|0|DI|0|2667630||1|0|0
+g|1|0|DI MovAvg|0|16743805||1|0|0
+g|2|0|Line|0|8224125||1|0|0
+S|Demarker|1|0|0
+i|0|int|13|1|1000000|Length|
+g|0|0|Demarker|0|2667630||1|0|0
+S|Depth Bars - Max Depth Quantity|1|0|0
+g|0|0|Max Bid Depth Quantity|0|||1|0|0
+g|1|0|Max Ask Depth Quantity|0|||1|0|0
+S|Depth of Market Data|1|0|0
+g|0|3|Bid Size|0|2667630||1|0|0
+g|1|3|Bid Value|0|13133030||1|0|0
+g|2|3|Ask Size|0|15127120||1|0|0
+g|3|3|Ask Value|0|16750130||1|0|0
+g|4|5|Bid Stack/Pull Value|0|9212315||1|0|0
+g|5|5|Ask Stack/Pull Value|0|9212315||1|0|0
+S|Detecting New Bars Added|1|0|0
+S|Detrended Oscillator|1|0|0
+i|0|int|20|||Length|
+i|1|f|0.5|||Overbought Level|
+i|2|f|-0.5|||Oversold Level|
+i|3|ma|2|||Moving Average Type|
+g|0|0|DO|0|2667630||1|0|0
+g|1|0|Level 1|0|15127120||1|0|0
+g|2|0|Level 2|0|15127120||1|0|0
+S|Detrended Oscillator - Di Napoli|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|7|1|1000000|Mov Avg Length|
+i|4|f|10|||Line 1 Value|
+i|5|f|-10|||Line 2 Value|
+g|0|0|Oscillator|0|2667630||1|0|0
+g|1|5|Line 1|0|13133030||1|0|0
+g|2|5|Line 2|0|15127120||1|0|0
+S|Difference (Bar)|1|1|0
+i|3|cst|1,0|||Chart 2 Number and Graph|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+i|6|f|0|||Chart 1 Addition|
+i|7|yes|0|||Zero Output When Non Exact Date-Time Match|
+i|8|yes|0|||Use Latest Source Data For Last Bar|
+i|9|yes|0|||Zero Output When one Source Graph has Zero Values|
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|5|5|# of Trades|0|||1|0|0
+g|6|5|OHLC Avg|0|||1|0|0
+g|7|5|HLC Avg|0|||1|0|0
+g|8|5|HL Avg|0|||1|0|0
+g|9|5|Bid Vol|0|||1|0|0
+g|10|5|Ask Vol|0|||1|0|0
+S|Difference (Bid and Ask Prices)|1|0|0
+i|3|cst|1,0|||Chart 2 Number and Graph|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+i|6|f|0|||Chart 1 Addition|
+i|7|yes|0|||Zero Output When Non Exact Date-Time Match|
+i|8|yes|0|||Use Latest Source Data For Last Bar|
+i|9|yes|0|||Zero Output When one Source Graph has Zero Values|
+g|0|0|Bid|0|||2|0|0
+g|1|0|Ask|0|||2|0|0
+S|Difference (Single Line)|1|0|0
+i|0|src|3|||Input Data|
+i|1|yes|0|||Use Latest Source Data For Last Bar|
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+i|6|f|0|||Chart 1 Addition|
+i|7|yes|0|||Zero Output When one Source Graph has Zero Values|
+g|0|0|Difference|0|2667630||1|0|0
+S|Directional Movement Index|1|0|0
+i|3|int|14|1|2000000000|Length|
+g|0|0|DI+|0|2667630||1|0|0
+g|1|0|DI-|0|13133030||1|0|0
+S|Directional Movement Oscillator|1|0|0
+i|3|int|14|1|2000000000|Length|
+i|4|yes|0|||Show Absolute Values|
+g|0|0|DMI Diff|0|2667630||1|0|0
+g|1|0|Line|0|13133030||1|0|0
+S|Dispersion|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Dispersion|0|2667630||1|0|0
+S|Divergence Detector|0|0|0
+i|0|src|3|||Input Data|
+i|1|sg|0,0|||Study Subgraph Reference|
+i|2|int|10|||Divergence Length|
+i|3|f|45|-90|90|Divergence Threshold in Degrees|
+i|4|f|10|-90|90|Opposite Slope Divergence Threshold in Degrees|
+i|5|f|1|||Value Per Point for Study Reference|
+g|0|5|Main Graph Angle|0|||1|0|0
+g|1|5|Study Angle|0|||1|0|0
+g|2|5|Angle Difference|0|49152||1|0|0
+g|3|10|Positive Divergence|0|||3|0|0
+g|4|11|Negative Divergence|0|||3|0|0
+S|Donchian Channel|0|0|0
+i|3|int|5|1|1000000|Length|
+i|4|yes|0|||Use Close instead of High and Low|
+g|0|0|Highest High|0|||1|0|0
+g|1|0|Lowest Low|0|||1|0|0
+g|2|0|Mid Line|0|||1|0|0
+S|Double Stochastic|1|0|0
+i|0|int|10|1|1000000|Length|
+i|2|int|3|1|1000000|Moving Average Length|
+i|3|ma|0|||Moving Average Type|
+i|4|int|10|||Line 1|
+i|5|int|85|||Line 2|
+g|0|0|DS|0|2667630||1|0|0
+g|5|0|Line 1|0|2667630||1|0|0
+g|6|0|Line 2|0|2667630||1|0|0
+S|Double Stochastic - Bressert|2|0|0
+i|0|int|15|1|1000000|High & Low Period Length|
+i|1|int|18|1|1000000|Stochastic Exponential Mov Avg Length|
+i|2|f|80|||Upper Line Value|
+i|3|f|20|||Lower Line Value|
+i|5|int|3|1|1000000|Smoothing Length|
+g|0|0|DS|0|2667630||1|0|0
+g|1|0|Upper Line|0|15127120||1|0|0
+g|2|0|Lower Line|0|16750130||1|0|0
+g|3|0|DS Trigger|0|13133030||1|0|0
+S|Double Trix|1|0|0
+i|0|int|5|||TRIXLength|
+i|1|int|3|||SigLineXMALen|
+g|0|0|TRIXLine|0|2667630||1|0|0
+g|1|0|SignalLine|0|14435920||1|0|0
+S|DownTick Volume|1|0|0
+g|0|1|DownTick Volume|0|2667630||1|0|0
+S|Draw To Chart Example|0|0|0
+S|Duplicate Timestamps Detector|0|0|0
+g|0|36|DuplicateTimestamp|0|16728096||5|0|0
+S|Dynamic Name Example|1|0|0
+i|0|f|1.5|||Value|
+g|0|0|Subgraph|0|2667630||1|0|0
+S|EMA Above/Below Last|1|0|0
+i|0|int|25|1|1000000|Moving Average Length|
+g|0|7|Above/Below|1|2667630|14435920|2|0|0
+g|2|5|Spreadsheet Output|0|15127120||1|0|0
+S|Elder Impulse|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|13|1|1000000|Moving Average Length|
+i|2|int|12|1|1000000|Fast Moving Average Length|
+i|3|int|26|1|1000000|Slow Moving Average Length|
+i|4|int|9|1|1000000|MACD Moving Average Length|
+i|5|ma|0|||Moving Average Type|
+i|6|ma|0|||MACD Moving Average Type|
+i|7|color|3963135|||Color 1|
+i|8|color|51200|||Color 2|
+i|9|color|15088700|||Color 3|
+g|0|5|Moving Average of Input Data|0|||1|0|0
+g|1|5|Fast Moving Average|0|||1|0|0
+g|2|5|Slow Moving Average|0|||1|0|0
+g|3|5|MACD|0|||1|0|0
+g|4|5|MA of MACD|0|||1|0|0
+g|5|5|MACD Diff|0|||1|0|0
+g|6|18|Color Bar|0|||1|0|0
+S|Elder Ray|1|0|0
+i|3|int|10|1|1000000|Moving Average Length|
+g|0|0|Bull Power|0|2667630||1|0|0
+g|1|0|Bear Power|0|13133030||1|0|0
+g|2|0|0|0|15127120||1|0|0
+S|Elliot Wave|0|0|0
+i|0|list|0|||Visual Style Mode|Clean Institutional (TradingView Reference);Full Quant Fib & TP Ladder
+i|1|list|0|||Color Theme Palette|Auto-Detect Chart Background;Light / White TradingView Theme;Dark Chart Theme
+i|2|list|0|||Volatility Threshold Mode|Auto-Adaptive Volatility;Fixed ATR Multipliers
+i|3|int|14|2|500|ATR Period|
+i|4|f|0.95|0.1|20.0|Micro Degree ATR Multiplier|
+i|5|f|2.35|0.2|40.0|Intermediate / Minor ATR Multiplier|
+i|6|f|4.75|0.5|80.0|Macro / Major ATR Multiplier|
+i|7|int|750|120|5000|Structural Lookback Bars|
+i|8|yes|1|||Show Parallel Elliott Channel & Triangles|
+i|9|yes|1|||Show Channel Breakout Callout|
+i|10|yes|1|||Show Trailing Invalidation & Step Arrow|
+i|11|yes|0|||Show ZigZag Skeleton Lines|
+i|12|yes|0|||Show Alternate Scenario Projection Arrow|
+i|13|list|0|||Fibonacci Visibility (Full Quant Mode)|Smart Dynamic Filter;Show All 23 Fib Levels
+i|14|list|0|||Top-Left Commentary / HUD Style|Clean Analyst Narrative + Probabilities;Opaque Quant HUD Card;Hidden
+i|15|int|8|1||Commentary Horizontal Position (1-150)|
+i|16|int|94|1||Commentary Vertical Position (1-100)|
+i|17|int|10|6|20|Commentary Font Size|
+g|0|5|True Range|0|||1|0|0
+g|1|5|ATR|0|||1|0|0
+g|2|5|Primary Direction (+1/-1)|0|||1|0|0
+g|3|5|Primary Probability (%)|0|||1|0|0
+g|4|5|Alternate Probability (%)|0|||1|0|0
+g|5|5|Optimal Entry|0|||1|0|0
+g|6|5|Invalidation Level|0|||1|0|0
+g|7|5|TP1 Target|0|||1|0|0
+g|8|5|TP2 Target|0|||1|0|0
+g|9|5|TP3 Target|0|||1|0|0
+S|Elliott Waves|0|0|0
+i|0|src|3|||Input Data|
+i|1|f|0|0.0|1.0|Retracement Tolerance Fraction  (1%=.01,100%=1)|
+g|0|26|Up Wave|0|||1|0|0
+g|1|26|Down Wave|0|||1|0|0
+S|Ergodic|1|0|0
+i|0|src|3|||Input Data|
+i|1|ma|0|||MovAvg Type|
+i|3|int|15|1|1000000|Long MovAvg Length|
+i|4|int|5|1|1000000|Short MovAvg Length|
+i|5|int|1|||Multiplier|
+i|6|int|10|1|1000000|Signal Line MovAvg Length|
+g|0|0|Erg|0|2667630||1|0|0
+g|1|5|Erg Signal Line|0|13133030||1|0|0
+g|2|5|Erg Osc|0|15127120||1|0|0
+S|Even Better Sinewave Indicator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|40|5|1000000|Length|
+g|0|5|HP|0|||1|0|0
+g|1|5|Filter|0|||1|0|0
+g|2|0|Even Better Sinewave Indicator|0|2667630||1|0|0
+S|Extend Bar Gap Until Future Intersection|0|0|0
+i|0|yes|1|||Display Value Label|
+i|1|text|0|||Name Label|
+i|2|yes|0|||Compare to Open to Close Range Only|
+g|0|53|Line Properties|0|14435920||1|0|0
+S|Extend Bar Value Until Future Intersection|0|0|0
+i|0|src|3|||Input Data from Bar for Extension Lines|
+i|1|yes|1|||Display Value Label|
+i|2|text|0|||Name Label|
+g|0|53|Line Properties|0|14435920||1|0|0
+S|Extend Closes Until Future Intersection|0|0|0
+i|0|yes|1|||Display Value Label|
+i|1|text|0|||Name Label|
+g|0|53|Line Properties|0|14435920||1|0|0
+S|Extended Array Example|1|0|0
+i|3|int|14|1|2000000000|DX Length|
+i|4|int|14|1|2000000000|DX Mov Avg Length|
+g|0|0|ADX|0|2667630||1|0|0
+g|1|0|ADX Forward Shifted|0|13133030||1|0|0
+g|2|0|ADX Plus Value|0|15127120||1|0|0
+S|Extra Arrays Example|1|0|0
+g|0|0|CCI|0|2667630||1|0|0
+g|1|0|CCI Average|0|13133030||1|0|0
+S|Fibonacci Bands|0|0|0
+i|0|sg|0,3|||Study And Subgraph Reference|
+i|2|ma|0|||Moving Average Type|
+i|3|ma|0|||True Range Moving Average Type|
+i|4|int|8|||Moving Average Length|
+i|5|int|14|||ATR Moving Average Length|
+i|6|f|0.382|||Fib 1|
+i|7|f|0.618|||Fib 2|
+i|8|f|1|||Fib 3|
+g|0|0|MA|0|||1|0|0
+g|1|0|U1|0|||1|0|0
+g|2|0|L1|0|||1|0|0
+g|3|0|U2|0|||1|0|0
+g|4|0|L2|0|||1|0|0
+g|5|0|U3|0|||1|0|0
+g|6|0|L3|0|||1|0|0
+S|File Functions Example|0|0|0
+S|Fill Space Example|1|0|0
+i|10|yes|0|||FillSpace|
+S|Fisher Center of Gravity Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|yes|1|||Use Absolute Value When Log Argument Is Zero|
+g|0|5|CG|0|||1|0|0
+g|1|5|Stoch CG|0|||1|0|0
+g|2|0|Fisher CG|0|2667630||1|0|0
+g|3|0|Trigger|0|5278975||1|0|0
+g|4|0|Center Line|0|8421376||1|0|0
+S|Fisher Cyber Cycle|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|yes|1|||Use Absolute Value When Log Argument Is Zero|
+g|0|5|Cyber Cycle|0|||1|0|0
+g|1|5|Stochastic Cyber Cycle|0|||1|0|0
+g|2|0|Fisher Cyber Cycle|0|2667630||1|0|0
+g|3|0|Trigger|0|5278975||1|0|0
+g|4|0|Center Line|0|8421376||1|0|0
+S|Fisher Function|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|yes|1|||Use Absolute Value When Log Argument Is Zero|
+g|0|5|Stochastic Function|0|||1|0|0
+g|1|0|Fisher Function|0|2667630||1|0|0
+g|2|0|Trigger|0|5278975||1|0|0
+g|3|0|Center Line|0|8421376||1|0|0
+S|Fisher Relative Vigor Index 3|1|0|0
+i|0|int|10|1|1000000|Length|
+i|1|yes|1|||Use Absolute Value When Log Argument Is Zero|
+g|0|5|RVI|0|||1|0|0
+g|1|5|Stochastic Relative Vigor Index 3|0|||1|0|0
+g|2|0|Fisher Relative Vigor Index 3|0|5278975||1|0|0
+g|3|0|Trigger Line|0|14435920||1|0|0
+g|4|0|Center Line|0|8421376||1|0|0
+S|Fisher Transform|1|0|0
+i|0|src|8|||Price|
+i|1|int|10|1|1000000|Period|
+g|0|0|Zero|0|15132908||1|0|1
+g|1|0|FisherTransform|0|14435920||1|0|0
+g|2|0|FisherTransformOffset|0|5278975||1|0|0
+S|Force Index|1|0|0
+g|0|0|Force Average|0|2667630||1|0|0
+S|Force Index Average|1|0|0
+i|0|int|20|1|1000000|Moving Average Length|
+g|0|0|Force Average|0|2667630||1|0|0
+S|Forward Projection Bars|0|1|0
+i|0|int|10|||Number of Bars to Project Forward|
+i|1|yes|0|||Delete Prior Bars|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+S|Free Pan (Drag)|0|0|0
+S|Freedom of Movement|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|60|1|1000000|Length|
+i|2|int|2|1|1000000|Number of Standard Deviations|
+i|3|ma|2|||Moving Average Type|
+g|0|5|Normalized Move|0|||1|0|0
+g|1|5|Normalized Relative Volume Standard Deviation|0|||1|0|0
+g|2|1|Freedom of Movement|1|2667630|14435920|1|0|0
+S|Full Contract Value|1|0|0
+i|0|src|3|||Input Data|
+i|1|yes|0|||Draw Zeros|
+g|0|0|Result|0|2667630||1|0|0
+S|GEX/DEX|0|0|1
+i|0|list|0|||Datafeed Provider|Auto (Yahoo + Nasdaq + Deribit Multi-Source);Yahoo Finance Live Options Chain;Polygon.io Real-Time Snapshot (API Key);MarketData.app Real-Time Chain (API Key);Nasdaq Public Options Chain;Custom REST Endpoint URL
+i|1|text|0|||Target Options Symbol (Blank = Auto From Chart)|
+i|2|int|60|5|3600|Polling Interval (Seconds)|
+i|3|text|0|||Custom API Endpoint URL ({SYM}, {KEY})|
+i|4|text|0|||API Key (Optional for Polygon / MarketData / Custom)|
+i|5|int|45|0|730|Max Days To Expiration (0 = All Expirations)|
+i|6|list|0|||Futures-to-Spot Basis Mapping|Auto Proportional Fair-Value Ratio;Auto Additive Point Offset (Chart - Spot);Manual Fixed Point Offset
+i|7|f|0|||Manual Basis Offset|
+i|8|list|0|||Profile Metric|Net GEX (Gamma Exposure);Total Call vs Put Dominant GEX;Net DEX (Delta Exposure)
+i|9|list|0|||Timeframe Aggregation Mode|Auto Multi-Timeframe Clustering;Low TF Granular Strike-by-Strike;Medium TF Compact Buckets;High TF Macro Liquidity Zones
+i|10|yes|1|||Show Left-Edge Open Interest Bars|
+i|11|int|36|8|80|Max Visible Profile Bars|
+i|12|yes|1|||Show Glowing Candle-Overlay Heatmap|
+i|13|int|10|1|20|Top Heatmap Zones Count|
+i|14|list|0|||Key Y-Axis Lines|Subtle Gamma Flip Y-Axis Line Only (Clean TradeGEX);Show Gamma Flip + Call Wall + Put Wall;Hidden
+i|15|list|0|||Right Bar Color Style|Emerald Green Magnitude + Signed Curve (TradeGEX Style);Green (+GEX) / Red (-GEX) Signed Bars
+i|16|yes|1|||Show Bottom-Left Summary Strip|
+i|17|list|0|||Color Theme|Auto-Detect Chart Background;Light Chart Theme;Dark Chart Theme
+g|0|5|True Range|0|||1|0|0
+g|1|5|ATR|0|||1|0|0
+g|2|5|Gamma Flip Level|0|||1|0|0
+g|3|5|Major Call Wall|0|||1|0|0
+g|4|5|Major Put Wall|0|||1|0|0
+g|5|5|Total Net GEX ($M)|0|||1|0|0
+g|6|5|Total Net DEX ($M)|0|||1|0|0
+S|Gann HiLo Activator|0|0|0
+i|0|int|3|1|1000000|Length|
+i|1|ma|2|||Moving Average Type|
+g|0|5|Average High Price|0|||1|0|0
+g|1|5|Average Low Price|0|||1|0|0
+g|2|5|HiLo|0|||1|0|0
+g|3|0|Gann HiLo Activator|1|2667630|14435920|1|0|0
+S|Gann Swing Oscillator|1|0|0
+g|0|5|Upswing|0|||1|0|0
+g|1|5|Downswing|0|||1|0|0
+g|2|0|Gann Swing Oscillator|0|8388736||1|0|0
+S|Gann Trend Oscillator|1|0|0
+g|0|0|Gann Trend Oscillator|0|5278975||1|0|0
+S|Get OHLC Test|1|0|0
+S|Get Study Persistent Variable from Chart Example|1|0|0
+i|0|cst|1,0|||Chart Study Reference|
+S|GetChartArrayExample|1|0|0
+g|0|0|Prices|0|2667630||1|0|0
+g|1|0|Date Time|0|13133030||1|0|0
+S|GetChartDrawing Example|0|0|0
+S|GetOrderFillEntry Example|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+S|GetStudyArrayExample|1|0|0
+g|0|0|Line|0|2667630||1|0|0
+S|GetStudyArraysFromChart Example|1|0|0
+g|0|0|Line|0|2667630||1|0|0
+S|GetStudyDataColorArrayFromChartUsingID Example|0|0|0
+i|0|csg|1,1,0|||Study Subgraph Reference|
+g|0|18|Bar|0|12632100||1|0|0
+S|GetStudyPeakValleyLine Example|1|0|0
+i|0|study|1|||Volume Profile Study|
+S|GetVolumeAtPriceDataForStudyProfile Example|1|0|0
+i|0|study|1|||Profile Study Reference|
+S|Greatest Swing Value|1|0|0
+i|0|int|4|1|1000000|Length|
+i|1|f|1.8|||Multiplier|
+g|0|5|Buy Swing|0|||1|0|0
+g|1|5|Sell Swing|0|||1|0|0
+g|2|5|Average Buy Swing|0|||1|0|0
+g|3|5|Average Sell Swing|0|||1|0|0
+g|4|0|Buy Price|0|5278975||1|0|0
+g|5|0|Sell Price|0|14435920||1|0|0
+S|HH LL Bars|0|0|0
+g|0|22|HH|1|2667630|5922665|1|0|0
+g|1|22|LL|1|14435920|5922665|1|0|0
+g|2|18|N|0|3289790||1|0|0
+S|HTTP Request Test|1|0|0
+S|HTTP Request Test with POST|1|0|0
+S|HalfTrend|0|0|0
+i|0|int|2|1|1000000|Length|
+i|1|int|100|1|1000000|ATR Length|
+i|2|ma|0|||ATR Moving Average Type|
+i|3|int|2|1|1000000|Channel Deviation|
+g|0|0|HalfTrend|1|14435920|1999445|2|0|0
+g|1|10|Arrow Up|0|1999445||4|0|0
+g|2|11|Arrow Down|0|14435920||4|0|0
+g|3|0|ATR channel high|0|1999445||1|0|0
+g|4|0|ATR channel low|0|14435920||1|0|0
+S|Heikin-Ashi|1|1|0
+i|0|yes|1|||Set Close to Current Price for Last Bar|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|8454016||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Last|0|16744576||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|NumTrades|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Heikin-Ashi Smoothed|1|1|0
+i|1|ma|6|||Moving Average Type 1|
+i|2|int|6|||Moving Average Period 1|
+i|3|ma|3|||Moving Average Type 2|
+i|4|int|2|||Moving Average Period 2|
+i|5|yes|0|||Set Close to Current Price for Last Bar|
+g|0|0|HA Open|1|2667630|2667630|1|0|0
+g|1|0|HA High|0|8454016||1|0|0
+g|2|0|HA Low|1|14435920|14435920|1|0|0
+g|3|0|HA Close|0|16744576||1|0|0
+S|Herrick Payoff Index|1|0|0
+i|0|f|0.5|||Value of a .01 Move|
+i|1|f|0.1|||Smoothing multiplier|
+i|2|int|1|1|2|Maximum or Minimum Open Interest: 1= maximum, 2= minimum|
+i|3|f|100000|||Divisor|
+g|0|0|HPI|0|2667630||1|0|0
+g|1|0|Zero|0|15127120||1|0|0
+S|High Low Volatility|1|0|0
+i|0|ma|0|||Moving Average Type|
+i|1|int|9|1|1000000|Moving Average Length|
+g|0|5|HL Difference|0|||1|0|0
+g|1|5|Average HL Difference|0|||1|0|0
+g|2|5|Average Close|0|||1|0|0
+g|3|0|HL Volatility|0|2667630||1|0|0
+S|High/Low for Time Period|0|0|0
+i|0|time|0|||Start Time|
+i|1|time|86399|||End Time|
+i|3|src|1|||Input Data High|
+i|4|src|2|||Input Data Low|
+i|5|yes|0|||Display High Low Incrementally|
+i|6|int|10000|||Number Of Days To Calculate|
+g|0|6|High|0|2667630||1|0|0
+g|1|6|Low|0|13133030||1|0|0
+S|High/Low for Time Period - Extended|0|0|0
+i|0|time|0|||Start Time|
+i|1|time|86399|||End Time|
+i|2|int|120|||Number Of Days To Calculate|
+i|5|time|86399|||Line Stop Time|
+i|6|yes|1|||Display High Low Incrementally|
+i|7|src|1|||Input Data High|
+i|8|src|2|||Input Data Low|
+i|9|yes|0|||Friday Evening Extends Into Sunday|
+g|0|6|High|0|2667630||1|0|0
+g|1|6|Low|0|13133030||1|0|0
+S|Highest High / Lowest Low Over N Bars|0|0|0
+i|3|int|5|1|1000000|Length|
+i|5|src|1|||Input Data High|
+i|6|src|2|||Input Data Low|
+g|0|0|Highest High|0|2667630||1|0|0
+g|1|0|Lowest Low|0|13133030||1|0|0
+S|Highest High and Lowest Low|0|0|0
+i|0|src|1|||High Input Data|
+i|1|src|2|||Low Input Data|
+i|2|int|30|1|1000000|Length|
+g|0|3|Highest High|0|2667630||1|0|0
+g|1|3|Lowest Low|0|13133030||1|0|0
+S|Historical Volatility Ratio|1|0|0
+i|2|int|6|1|2000000000|Short Length|
+i|3|int|100|1|2000000000|Long Length|
+g|0|0|HVR|0|2667630||1|0|0
+S|Horizontal Line|1|0|0
+i|0|f|50|1|20000|Line Value|
+g|0|0|Line|0|2667630||1|0|0
+S|Horizontal Line at Time|0|0|0
+i|0|src|3|||Input Data|
+i|1|time|43200|||Start Time|
+i|2|yes|0|||Use Stop Time|
+i|3|time|86399|||Stop Time|
+i|4|yes|1|||Limit Horizontal Line From Time To 1 Day|
+i|5|yes|0|||Ignore Weekends|
+i|6|yes|0|||Add Extension Lines Until Future Intersection|
+i|7|yes|0|||Use Allowed Range for Match in Minutes|
+i|8|int|60|||Allowed Range for Match in Minutes|
+i|9|int|186|||Number of Days to Calculate|
+g|0|6|Line|0|2667630||2|0|0
+g|1|0|Extension Lines|0|16750130||2|0|0
+S|Horizontal Lines|1|0|0
+i|0|f|1|||Line1 Value|
+i|1|f|1|||Line2 Value|
+i|2|f|1|||Line3 Value|
+i|3|f|1|||Line4 Value|
+i|4|f|1|||Line5 Value|
+i|5|f|1|||Line6 Value|
+i|6|f|1|||Line7 Value|
+i|7|f|1|||Line8 Value|
+i|8|f|1|||Line9 Value|
+i|9|f|1|||Line10 Value|
+i|10|f|1|||Line11 Value|
+i|11|f|1|||Line12 Value|
+i|12|f|1|||Line13 Value|
+i|13|f|1|||Line14 Value|
+i|14|f|1|||Line15 Value|
+i|15|f|1|||Line16 Value|
+i|16|f|1|||Line17 Value|
+i|17|f|1|||Line18 Value|
+i|18|f|1|||Line19 Value|
+i|19|f|1|||Line20 Value|
+i|20|f|1|||Line21 Value|
+i|21|f|1|||Line22 Value|
+i|22|f|1|||Line23 Value|
+i|23|f|1|||Line24 Value|
+i|24|f|1|||Line25 Value|
+i|25|f|1|||Line26 Value|
+i|26|f|1|||Line27 Value|
+i|27|f|1|||Line28 Value|
+i|28|f|1|||Line29 Value|
+i|29|f|1|||Line30 Value|
+i|30|f|1|||Line31 Value|
+i|31|f|1|||Line32 Value|
+i|32|f|1|||Line33 Value|
+i|33|f|1|||Line34 Value|
+i|34|f|1|||Line35 Value|
+i|35|f|1|||Line36 Value|
+i|36|f|1|||Line37 Value|
+i|37|f|1|||Line38 Value|
+i|38|f|1|||Line39 Value|
+i|39|f|1|||Line40 Value|
+i|40|f|1|||Line41 Value|
+i|41|f|1|||Line42 Value|
+i|42|f|1|||Line43 Value|
+i|43|f|1|||Line44 Value|
+i|44|f|1|||Line45 Value|
+i|45|f|1|||Line46 Value|
+i|46|f|1|||Line47 Value|
+i|47|f|1|||Line48 Value|
+i|48|f|1|||Line49 Value|
+i|49|f|1|||Line50 Value|
+i|50|f|1|||Line51 Value|
+i|51|f|1|||Line52 Value|
+i|52|f|1|||Line53 Value|
+i|53|f|1|||Line54 Value|
+i|54|f|1|||Line55 Value|
+i|55|f|1|||Line56 Value|
+i|56|f|1|||Line57 Value|
+i|57|f|1|||Line58 Value|
+i|58|f|1|||Line59 Value|
+i|59|yes|0|||Set All Subgraph Display Settings to Be Same as First|
+g|0|0|Line1|0|2667630||1|0|0
+g|1|5|Line2|0|2667630||1|0|0
+g|2|5|Line3|0|2667630||1|0|0
+g|3|5|Line4|0|2667630||1|0|0
+g|4|5|Line5|0|2667630||1|0|0
+g|5|5|Line6|0|2667630||1|0|0
+g|6|5|Line7|0|2667630||1|0|0
+g|7|5|Line8|0|2667630||1|0|0
+g|8|5|Line9|0|2667630||1|0|0
+g|9|5|Line10|0|2667630||1|0|0
+g|10|5|Line11|0|2667630||1|0|0
+g|11|5|Line12|0|2667630||1|0|0
+g|12|5|Line13|0|2667630||1|0|0
+g|13|5|Line14|0|2667630||1|0|0
+g|14|5|Line15|0|2667630||1|0|0
+g|15|5|Line16|0|2667630||1|0|0
+g|16|5|Line17|0|2667630||1|0|0
+g|17|5|Line18|0|2667630||1|0|0
+g|18|5|Line19|0|2667630||1|0|0
+g|19|5|Line20|0|2667630||1|0|0
+g|20|5|Line21|0|2667630||1|0|0
+g|21|5|Line22|0|2667630||1|0|0
+g|22|5|Line23|0|2667630||1|0|0
+g|23|5|Line24|0|2667630||1|0|0
+g|24|5|Line25|0|2667630||1|0|0
+g|25|5|Line26|0|2667630||1|0|0
+g|26|5|Line27|0|2667630||1|0|0
+g|27|5|Line28|0|2667630||1|0|0
+g|28|5|Line29|0|2667630||1|0|0
+g|29|5|Line30|0|2667630||1|0|0
+g|30|5|Line31|0|2667630||1|0|0
+g|31|5|Line32|0|2667630||1|0|0
+g|32|5|Line33|0|2667630||1|0|0
+g|33|5|Line34|0|2667630||1|0|0
+g|34|5|Line35|0|2667630||1|0|0
+g|35|5|Line36|0|2667630||1|0|0
+g|36|5|Line37|0|2667630||1|0|0
+g|37|5|Line38|0|2667630||1|0|0
+g|38|5|Line39|0|2667630||1|0|0
+g|39|5|Line40|0|2667630||1|0|0
+g|40|5|Line41|0|2667630||1|0|0
+g|41|5|Line42|0|2667630||1|0|0
+g|42|5|Line43|0|2667630||1|0|0
+g|43|5|Line44|0|2667630||1|0|0
+g|44|5|Line45|0|2667630||1|0|0
+g|45|5|Line46|0|2667630||1|0|0
+g|46|5|Line47|0|2667630||1|0|0
+g|47|5|Line48|0|2667630||1|0|0
+g|48|5|Line49|0|2667630||1|0|0
+g|49|5|Line50|0|2667630||1|0|0
+g|50|5|Line51|0|2667630||1|0|0
+g|51|5|Line52|0|2667630||1|0|0
+g|52|5|Line53|0|2667630||1|0|0
+g|53|5|Line54|0|2667630||1|0|0
+g|54|5|Line55|0|2667630||1|0|0
+g|55|5|Line56|0|2667630||1|0|0
+g|56|5|Line57|0|2667630||1|0|0
+g|57|5|Line58|0|2667630||1|0|0
+g|58|5|Line59|0|2667630||1|0|0
+S|Horizontal Lines at Increment|0|0|0
+i|0|f|0|||Starting Value|
+i|1|f|1|||Line Increment|
+i|2|yes|0|||Set All Subgraph Display Settings to Be Same as First|
+i|3|yes|0|||Draw Lines Above and Below Start Value|
+i|4|int|5|1|60|Number of Lines to Draw|
+i|5|list|1|||Set Start Value Based on Study Subgraph or Entered Start Value|Based on Study Subgraph;Based on Entered Start Value
+i|6|sg|0,0|||Study and Subgraph for Starting Value|
+i|7|int|0|0|20000|Subgraph Bar Offset for Starting Value|
+i|8|int|1500|||Number of Bars to Calculate|
+g|0|0|Line1|0|2667630||1|0|0
+g|1|0|Line2|0|2667630||1|0|0
+g|2|0|Line3|0|2667630||1|0|0
+g|3|0|Line4|0|2667630||1|0|0
+g|4|0|Line5|0|2667630||1|0|0
+g|5|0|Line6|0|2667630||1|0|0
+g|6|0|Line7|0|2667630||1|0|0
+g|7|0|Line8|0|2667630||1|0|0
+g|8|0|Line9|0|2667630||1|0|0
+g|9|0|Line10|0|2667630||1|0|0
+g|10|0|Line11|0|2667630||1|0|0
+g|11|0|Line12|0|2667630||1|0|0
+g|12|0|Line13|0|2667630||1|0|0
+g|13|0|Line14|0|2667630||1|0|0
+g|14|0|Line15|0|2667630||1|0|0
+g|15|0|Line16|0|2667630||1|0|0
+g|16|0|Line17|0|2667630||1|0|0
+g|17|0|Line18|0|2667630||1|0|0
+g|18|0|Line19|0|2667630||1|0|0
+g|19|0|Line20|0|2667630||1|0|0
+g|20|0|Line21|0|2667630||1|0|0
+g|21|0|Line22|0|2667630||1|0|0
+g|22|0|Line23|0|2667630||1|0|0
+g|23|0|Line24|0|2667630||1|0|0
+g|24|0|Line25|0|2667630||1|0|0
+g|25|0|Line26|0|2667630||1|0|0
+g|26|0|Line27|0|2667630||1|0|0
+g|27|0|Line28|0|2667630||1|0|0
+g|28|0|Line29|0|2667630||1|0|0
+g|29|0|Line30|0|2667630||1|0|0
+g|30|0|Line31|0|2667630||1|0|0
+g|31|0|Line32|0|2667630||1|0|0
+g|32|0|Line33|0|2667630||1|0|0
+g|33|0|Line34|0|2667630||1|0|0
+g|34|0|Line35|0|2667630||1|0|0
+g|35|0|Line36|0|2667630||1|0|0
+g|36|0|Line37|0|2667630||1|0|0
+g|37|0|Line38|0|2667630||1|0|0
+g|38|0|Line39|0|2667630||1|0|0
+g|39|0|Line40|0|2667630||1|0|0
+g|40|0|Line41|0|2667630||1|0|0
+g|41|0|Line42|0|2667630||1|0|0
+g|42|0|Line43|0|2667630||1|0|0
+g|43|0|Line44|0|2667630||1|0|0
+g|44|0|Line45|0|2667630||1|0|0
+g|45|0|Line46|0|2667630||1|0|0
+g|46|0|Line47|0|2667630||1|0|0
+g|47|0|Line48|0|2667630||1|0|0
+g|48|0|Line49|0|2667630||1|0|0
+g|49|0|Line50|0|2667630||1|0|0
+g|50|0|Line51|0|2667630||1|0|0
+g|51|0|Line52|0|2667630||1|0|0
+g|52|0|Line53|0|2667630||1|0|0
+g|53|0|Line54|0|2667630||1|0|0
+g|54|0|Line55|0|2667630||1|0|0
+g|55|0|Line56|0|2667630||1|0|0
+g|56|0|Line57|0|2667630||1|0|0
+g|57|0|Line58|0|2667630||1|0|0
+g|58|0|Line59|0|2667630||1|0|0
+g|59|0|Line60|0|2667630||1|0|0
+S|Hurst Bands|0|0|0
+i|0|src|8|||Input Data|
+i|1|int|10|1|1000000|Moving Average Length|
+i|2|ma|2|||Moving Average Type|
+i|3|f|0.05|||Inner Band Multiplier|
+i|4|f|0.025|||Outer Band Multiplier|
+i|5|f|0.0125|||Extreme Band Multiplier|
+g|0|5|Displaced Price|0|||1|0|0
+g|1|0|Moving Average|0|8388736||1|0|0
+g|2|0|Top Inner Band|0|14435920||1|0|0
+g|3|0|Bottom Inner Band|0|14435920||1|0|0
+g|4|0|Top Outer Band|0|2667630||1|0|0
+g|5|0|Bottom Outer Band|0|2667630||1|0|0
+g|6|0|Top Extreme Band|0|5278975||1|0|0
+g|7|0|Bottom Extreme Band|0|5278975||1|0|0
+S|Hurst Exponent|1|0|0
+i|0|src|3|||Input Data|
+i|1|list|0|||Length|32;64;128
+i|2|yes|0|||Perform Cumulative Calculation Across All Chart Bars|
+g|0|0|HE|0|2667630||1|0|0
+S|Inertia|1|0|0
+i|0|int|10|||Relative Vigor Index Length|
+i|1|int|10|||Linear Regression Length|
+g|0|0|Inertia|0|1999445||1|0|0
+S|Inertia 2|1|0|0
+i|0|int|9|||Standard Deviation Length|
+i|1|int|14|||Relative Volatility Index Length|
+i|2|int|10|||Linear Regression Length|
+g|0|0|Inertia|0|1999445||1|0|0
+S|Initial Balance|0|0|0
+i|0|list|0|||Initial Balance Type|Daily;Weekly;Weekly Include Sunday;Intraday
+i|1|time|34200|||Start Time|
+i|2|time|37799|||End Time|
+i|3|int|2|1|5|Weekly: Number of Days|
+i|4|yes|1|||Round Extensions to TickSize|
+i|5|int|100000|1|2000000000|Number of Days to Calculate|
+i|6|int|15|||Intraday: Number of Minutes|
+i|7|list|0|||Start End Time Method|Use Start/End Time;Use Session Start Time and Minutes From Start
+i|8|int|30|||Period End As Minutes from Session Start|
+i|10|f|0.5|||Extension Multiplier 1|
+i|11|f|1|||Extension Multiplier 2|
+i|12|f|1.5|||Extension Multiplier 3|
+i|13|f|2|||Extension Multiplier 4|
+i|14|f|2.5|||Extension Multiplier 5|
+i|15|f|3|||Extension Multiplier 6|
+g|0|5|IB High Ext 6|0|2667630||1|0|0
+g|1|5|IB High Ext 5|0|2667630||1|0|0
+g|2|5|IB High Ext 4|0|2667630||1|0|0
+g|3|5|IB High Ext 3|0|2667630||1|0|0
+g|4|5|IB High Ext 2|0|2667630||1|0|0
+g|5|5|IB High Ext 1|0|2667630||1|0|0
+g|6|3|IB High|0|8454016||1|0|0
+g|7|3|IB Mid|0|15132908||1|0|0
+g|8|3|IB Low|0|16744576||1|0|0
+g|9|5|IB Low Ext 1|0|14435920||1|0|0
+g|10|5|IB Low Ext 2|0|14435920||1|0|0
+g|11|5|IB Low Ext 3|0|14435920||1|0|0
+g|12|5|IB Low Ext 4|0|14435920||1|0|0
+g|13|5|IB Low Ext 5|0|14435920||1|0|0
+g|14|5|IB Low Ext 6|0|14435920||1|0|0
+S|Inside Bar|0|0|0
+g|0|18|IB|0|16750130||1|0|0
+S|Inside Bar - Markttechnik|0|0|0
+g|0|18|IB|0|16750130||1|0|0
+S|Inside Or Equals Bar|0|0|0
+g|0|18|IB|0|5278975||1|0|0
+S|Instantaneous Trendline|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+g|0|0|Instantaneous Trendline|0|2667630||1|0|0
+g|1|0|Trigger Line|0|5278975||1|0|0
+S|Intermediate Study Calculations Using Arrays|1|0|0
+i|0|int|10|1|10000|Moving Average Length|
+g|0|0|Average|0|2667630||1|0|0
+S|Inverse Fisher Transform|1|0|0
+i|0|src|0|||Input Data|
+i|1|f|0.5|||Line Value|
+i|2|int|3|||Output Mov Avg Length|
+i|3|ma|2|||Output Mov Avg Type|
+i|4|int|9|||Input Data Mov Avg Length|
+i|5|ma|3|||Input Data Mov Avg Type|
+i|6|int|10|||Highest Value/Lowest Value Length|
+g|0|0|IFT|0|1999445||2|0|0
+g|1|0|Line 1|0|14435920||1|0|0
+g|2|0|Line 2|0|5278975||1|0|0
+g|3|0|IFT Avg|0|15127120||1|0|0
+S|Inverse Fisher Transform RSI|1|0|0
+i|0|int|5|1|1000000|RSI Length|
+i|1|ma|2|||RSI Internal MovAvg Type|
+i|2|ma|3|||RSI MovAvg Type|
+i|3|int|9|1|1000000|RSI MovAvg Length|
+i|4|f|0.5|||Line Value|
+g|0|0|RSI IFT|0|1999445||2|0|0
+g|1|0|Line 1|0|14435920||1|0|0
+g|2|0|Line 2|0|5278975||1|0|0
+S|IsLastBarClosedBasedOnElapsedTime Example|1|0|0
+S|IsUserAllowedForSCDLLName|1|0|0
+S|Island Reversal|0|0|0
+g|0|2|IR|0|2667630||8|0|0
+g|1|5|Gap Up|0|||1|0|0
+g|2|5|Gap Down|0|||1|0|0
+g|3|5|Gap Up Index|0|||1|0|0
+g|4|5|Gap Down Index|0|||1|0|0
+S|Jim Berg's Volatility System|0|0|0
+g|0|6|Stop L|0|47407||1|0|0
+g|1|6|Stop S|0|15485081||1|0|0
+S|KD - Fast|1|0|0
+i|3|int|10|1|1000000|%K Length|
+i|4|int|3|1|1000000|%D Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data for High|
+i|9|src|2|||Input Data for Low|
+i|10|src|3|||Input Data for Last|
+g|0|0|%K|0|2667630||1|0|0
+g|1|0|%D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+S|KD - Slow|1|0|0
+i|2|int|10|1|1000000|Fast %K Length|
+i|3|int|3|1|1000000|Fast %D Length (Slow %K)|
+i|4|int|3|1|1000000|Slow %D Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data for High|
+i|9|src|2|||Input Data for Low|
+i|10|src|3|||Input Data for Last|
+g|0|0|Slow %K|0|2667630||1|0|0
+g|1|0|Slow %D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+S|KDJ|1|0|0
+i|2|int|10|1|1000000|Fast %K Length|
+i|3|int|3|1|1000000|Fast %D Length (Slow %K)|
+i|4|int|3|1|1000000|Slow %D Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data for High|
+i|9|src|2|||Input Data for Low|
+i|10|src|3|||Input Data for Last|
+g|0|0|Slow %K|0|2667630||1|0|0
+g|1|0|Slow %D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+g|5|0|J Line|0|14435920||1|0|0
+S|Kaufman Efficiency Ratio|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|20|1|1000000|Length|
+g|0|0|KER|0|2667630||1|0|0
+S|Keltner Channel|0|0|0
+i|0|src|6|||Input Data|
+i|3|int|10|1|1000000|Keltner Mov Avg Length|
+i|4|int|10|1|1000000|True Range Avg Length|
+i|5|f|1.6|||Top Band Multiplier|
+i|6|f|1.6|||Bottom Band Multiplier|
+i|7|ma|2|||Keltner Mov Avg Type (Center line)|
+i|8|ma|4|||ATR Mov Avg Type|
+g|0|0|Keltner Average|0|2667630||1|0|0
+g|1|0|Top|0|13133030||1|0|0
+g|2|0|Bottom|0|15127120||1|0|0
+S|Keyboard Modifier States Example|0|0|0
+S|Kijun-Sen|0|0|0
+i|0|int|26|1|1000000|Kijun-Sen Length|
+i|1|src|1|||Input Data High|
+i|2|src|2|||Input Data Low|
+g|0|0|Kijun-Sen|0|15485081||2|0|0
+S|Kiwi's Trailing Stop|0|0|0
+i|0|yes|1|||Use 2 subgraphs|
+i|2|f|9|||ATR Length|
+i|3|f|2.5|||ATR Factor|
+i|4|yes|0|||Vervoort Variation?|
+i|5|f|1.5|||Vervoort Maximum Range|
+g|0|26|TS Up|1|2667630|14435920|1|0|0
+g|1|26|TS Down|0|14435920||1|0|0
+g|6|5|TR|0|8856810||1|0|0
+g|7|5|TAR|0|4638935||1|0|0
+g|8|5|diff2|0|2394090||1|0|0
+g|9|5|atrmod|0|2667630||1|0|0
+S|Klinger Volume Oscillator|1|0|0
+i|0|int|34|1|1000000|Fast Moving Average Length|
+i|1|int|55|1|1000000|Slow Moving Average Length|
+i|2|ma|0|||KVO Moving Average Type|
+i|3|int|13|1|1000000|Trigger Moving Average Length|
+i|4|ma|0|||Trigger Moving Average Type|
+g|0|5|Fast Moving Average|0|||1|0|0
+g|1|5|Slow Moving Average|0|||1|0|0
+g|2|0|Klinger Volume Oscillator|0|2667630||1|0|0
+g|3|0|Trigger Line|0|5278975||1|0|0
+S|Kurogane Profile Touch v2|0|0|0
+i|0|study|1|||Target Study (TPO / Volume Profile)|
+i|1|list|0|||Level Source|Auto;TPO;Volume
+i|2|text|0|||Chart Label (kosongkan = otomatis)|
+i|3|text|0|||ZMQ Endpoint|
+i|4|int|0|||Snapshot Heartbeat (detik)|
+i|5|int|0|||Touch Re-arm Distance (tick, hanya mode Setiap sentuhan)|
+i|6|int|0|||Touch Mode|
+S|Kurogane Raw Feed v2|0|0|0
+i|0|int|0|||ZMQ Endpoint|
+i|1|int|250|50|60000|Depth Snapshot Interval (ms)|
+i|2|int|10|1||Depth Levels (1-10)|
+i|3|yes|1|||Send Depth Snapshots|
+S|Kurogane VA Touch AutoTrader|0|0|0
+i|0|study|1|||Target Study (TPO / Volume Profile)|
+i|1|list|0|||Level Source|Auto;TPO;Volume
+i|2|yes|1|||Kirim Order Otomatis (No = trigger/alert saja)|
+i|3|yes|0|||LIVE: kirim order ke broker (default No = simulasi)|
+i|4|yes|0|||LIVE: konfirmasi saya paham risikonya|
+i|5|int|1|1|100|Jumlah Kontrak|
+i|6|yes|1|||Trade di VAH|
+i|7|yes|0|||Trade di POC|
+i|8|yes|1|||Trade di VAL|
+i|9|list|0|||Arah Entry|Fade (pantul dari level);Breakout (tembus level)
+i|10|int|30|1|1000|Stop (tick)|
+i|11|int|30|1|1000|Target (tick)|
+i|12|int|0|0|1440|Time Stop (menit, 0 = tidak ada)|
+i|13|int|200|0|2359|Jendela Mulai (jam Chicago HHMM; 0200 = 17:00 JST musim dingin)|
+i|14|int|1550|0|2359|Jendela Selesai + Flatten (jam Chicago HHMM; 1550 = 06:50 JST)|
+i|15|int|3|1|100|Maks Trade per Hari|
+i|16|int|60|0|100000|Maks Rugi per Hari (tick, 0 = tanpa batas)|
+i|17|list|0|||Touch Mode|Sentuhan pertama saja (level perawan);Setiap sentuhan (re-arm)
+i|18|int|5|1|1000|Re-arm Distance (tick, mode Setiap sentuhan)|
+i|19|int|1|0|150|Nomor Alert Sound saat Touch (0 = mati)|
+i|20|text|0|||File Log CSV (kosong = otomatis di folder Data)|
+g|0|26|Ref VAH|0|14433340||1|0|0
+g|1|26|Ref POC|0|15119400||1|0|0
+g|2|26|Ref VAL|0|3968230||1|0|0
+g|3|10|Entry Buy|0|2408484||3|0|0
+g|4|11|Entry Sell|0|14099492||3|0|0
+g|5|37|Touch (tidak ditradingkan)|0|10526880||2|0|0
+S|Kurtosis|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|4|2000000000|Length|
+i|2|list|0|||Kurtosis Type|Population;Sample
+g|0|5|Second Central Moment|0|||1|0|0
+g|1|5|Fourth Central Moment|0|||1|0|0
+g|2|1|Kurtosis|1|2667630|14435920|1|0|0
+g|3|0|Line|0|8388736||1|0|0
+S|LSMA Above/Below CCI|1|0|0
+i|0|int|25|1|1000000|MA Length|
+i|2|int|14|1|1000000|CCI Length|
+i|3|int|0|0|9999|Bars (0) or Points (n/1000) or LSMA (9999)|
+g|0|1|LSMA Above/Below CCI|1|2667630|13133030|1|0|0
+g|4|5|Spreadsheet Output|0|14435920||1|0|0
+S|LSMA Above/Below Last|1|0|0
+i|0|int|25|1|1000000|MovAvg Length|
+g|0|7|Above/Below|1|2667630|14435920|2|0|0
+g|2|5|Spreadsheet Output|0|15127120||1|0|0
+S|Laguerre Filter|0|0|0
+i|0|src|3|||Input Data|
+i|1|f|0.8|0|1|Damping Factor|
+g|0|0|Smoothed Data|0|5278975||1|0|0
+g|1|0|Laguerre Filter|0|2667630||1|0|0
+S|Laguerre RSI|1|0|0
+i|0|src|3|||Input Data|
+i|1|f|0.5|0|1|Damping Factor|
+i|2|f|0.8|0|1|Line 1 Value|
+i|3|f|0.2|0|1|Line 2 Value|
+g|1|0|Laguerre RSI|0|2667630||1|0|0
+g|2|0|Line 1|0|13133030||1|0|0
+g|3|0|Line 2|0|15127120||1|0|0
+S|Leading Indicator|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|7|1|1000000|Length 1|
+i|2|int|5|1|1000000|Length 2|
+i|3|int|3|1|1000000|Moving Average Length|
+i|4|ma|0|||Moving Average Type|
+g|0|0|Leading Indicator|0|2667630||1|0|0
+g|1|0|MA of Leading Indicator|0|5278975||1|0|0
+S|Line|1|0|0
+i|0|int|0|||Number of Days to Calculate|
+i|3|f|1|||Value|
+g|0|0|Line|0|2667630||1|0|0
+S|Linear Estimation|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|Slope|0|2667630||1|0|0
+g|1|0|Intercept|0|5278975||1|0|0
+S|Linear Regression End Channel|0|0|0
+i|0|src|3|||Input Data|
+i|1|list|0|||Period Type|Number of Bars;From Start Date-Time;From Start Time
+i|2|int|10|1|10000|Number of Bars|
+i|3|f|2|0.001|2000|Number of Deviations|
+i|5|date|0|||Start Date and Time|
+i|6|yes|0|||Calculate On Bar Close|
+g|0|0|Linear Regression|0|2667630||1|0|0
+g|1|0|StdDev High|0|13133030||1|0|0
+g|2|0|StdDev Low|0|15127120||1|0|0
+S|Linear Regressive Slope|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|LRS|0|2667630||1|0|0
+S|Load Day Session Only at Open|1|0|0
+S|Log and Alert Example|0|0|0
+S|MACD|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|12|1|1000000|Fast Moving Average Length|
+i|4|int|26|1|1000000|Slow Moving Average Length|
+i|5|int|9|1|1000000|MACD Moving Average Length|
+i|6|ma|0|||Moving Average Type|
+g|0|0|MACD|0|2667630||1|0|0
+g|1|0|MA of MACD|0|13133030||1|0|0
+g|2|1|MACD Diff|0|15127120||1|0|0
+g|3|0|Line|0|16750130||1|0|0
+S|MACD Bollinger Bands - Improved|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|Fast Moving Average Length|
+i|2|int|26|1|1000000|Slow Moving Average Length|
+i|3|int|9|1|1000000|MACD Moving Average Length|
+i|4|int|1|1|1000000|Number of Standard Deviations|
+i|5|ma|2|||Moving Average Type|
+g|1|0|MA of MACD|0|5278975||1|0|0
+g|3|0|Top MACD Bollinger Band|0|2667630||1|0|0
+g|4|0|Bottom MACD Bollinger Band|0|14435920||1|0|0
+g|5|0|Line|0|16750130||1|0|0
+S|MACD Bollinger Bands - Standard|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|Fast Moving Average Length|
+i|2|int|26|1|1000000|Slow Moving Average Length|
+i|3|int|9|1|1000000|MACD Moving Average Length|
+i|4|int|1|1|1000000|Number of Standard Deviations|
+i|5|ma|0|||Moving Average Type|
+g|1|0|MA of MACD|0|5278975||1|0|0
+g|2|0|Top MACD Bollinger Band|0|2667630||1|0|0
+g|3|0|Bottom MACD Bollinger Band|0|14435920||1|0|0
+g|4|0|Line|0|16750130||1|0|0
+S|MACD Crossover System|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|Fast Moving Average Length|
+i|2|int|26|1|1000000|Slow Moving Average Length|
+i|3|int|9|1|1000000|MACD Moving Average Length|
+i|4|ma|0|||Moving Average Type|
+i|5|f|8|||Arrow Offset Percentage|
+g|0|10|Buy|0|||2|0|0
+g|1|11|Sell|0|||2|0|0
+S|MACD Leader|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|Fast Moving Average Length|
+i|2|int|26|1|1000000|Slow Moving Average Length|
+i|3|int|9|1|1000000|MACD Moving Average Length|
+i|4|ma|0|||Moving Average Type|
+i|5|ma|2|||MACD Moving Average Type|
+g|0|0|MACD|0|2667630||1|0|0
+g|1|0|MA of MACD|0|13133030||1|0|0
+g|2|0|MACD Leader|0|16750130||2|0|0
+g|3|0|Line|0|16750130||1|0|0
+S|MACD Zero Cross Over System|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|Fast Moving Average Length|
+i|2|int|26|1|1000000|Slow Moving Average Length|
+i|3|int|9|1|1000000|MACD Moving Average Length|
+i|4|ma|0|||Moving Average Type|
+i|5|f|8|||Arrow Offset Percentage|
+g|0|10|Buy|0|2667630||2|0|0
+g|1|11|Sell|0|14435920||2|0|0
+S|MACD-Volume Weighted|1|0|0
+i|0|int|12|1|1000000|Fast Moving Average Length|
+i|1|int|26|1|1000000|Slow Moving Average Length|
+i|2|int|9|1|1000000|MACD Moving Average Length|
+i|3|src|3|||Input Data|
+g|0|0|MACD|0|2667630||1|0|0
+g|1|0|MA of MACD|0|13133030||1|0|0
+g|2|1|MACD Diff|0|15127120||1|0|0
+g|3|0|Line|0|16750130||1|0|0
+S|MESA Adaptive Moving Average|0|0|0
+i|0|src|8|||Input Data|
+i|1|f|0.5|||Fast Limit|
+i|2|f|0.05|||Slow Limit|
+g|0|0|MAMA|0|14435920||2|0|0
+g|1|0|FAMA|0|2667630||2|0|0
+g|14|5|Period|0|2667630||2|0|0
+S|Manual Loop Example|1|0|0
+g|0|0|High Low Difference|0|2667630||1|0|0
+g|1|0|High - Low Average|0|13133030||1|0|0
+g|2|0|Back Reference Example|0|15127120||1|0|0
+g|3|0|Forward Reference Example|0|16750130||1|0|0
+S|Market Depth Pulling/Stacking Values Example|1|0|0
+g|0|0|Bid|0|||1|0|0
+g|1|0|Ask|0|||1|0|0
+S|Market Facilitation Index|1|0|0
+i|0|f|1|||Multiplier|
+g|0|0|MFI|0|2667630||1|0|0
+S|Market Facilitation Index Colored|1|0|0
+i|0|f|1|||Multiplier|
+g|0|0|MFI|0|2667630||1|0|0
+g|1|5|MFI Up Volume Up Color|0|2667630||1|0|0
+g|2|5|MFI Down Volume Down Color|0|9192720||1|0|0
+g|3|5|MFI Up Volume Down Color|0|5278975||1|0|0
+g|4|5|MFI Down Volume Up Color|0|14435920||1|0|0
+S|Market Structure MSL/MSH|0|0|0
+i|0|yes|1|||Draw Labels|
+i|1|f|5|||Text Labels Percentage Offset|
+i|2|yes|0|||Display Price Values|
+g|0|18|MSH|0|13133030||2|0|0
+g|1|18|MSL|0|16750130||2|0|0
+g|2|23|Labels|1|13133030|16750130|10|0|0
+S|MarketLimitOrdersForPrice Example|1|0|0
+S|Maximum/Minimum UpTick Volume Downtick Volume Difference|1|0|0
+g|0|1|Minimum UpTick Volume Downtick Volume Difference|0|2667630||1|0|0
+g|1|1|Maximum UpTick Volume Downtick Volume Difference|0|4638935||1|0|0
+g|2|1|Minimum Bid Ask Volume Difference|0|15127120||1|0|0
+g|3|1|Maximum Bid Ask Volume Difference|0|14435920||1|0|0
+S|McClellan Oscillator|1|0|0
+i|3|chart|1|||Declining Issues Chart #|
+i|4|yes|0|||Use ABS Value|
+g|0|0|MO|0|2667630||1|0|0
+S|McClellan Oscillator - 1 Chart|1|0|0
+i|0|yes|0|||Use ABS Value.|
+g|0|0|MO|0|2667630||1|0|0
+S|McClellan Sum. Index - 1 Chart|1|0|0
+g|0|0|Sum|0|2667630||1|0|0
+S|McClellan Summation Index|1|0|0
+i|3|chart|1|||Declining Issues Chart #|
+g|0|0|Sum|0|2667630||1|0|0
+S|Milliseconds Example|1|0|0
+S|Momentum|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|list|0|||Momentum Type|Difference;Quotient
+g|0|0|Momentum|0|2667630||1|0|0
+g|1|0|Line|0|9212315||1|0|0
+S|Momentum Gauging|1|0|0
+i|0|src|3|||Input Data|
+i|2|int|3|1|1000000|Length|
+g|0|1|Momentum|0|2667630|14435920|1|0|0
+S|Momentum Trend|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|list|0|||Momentum Type|Difference;Quotient
+g|0|2|Momentum Up|0|2667630||5|0|0
+g|1|2|Momentum Down|0|13133030||5|0|0
+S|Momentum with Moving Average|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Momentum Length|
+i|4|int|5|1|1000000|Moving Average Length|
+i|5|list|0|||Momentum Type|Difference;Quotient
+g|0|0|Momentum|0|2667630||1|0|0
+g|1|0|Moving Average|0|5278975||1|0|0
+g|2|0|Line|0|9212315||1|0|0
+S|Money Flow Index|1|0|0
+i|2|int|14|1|1000000|Length|
+g|0|0|MFI|0|2667630||1|0|0
+S|Moving Average|0|0|0
+i|0|int|30|1|1000|Length|
+g|0|0|Average|0|14435920||1|0|0
+S|Moving Average - Adaptive|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|f|2|0.0001||Fast Smoothing Constant|
+i|5|f|30|0.0001||Slow Smoothing Constant|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Adaptive Binary Wave|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|f|2|0.0001||Fast Smoothing Constant|
+i|3|f|30|0.0001||Slow Smoothing Constant|
+i|4|f|25|0.0|100.0|Filter Percent|
+g|0|0|Binary Wave|0|5278975||1|0|0
+S|Moving Average - Arnaud Legoux|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|9|1|1000000|Length|
+i|2|f|6|0.0001||Sigma|
+i|3|f|0.5|0.0001||Offset|
+g|0|0|ALMA|0|2667630||1|0|0
+S|Moving Average - Block|0|0|0
+i|0|int|10|1|1000000|Average True Range Length|
+i|1|ma|2|||ATR Moving Average Type|
+i|2|f|1|||Box Multiplier 1|
+i|3|f|2|||Box Multiplier 2|
+g|0|5|Average True Range|0|||1|0|0
+g|1|5|Work Box Half 1|0|||1|0|0
+g|2|5|Direction 1|0|||1|0|0
+g|3|5|Top 1|0|||1|0|0
+g|4|0|Middle 1|1|16776960|16711935|1|0|0
+g|5|5|Bottom 1|0|||1|0|0
+g|6|5|Work Box Half 2|0|||1|0|0
+g|7|5|Direction 2|0|||1|0|0
+g|8|5|Top 2|0|||1|0|0
+g|9|0|Middle 2|1|16776960|16711935|1|0|0
+g|10|5|Bottom 2|0|||1|0|0
+g|1|5|Work Box Half 1|0|||1|0|0
+g|2|5|Direction 1|0|||1|0|0
+g|3|5|Top 1|0|||1|0|0
+g|4|0|Middle 1|1|4638935|13133030|1|0|0
+g|5|5|Bottom 1|0|||1|0|0
+g|6|5|Work Box Half 2|0|||1|0|0
+g|7|5|Direction 2|0|||1|0|0
+g|8|5|Top 2|0|||1|0|0
+g|9|0|Middle 2|1|4638935|13133030|1|0|0
+g|10|5|Bottom 2|0|||1|0|0
+S|Moving Average - Colored|0|0|0
+i|0|ma|0|||MA Type|
+i|1|src|3|||MA Input|
+i|3|int|13|||Short MA Length|
+i|4|int|21|||Long MA Length|
+g|0|14|Up Color Top|0|||1|0|0
+g|1|15|Up Color Bottom|0|||1|0|0
+g|2|5|Down Color|0|||1|0|0
+g|3|5|Down Color|0|||1|0|0
+S|Moving Average - Cumulative|0|0|0
+i|0|src|3|||Input Data|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Double Exponential|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|DEMA|0|14435920||1|0|0
+S|Moving Average - Elastic Volume Weighted|0|0|0
+i|0|yes|0|||Use Cumulative Volume|
+i|1|int|20|1|1000000|Length|
+i|2|src|3|||Input Data Close|
+i|3|src|1|||Input Data High|
+i|4|src|2|||Input Data Low|
+g|0|0|EVWMA|0|5278975||1|0|0
+g|1|0|Top Band|0|2667630||1|0|0
+g|2|0|Bottom Band|0|14435920||1|0|0
+S|Moving Average - Exponential|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Exponential Regression|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|ERMA|0|2667630||1|0|0
+S|Moving Average - Generalized Double Exponential|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|f|1|||Multiplier|
+i|3|int|1|1||GDEMA Count|
+g|0|0|GDEMA|0|2667630||1|0|0
+S|Moving Average - Hull|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|25|1|1000000|Moving Average Length|
+g|0|0|Hull MA|0|2667630||1|0|0
+S|Moving Average - Linear Regression|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Move-Adjusted|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Length|
+i|2|int|1000|1|1000000|Number of Bars To Calculate|
+g|0|0|Move-Adjusted Moving Average|0|2667630||1|0|0
+S|Moving Average - Rolling High Accuracy|0|0|0
+i|0|list|0|||Input Data|Price;Volume;Number of Trades;AskVolume-BidVolume
+i|1|list|1|||Std. Deviation Band Calculation Method|Standard Deviation;Fixed Offset
+i|2|int|25|||Minimum Required Time Period as Percent for Skip Days|
+i|3|list|0|||Time Period Type|Days - Trading Days;Days - 24 Hour Period;Minutes;Bars
+i|4|int|1|||Time Period Length|
+i|7|int|10|||Number of Days to Calculate|
+i|9|f|0.5|||Band 1 Std. Deviation Multiplier/Fixed Offset|
+i|10|f|1|||Band 2 Std. Deviation Multiplier/Fixed Offset|
+i|11|f|1.5|||Band 3 Std. Deviation Multiplier/Fixed Offset|
+i|12|f|2|||Band 4 Std. Deviation Multiplier/Fixed Offset|
+i|13|yes|1|||Exclude Weekends In Date Look Back|
+g|0|0|Moving Average|0|14429930||2|0|0
+g|1|3|Top Band 1|0|12632256||2|0|0
+g|2|3|Bottom Band 1|0|12632256||2|0|0
+g|3|5|Top Band 2|0|12632256||2|0|0
+g|4|5|Bottom Band 2|0|12632256||2|0|0
+g|5|5|Top Band 3|0|12632256||2|0|0
+g|6|5|Bottom Band 3|0|12632256||2|0|0
+g|7|5|Top Band 4|0|12632256||2|0|0
+g|8|5|Bottom Band 4|0|12632256||2|0|0
+S|Moving Average - Simple|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Simple Skip Zeros|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Smoothed|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|5|2|1000000|Length|
+g|0|0|SMMA|0|14435920||1|0|0
+S|Moving Average - Time Period|0|0|0
+i|0|src|3|||Input Data|
+i|1|list|1|||Time Period Type|Minutes;Days;Weeks;Months;Years;Seconds;Quarters
+i|2|int|1|||Time Period Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Triangular|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|9|1|1000000|Length|
+g|0|0|MA|0|2667630||1|0|0
+S|Moving Average - Triple Exp|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|5|1|1000000|Length|
+g|0|0|TEMA|0|14435920||1|0|0
+S|Moving Average - Variable Index Dynamic|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|VIDYA Length|
+i|2|int|10|1|1000000|Std Dev Length|
+i|3|f|4|0.0|1e30|Reference Standard Deviation|
+i|4|f|1|0.0|100.0|Percentage Offset|
+g|0|0|VIDYA|0|5278975||1|0|0
+g|1|0|Top Band|0|2667630||1|0|0
+g|2|0|Bottom Band|0|14435920||1|0|0
+S|Moving Average - Volume Move-Adjusted|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Length|
+i|2|int|1000|1|1000000|Number of Bars To Calculate|
+g|0|5|Move-Adjusted Moving Average|0|||1|0|0
+g|1|5|Volume Moving Average|0|||1|0|0
+g|2|0|Volume Move-Adjusted Moving Average|0|2667630||1|0|0
+S|Moving Average - Volume Weighted|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|5|1|1000000|Length|
+g|0|0|VWMA|0|47407||1|0|0
+S|Moving Average - Weight Volume Move-Adjusted|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Length|
+i|2|int|1000|1|1000000|Number of Bars to Calculate|
+g|0|5|Move-Adjusted Moving Average|0|||1|0|0
+g|1|5|Volume Moving Average|0|||1|0|0
+g|2|5|Weighted Moving Average|0|||1|0|0
+g|3|0|Weight Volume Move-Adjusted Moving Average|0|2667630||1|0|0
+S|Moving Average - Weighted|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|Avg|0|2667630||1|0|0
+S|Moving Average - Welles Wilders|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|MovAvg|0|14435920||1|0|0
+S|Moving Average - Zero Lag Exponential|0|0|0
+i|0|int|10|1|1000000|Zero Lag EMA Length|
+i|1|src|3|||Input Data|
+g|0|0|Zero Lag EMA|0|2667630||1|0|0
+S|Moving Average Crossover|0|0|0
+i|0|ma|2|||Moving Average Type 1|
+i|1|src|3|||Input Data 1|
+i|2|int|10|1|1000000|Length 1|
+i|3|ma|2|||Moving Average Type 2|
+i|4|src|3|||Input Data 2|
+i|5|int|20|1|1000000|Length 2|
+g|0|0|Avg1|0|2667630||1|0|0
+g|1|0|Avg2|0|14435920||1|0|0
+g|2|10|Cross From Bottom|0|2667630||2|0|0
+g|3|11|Cross From Top|0|14435920||2|0|0
+S|Moving Average Crossover - Buy/Sell|0|0|0
+i|0|src|3|||Moving Average 1 Input Data|
+i|1|ma|0|||MA1.Type|
+i|2|int|5|1|1000000|MA1.Length|
+i|3|src|0|||Moving Average 2 Input Data|
+i|4|ma|3|||MA2.Type|
+i|5|int|6|1|1000000|MA2.Length|
+g|0|0|Moving Average 1|0|2667630||1|0|0
+g|1|0|Moving Average 2|0|13133030||1|0|0
+g|2|2|Buy/Sell|1|2667630|14435920|4|0|0
+S|Moving Average Difference|1|0|0
+i|0|src|8|||Input Data|
+i|2|int|30|1|1000000|Moving Average 1 Length|
+i|3|int|10|1|1000000|Moving Average 2 Length|
+i|4|ma|2|||Moving Average Type|
+g|0|1|MovAvg Diff|1||14435920|1|1|0
+S|Moving Average Envelope|0|0|0
+i|0|src|3|||Input Data|
+i|1|list|0|||Percentage or Fixed Value|Percentage;Fixed Value
+i|3|f|0.005|||Percentage (.01 = 1%)|
+i|4|ma|2|||Moving Average Type|
+i|5|int|10|1|1000000|Moving Average Length|
+i|7|f|10|||Fixed Value|
+g|0|0|TopBand|0|2667630||1|0|0
+g|1|0|BottomBand|0|13133030||1|0|0
+g|2|0|Average|0|15127120||1|0|0
+S|Moving Average Example 1|0|0|0
+i|0|f|10|||Moving Average Length|
+i|1|yes|1|||Plot Simple Moving Average|
+i|2|yes|0|||Plot Exponential Moving Average|
+i|3|src|3|||Input Data|
+g|0|0|Simple Moving Average|0|6750054||1|0|0
+g|1|2|Exponential Moving Average|0|2667630||1|0|0
+S|Moving Average Example 2|0|0|0
+g|0|0|Linear Regression Indicator|0|2667630||1|0|0
+g|1|0|Weighted Moving Average|0|13133030||1|0|0
+g|2|0|Wilders Moving Average|0|15127120||1|0|0
+S|Moving Averages|0|0|0
+i|0|ma|2|||Moving Average Type 1|
+i|1|src|3|||Input Data 1|
+i|2|int|5|1|2000000000|Length 1|
+i|3|ma|2|||Moving Average Type 2|
+i|4|src|3|||Input Data 2|
+i|5|int|10|1|2000000000|Length 2|
+i|6|ma|2|||Moving Average Type 3|
+i|7|src|3|||Input Data 3|
+i|8|int|15|1|2000000000|Length 3|
+g|0|0|Avg1|0|2667630||1|0|0
+g|1|0|Avg2|0|13133030||1|0|0
+g|2|0|Avg3|0|15127120||1|0|0
+S|Moving Linear Regression|0|0|0
+i|0|src|3|||Input Data|
+i|2|int|14|1|1000000|Length|
+g|0|0|MLR|0|2667630||1|0|0
+S|Moving Median|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|7|1|1000000|Length|
+g|0|0|Median|0|2667630||1|0|0
+S|Multiply All Charts|1|1|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|5278975||1|0|0
+g|5|5|# of Trades / OI|0|8856810||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Multiply Bars By -1|1|1|0
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|5|5|# of Trades|0|||1|0|0
+g|6|5|OHLC Avg|0|||1|0|0
+g|7|5|HLC Avg|0|||1|0|0
+g|8|5|HL Avg|0|||1|0|0
+g|9|5|Bid Vol|0|||1|0|0
+g|10|5|Ask Vol|0|||1|0|0
+S|Multiply Charts - Bar|1|1|0
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Murrey Math|0|0|0
+i|1|yes|1|||Use Last Bar as End Date-Time|
+i|2|date|0|||End Date-Time|
+i|3|list|0|||Square Width|4;8;16;32;64;128;256;512
+i|5|f|1.5|1.0|100|Square Width Multiplier|
+i|6|yes|0|||Round to Tick Size|
+i|7|int|0|0|1000000|Custom Square Width|
+g|0|3|-8/8|0|2667630||1|0|0
+g|1|3|-7/8|0|2667630||1|0|0
+g|2|3|-6/8|0|2667630||1|0|0
+g|3|3|-5/8|0|2667630||1|0|0
+g|4|3|-4/8|0|2667630||1|0|0
+g|5|3|-3/8|0|2667630||1|0|0
+g|6|3|-2/8|0|2667630||1|0|0
+g|7|3|-1/8|0|2667630||1|0|0
+g|8|3|0/8|0|2667630||1|0|0
+g|9|3|1/8|0|2667630||1|0|0
+g|10|3|2/8|0|2667630||1|0|0
+g|11|3|3/8|0|2667630||1|0|0
+g|12|3|4/8|0|2667630||1|0|0
+g|13|3|5/8|0|2667630||1|0|0
+g|14|3|6/8|0|2667630||1|0|0
+g|15|3|7/8|0|2667630||1|0|0
+g|16|3|8/8|0|2667630||1|0|0
+g|17|3|+1/8|0|2667630||1|0|0
+g|18|3|+2/8|0|2667630||1|0|0
+g|19|3|+3/8|0|2667630||1|0|0
+g|20|3|+4/8|0|2667630||1|0|0
+g|21|3|+5/8|0|2667630||1|0|0
+g|22|3|+6/8|0|2667630||1|0|0
+g|23|3|+7/8|0|2667630||1|0|0
+g|24|3|+8/8|0|2667630||1|0|0
+S|Mutual Fund Bars|0|2|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|13133030||1|0|0
+g|2|0|Low|0|15127120||1|0|0
+g|3|0|Close|0|16750130||1|0|0
+S|Narrow Range Bar|0|0|0
+i|0|int|5|0|1000000|Lookback Length - NR n|
+i|1|int|20||1000000|Lookback Length - xBar NR|
+i|2|list|0|||Lookback Type|NR n;xBar NR;NR vs ATR
+i|3|yes|0|||Use Open To Close Range for NR n Lookback Type|
+i|4|int|3|0||Number of Bars in Comparison Group|
+i|5|int|10|0|1000000|Lookback Length - NR vs ATR|
+i|6|ma|2|||ATR Moving Average Type|
+g|0|18|Narrow Range|1|5278975|8323199|1|0|0
+S|Negative Volume Index|1|0|0
+i|0|src|3|||Input Data|
+i|2|f|2.5|0.01||Initial Value|
+g|0|0|NVI|0|2667630||1|0|0
+S|New Daily High/Low Alert|0|0|0
+i|0|alert|2|||High Alert Sound|
+i|1|alert|2|||Low Alert Sound|
+S|New Study|1|0|0
+i|0|int|20|1|1000|Input 1 Name|
+g|0|0|Subgraph 1 Name|0|14435920||1|0|0
+S|Normalized Volume|1|0|0
+i|0|int|10|1|1000000|Length|
+i|1|ma|2|||Moving Average Type|
+i|2|f|150|||High Volume|
+i|3|f|75|||Low Volume|
+g|0|0|Normalized Volume|0|5278975||1|0|0
+g|1|0|High Volume|0|2667630||1|0|0
+g|2|0|Low Volume|0|14435920||1|0|0
+S|Number of Trades|1|0|0
+g|0|1|NumTrades|0|2667630||2|0|0
+S|Number of Trades - Ask|1|0|0
+g|0|1|Ask Trades|0|2667630||1|0|0
+S|Number of Trades - Bid|1|0|0
+g|0|1|Bid Trades|0|2667630||1|0|0
+S|NumberOfBarsSinceHighestValue / NumberOfBarsSinceLowestValue|2|0|0
+i|0|int|10|2|1000000|HighestLength|
+i|1|int|10|2|1000000|LowestLength|
+i|2|src|3|||Input Data|
+g|0|0|Highest|0|2667630||1|0|0
+g|1|0|Lowest|0|13133030||1|0|0
+S|Numbers Bars Avg Volume/Price Graph|1|0|0
+g|0|0|Avg Volume/Price|0|4638935||1|0|0
+S|Numeric Information Graph Draw Type Example|1|0|0
+i|0|int|8|0|100|Font Size|
+g|0|0|Grid Style|0|9212315||1|0|0
+g|1|0|Open|0|4638935||1|0|0
+g|2|0|High|0|2667630||1|0|0
+g|3|0|Low|0|14435920||1|0|0
+g|4|0|Close|0|||1|0|0
+g|5|0|Volume|0|15132908||1|0|0
+g|6|0|AB Vol Diff|0|15132908||1|0|0
+g|7|0|SMA|0|15132908||1|0|0
+S|Numeric Information Reference|1|0|0
+i|0|sg|0,0|||Study Subgraph Reference 1|
+i|1|sg|0,0|||Study Subgraph Reference 2|
+i|2|sg|0,0|||Study Subgraph Reference 3|
+i|3|sg|0,0|||Study Subgraph Reference 4|
+i|4|sg|0,0|||Study Subgraph Reference 5|
+i|5|sg|0,0|||Study Subgraph Reference 6|
+i|6|sg|0,0|||Study Subgraph Reference 7|
+i|7|sg|0,0|||Study Subgraph Reference 8|
+i|8|sg|0,0|||Study Subgraph Reference 9|
+i|9|sg|0,0|||Study Subgraph Reference 10|
+i|10|yes|0|||Transparent Text Background|
+i|11|color|0|||Text Background Color|
+i|12|yes|0|||Show Pullback Column|
+i|13|int|0|||Font Size (0 = Auto)|
+i|14|yes|0|||Labels On Right|
+i|15|yes|0|||Allow Values to Overlap Labels|
+i|16|yes|0|||Hide Labels|
+i|18|yes|0|||Color Background Based on Value Percent|
+i|20|text|0|||Percent Compare Thresholds|
+i|21|color|65280|||Range 3 Up Color|
+i|22|color|54272|||Range 2 Up Color|
+i|23|color|43520|||Range 1 Up Color|
+i|24|color|32512|||Range 0 Up Color|
+i|25|color|8323072|||Range 0 Down Color|
+i|26|color|11141120|||Range 1 Down Color|
+i|27|color|13893632|||Range 2 Down Color|
+i|28|color|16711680|||Range 3 Down Color|
+i|29|yes|0|||Use Different Text Color for Pullback and Labels|
+i|30|color|16777215|||Pullback and Labels Text Color|
+i|31|yes|0|||Color Pullback Background Based on Positive/Negative|
+i|32|list|0|||Display Multiplier|1;0.1;0.01;0.001;0.0001;0.00001;0.000001
+i|33|yes|0|||Allow Zeros for Minimum/Maximum|
+g|0|0|Study Subgraph Reference 1|0|15132908||1|0|0
+g|1|5|Study Subgraph Reference 2|0|15132908||1|0|0
+g|2|5|Study Subgraph Reference 3|0|15132908||1|0|0
+g|3|5|Study Subgraph Reference 4|0|15132908||1|0|0
+g|4|5|Study Subgraph Reference 5|0|15132908||1|0|0
+g|5|5|Study Subgraph Reference 6|0|15132908||1|0|0
+g|6|5|Study Subgraph Reference 7|0|15132908||1|0|0
+g|7|5|Study Subgraph Reference 8|0|15132908||1|0|0
+g|8|5|Study Subgraph Reference 9|0|15132908||1|0|0
+g|9|5|Study Subgraph Reference 10|0|15132908||1|0|0
+g|10|0|Grid Style|0|9212315||1|0|0
+S|On Balance Open Interest|1|0|0
+g|0|0|OBOI|0|2667630||1|0|0
+S|On Balance Open Interest - Short Term|1|0|0
+i|0|int|10|1|1000000|Length|
+g|0|0|OBOI|0|2667630||1|0|0
+S|On Balance Volume|1|0|0
+i|0|yes|0|||Reset at Start of Trading Day|
+g|0|0|OBV|0|2667630||1|0|0
+S|On Balance Volume - Short Term|1|0|0
+i|3|int|10|1|1000000|Length|
+g|0|0|OBV Length|0|2667630||1|0|0
+S|On Balance Volume with Mov Avg|1|0|0
+i|4|int|10|1|1000000|Mov Avg Length|
+g|0|0|OBV|0|2667630||1|0|0
+g|1|0|Avg|0|5278975||1|0|0
+S|One Time Framing|0|0|0
+i|0|f|1|0.0|1e30|Arrow Offset Percentage|
+g|0|10|OTF - Up|1|2667630|14435920|2|0|0
+g|1|11|OTF - Down|1|2667630|14435920|2|0|0
+S|One Time Initialization Example|1|0|0
+S|Open Interest|1|0|0
+g|0|1|OI|0|2667630||1|0|0
+S|OpenChartOrGetChartReference Example|1|0|0
+g|0|0|Output|0|2667630||1|0|0
+S|Out of Order Timestamps Detector|0|0|0
+g|0|36|Out of Order Timestamp|0|16728096||5|0|0
+S|Outside Bar|0|0|0
+i|0|yes|0|||Include Equal High Low|
+g|0|18|OB|0|16750130||1|0|0
+S|Overlay (Bar)|1|1|0
+i|0|yes|0|||Overlay from Same Chart as Study|
+i|3|chart|1|||Chart Number To Overlay|
+i|4|f|1|||Multiplier|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|8454016||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Last|0|16744576||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Overlay (Non-Sync)|0|1|0
+i|2|int|500|1|1000000|Number of bars to Overlay|
+i|3|chart|1|||Chart Number To Overlay|
+i|4|f|1|||Multiplier|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|8454016||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Last|0|16744576||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Overlay (Single Line)|1|0|0
+i|0|src|3|||Input Data|
+i|3|chart|2|||Chart Number To Overlay|
+i|4|f|1|||Multiplier|
+i|5|yes|0|||Draw Zero Values|
+g|0|0|Price Overlay|0|2667630||1|0|0
+S|Parabolic|0|0|0
+i|0|src|1|||Input Data High|
+i|1|src|2|||Input Data Low|
+i|3|f|0.02|0.000001||Start Acceleration Factor|
+i|4|f|0.02|0.00001|100.0|Acceleration Increment|
+i|5|f|0.2|0.000001||Max Acceleration Factor|
+i|6|yes|0|||Adjust for Gap|
+g|0|3|Parabolic|0|2667630||1|0|0
+S|Passing Extra Array|1|0|0
+g|0|0|Output|0|||1|0|0
+S|Passing sc Structure Example Function|1|0|0
+S|Percent Change Since Open|1|0|0
+i|0|list|0|||Start Time|Time Period Type/Length;First Bar In Chart
+i|1|src|3|||Input Data for Current Price|
+i|3|f|1|||Multiplier|
+i|4|src|0|||Input Data for Opening Bar|
+i|5|per|1|||Time Period Type|
+i|6|int|1|||Time Period Length|
+g|0|0|Percent Change|0|2667630||1|0|0
+g|1|0|Zero Line|0|15127120||1|0|0
+S|Percent Change Since Previous Close|1|0|0
+i|1|src|3|||Input Data|
+i|3|f|1|||Multiplier|
+g|0|0|Percent Change|0|2667630||1|0|0
+g|1|0|Zero Line|0|15127120||1|0|0
+S|Percentage Price Oscillator|1|0|0
+i|0|int|30|1|2000000000|Long Mov Avg Length|
+i|1|int|10|1|2000000000|Short Mov Avg Length|
+i|2|ma|0|||Moving Average Type|
+i|3|src|3|||Input Data|
+g|0|0|PPO|0|2667630||1|0|0
+S|Period OHLC-Variable Period|0|0|0
+i|0|per|0|||Time Period Type|
+i|1|int|60|1|10080|Time Period Length|
+i|2|yes|0|||Use Current Period|
+i|3|f|5|1.0|100.0|Minimum Required Time Period as %|
+i|4|int|10|||Number of Forward Bars to Project|
+i|5|yes|0|||Display Debugging Output (slows study calculations)|
+i|6|yes|0|||Forward Project OHLC Lines|
+i|7|int|250|1|1000000|Number of Days to Calculate|
+i|8|yes|0|||Auto Skip Period of No Trading|
+i|9|yes|0|||Graph High/Low Lines Historically (Use Current Period = yes)|
+g|0|3|Open|0|2667630||2|0|0
+g|1|3|High|0|13133030||2|0|0
+g|2|3|Low|0|15127120||2|0|0
+g|3|3|Close|0|16750130||2|0|0
+g|6|5|OHLC Avg|0|9212315||1|0|0
+g|7|5|HLC Avg|0|9212315||1|0|0
+g|8|5|HL Avg|0|9212315||1|0|0
+S|Persistent Variables Example|1|0|0
+S|Pivot Points-Daily|0|0|0
+i|4|int|0|||Formula Type|
+i|5|int|50|1|1000000|Number of Days To Calculate|
+i|6|yes|0|||Round to Tick Size|
+i|7|yes|0|||Use Saturday Data|
+i|9|chart|1|||Daily Chart Number|
+i|10|yes|0|||Reference Daily Chart For Data|
+i|11|yes|0|||Forward Project Pivot Point Lines|
+i|12|yes|0|||Use User Entered OHLC Values|
+i|13|f|0|||User Entered Open Value|
+i|14|f|0|||User Entered High Value|
+i|15|f|0|||User Entered Low Value|
+i|16|f|0|||User Entered Close Value|
+i|17|yes|0|||Use Day Session Only|
+i|19|yes|0|||Use Daily Chart For Settlement Only|
+g|0|3|R1|0|14435920||1|0|0
+g|1|3|R2|0|14435920||1|0|0
+g|2|3|S1|0|2667630||1|0|0
+g|3|3|S2|0|2667630||1|0|0
+g|4|4|R.5|0|14435920||1|0|0
+g|5|4|R1.5|0|14435920||1|0|0
+g|6|4|R2.5|0|14435920||1|0|0
+g|7|3|R3|0|14435920||1|0|0
+g|8|4|S.5|0|2667630||1|0|0
+g|9|4|S1.5|0|2667630||1|0|0
+g|10|4|S2.5|0|2667630||1|0|0
+g|11|3|S3|0|2667630||1|0|0
+g|12|3|PP|0|13133030||1|0|0
+g|13|3|PP High|0|13133030||1|0|0
+g|14|3|PP Low|0|13133030||1|0|0
+g|15|4|R4|0|14435920||1|0|0
+g|16|4|S4|0|2667630||1|0|0
+g|17|4|R3.5|0|14435920||1|0|0
+g|18|4|S3.5|0|2667630||1|0|0
+g|19|4|R5|0|14435920||1|0|0
+g|20|4|S5|0|2667630||1|0|0
+g|21|4|R6|0|14435920||1|0|0
+g|22|4|S6|0|2667630||1|0|0
+g|23|4|R7|0|14435920||1|0|0
+g|24|4|S7|0|2667630||1|0|0
+g|25|4|R8|0|14435920||1|0|0
+g|26|4|S8|0|2667630||1|0|0
+g|27|4|R9|0|14435920||1|0|0
+g|28|4|S9|0|2667630||1|0|0
+g|29|4|R10|0|14435920||1|0|0
+g|30|4|S10|0|2667630||1|0|0
+g|31|4|R4_5|0|14435920||1|0|0
+g|32|4|S4_5|0|2667630||1|0|0
+S|Pivot Points-Variable Period|0|0|0
+i|0|per|0|||Time Period Type|
+i|1|int|60|1|10080|Time Period Length|
+i|2|int|0|||Formula Type|
+i|3|f|25|1.0|100.0|Minimum Required Time Period as %|
+i|4|yes|0|||Round to Tick Size|
+i|5|yes|0|||Display Debugging Output (slows study calculations)|
+i|6|yes|0|||Forward Project Pivot Point Lines|
+i|7|int|1000|||Number Of Days To Calculate|
+i|8|yes|0|||Auto Skip Period Of No Trading|
+i|9|int|20|1|200|Number of Forward Project Bars|
+g|0|3|R1|0|14435920||1|0|0
+g|1|3|R2|0|14435920||1|0|0
+g|2|3|S1|0|2667630||1|0|0
+g|3|3|S2|0|2667630||1|0|0
+g|4|4|R.5|0|14435920||1|0|0
+g|5|4|R1.5|0|14435920||1|0|0
+g|6|4|R2.5|0|14435920||1|0|0
+g|7|3|R3|0|14435920||1|0|0
+g|8|4|S.5|0|2667630||1|0|0
+g|9|4|S1.5|0|2667630||1|0|0
+g|10|4|S2.5|0|2667630||1|0|0
+g|11|3|S3|0|2667630||1|0|0
+g|12|3|PP|0|13133030||1|0|0
+g|13|3|PP High|0|13133030||1|0|0
+g|14|3|PP Low|0|13133030||1|0|0
+g|15|4|R4|0|14435920||1|0|0
+g|16|4|S4|0|2667630||1|0|0
+g|17|4|R3.5|0|14435920||1|0|0
+g|18|4|S3.5|0|2667630||1|0|0
+g|19|4|R5|0|14435920||1|0|0
+g|20|4|S5|0|2667630||1|0|0
+g|21|4|R6|0|14435920||1|0|0
+g|22|4|S6|0|2667630||1|0|0
+g|23|4|R7|0|14435920||1|0|0
+g|24|4|S7|0|2667630||1|0|0
+g|25|4|R8|0|14435920||1|0|0
+g|26|4|S8|0|2667630||1|0|0
+g|27|4|R9|0|14435920||1|0|0
+g|28|4|S9|0|2667630||1|0|0
+g|29|4|R10|0|14435920||1|0|0
+g|30|4|S10|0|2667630||1|0|0
+g|31|4|R4.5|0|14435920||1|0|0
+g|32|4|S4.5|0|2667630||1|0|0
+S|Pivot Range-Variable Period|0|0|1
+i|0|per|0|||Time Period Type|
+i|1|int|60|1|10080|Time Period Length|
+i|3|f|25|1.0|100.0|Minimum Required Time Period as %|
+i|4|yes|0|||Round to Tick Size|
+i|5|yes|0|||Display Debugging Output (slows study calculations)|
+i|6|yes|0|||Forward Project Lines|
+i|7|int|1000|||Number Of Days To Calculate|
+i|8|yes|0|||Auto Skip Period Of No Trading|
+g|0|16|Top Range|0|8454143||1|0|0
+g|1|17|HLC Avg|0|8454143||1|0|0
+g|2|16|HLC Avg|0|16777088||1|0|0
+g|3|17|Bottom Range|0|16777088||1|0|0
+g|4|5|HL Avg|0|16750130||1|0|0
+S|Point & Figure Chart|0|1|0
+i|0|f|0|0|1e30|Box Size (in ticks)|
+i|1|f|3|1e-30|1e30|Reversal Size (num boxes)|
+i|2|yes|1|||Allow One Box Reversals|
+i|3|yes|0|||New Bar at Start of Day|
+i|4|yes|0|||Ignore Last Bar Until Completed|
+i|5|yes|0|||Use Percentage of Last Price for Box Size|
+i|6|f|1|0.0001|5000.0|Box Size Percentage (%)|
+i|8|yes|0|||Calculate Only Using Close Prices|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|14435920||1|0|0
+g|3|0|Last|0|14435920||1|0|0
+g|4|5|Volume|0|15132908||1|0|0
+g|5|5|# of Trades / OI|0|15132908||1|0|0
+g|6|5|OHLC Avg|0|15132908||1|0|0
+g|7|5|HLC Avg|0|15132908||1|0|0
+g|8|5|HL Avg|0|15132908||1|0|0
+g|9|5|Bid Vol|0|15132908||1|0|0
+g|10|5|Ask Vol|0|15132908||1|0|0
+g|26|5|Number of Boxes|0|16750130||1|0|0
+g|28|5|True Last|0|15132908||1|0|0
+S|Point and Figure Box Count|1|0|0
+g|0|1|P&F Box Count|0|15485081||2|0|0
+S|Point and Figure Chart Reversal Marker|0|0|0
+g|0|3|Reversal Mark|0|15485081||4|0|0
+S|Polarized Fractal Efficiency|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Period|
+i|2|int|3|1|1000000|Smoothing Period|
+i|3|ma|0|||Moving Average Type|
+g|0|0|Polarized Fractal Efficiency|0|2667630||1|0|0
+g|1|0|Smoothed Polarized Fractal Efficiency|0|5278975||1|0|0
+S|Polynomial Regression Channel|0|0|0
+i|0|int|3|1|4|Polynomial Degree (1-4)|
+i|1|int|150|1|10000|PRC Period|
+i|2|f|1.618|0|1000|Standard Deviation Level 1|
+i|3|f|2|0|1000|Standard Deviation Level 2|
+i|4|yes|1|||Use Redraw|
+g|0|0|Mid|0|9212315||1|0|0
+g|1|27|Upper 2|0|14435920||1|0|0
+g|2|28|Upper 1|0|14435920||1|0|0
+g|3|27|Lower 1|0|5278975||1|0|0
+g|4|28|Lower 2|0|5278975||1|0|0
+S|Positive Volume Index|1|0|0
+i|0|src|3|||Input Data|
+i|2|f|2.5|.01||Initial Value|
+g|0|0|PVI|0|2667630||1|0|0
+S|Preferred Stochastic - DiNapoli|1|0|0
+i|3|int|10|1|1000000|Fast %K Length|
+i|4|int|3|1|1000000|Fast %D Mov Avg Length (Slow %K)|
+i|5|int|3|1|1000000|Modified Mov Avg Length (Slow %D)|
+i|6|f|70|||Line1 Value|
+i|7|f|30|||Line2 Value|
+g|0|0|%K|0|2667630||1|0|0
+g|1|0|%D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+S|Premier Stochastic Oscillator|1|0|0
+i|0|src|1|||Input Data for High|
+i|1|src|2|||Input Data for Low|
+i|2|src|3|||Input Data for Last|
+i|3|list|0|||Stochastic Type|Fast %K;Fast %D (Slow %K);Slow %D
+i|4|int|8|1|1000000|Fast %K Length|
+i|5|int|8|1|1000000|Fast %D (Slow %K) Length|
+i|6|int|8|1|1000000|Slow %D Length|
+i|7|ma|2|||Fast/Slow %D Moving Average Type|
+i|8|int|5|1|1000000|PSO Length|
+i|9|ma|0|||PSO Moving Average Type|
+i|10|f|0.5|-1.0|1.0|Line 1 Value|
+i|11|f|0.25|-1.0|1.0|Line 2 Value|
+i|12|f|-0.25|-1.0|1.0|Line 3 Value|
+i|13|f|-0.5|-1.0|1.0|Line 4 Value|
+g|0|5|Fast %K|0|||1|0|0
+g|1|5|Fast %D (Slow %K)|0|||1|0|0
+g|2|5|Slow %D|0|||1|0|0
+g|3|0|Premier Stochastic Oscillator|0|2667630||1|0|0
+g|4|0|Line 1|0|5278975||1|0|0
+g|5|0|Line 2|0|5278975||1|0|0
+g|6|0|Line 3|0|5278975||1|0|0
+g|7|0|Line 4|0|5278975||1|0|0
+g|8|0|Center Line|0|8388736||1|0|0
+S|Previous Bar Close|0|0|0
+i|0|src|3|||Input Data|
+g|0|6|PB Close|0|2667630||1|0|0
+S|Previous Close Line|0|0|0
+i|0|yes|0|||Use Previous Close From Quote Data|
+g|0|0|PCL|0|2667630||2|0|0
+S|Price Change Since Open|1|0|0
+i|0|list|0|||Start Time Type|Time Period Type/Length;First Bar In Chart
+i|1|per|1|||Time Period Type|
+i|2|int|1|||Time Period Length|
+i|3|src|0|||Input Data for Opening Bar|
+i|4|src|3|||Input Data for Current Price|
+i|5|f|1|||Multiplier|
+g|0|0|Price Change|0|2667630||1|0|0
+S|Price Momentum Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|35|1|1000000|PMO Line Length 1|
+i|2|int|20|1|1000000|PMO Line Length 2|
+i|3|int|10|1|1000000|PMO Signal Line Length|
+i|4|ma|0|||PMO Signal Line Moving Average Type|
+g|0|5|Rate of Change|0|||1|0|0
+g|1|5|Smoothed Rate of Change|0|||1|0|0
+g|2|0|Price Momentum Oscillator Line|0|2667630||1|0|0
+g|3|0|Price Momentum Oscillator Signal|0|5278975||1|0|0
+S|Price Volume Trend|1|0|0
+g|0|0|PVT|0|2667630||1|0|0
+S|Price, Open Interest, Volume|1|0|0
+g|0|0|POIV|0|2667630||1|0|0
+S|Q Stick|1|0|0
+i|0|int|4|||Length|
+g|0|0|QS|0|2667630||2|0|0
+S|R Squared|1|0|0
+i|0|int|14|1|1000000|Length|
+i|1|src|3|||Input Data|
+g|0|0|R Squared|0|1999445|14435920|2|0|0
+S|RAVI|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|25|1|1000000|Long VIDYA Length|
+i|2|int|13|1|1000000|Long Std Dev Length|
+i|3|f|6|0.0|1e30|Long Reference Standard Deviation|
+i|4|int|12|1|1000000|Short VIDYA Length|
+i|5|int|10|1|1000000|Short Std Dev Length|
+i|6|f|4|0.0|1e30|Short Reference Standard Deviation|
+g|0|0|RAVI|0|5278975||1|0|0
+S|RSI|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|RSI Length|
+i|4|int|3|1|1000000|RSI Mov Avg Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Average Type|
+i|8|yes|0|||Use RSI - 50|
+g|0|0|RSI|0|2667630||1|0|0
+g|1|0|Line1|0|13133030||1|0|0
+g|2|0|Line2|0|15127120||1|0|0
+g|3|0|RSI Avg|0|16750130||1|0|0
+S|RSI - Connors|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|3|1|1000000|RSI Length|
+i|2|ma|4|||RSI Average Type|
+i|3|int|100|1|1000000|Rate of Change Length|
+i|4|f|70|||Line 1 Value|
+i|5|f|30|||Line 2 Value|
+g|0|5|RSI|0|||1|0|0
+g|1|5|Up-Down Streak Length|0|||1|0|0
+g|2|5|RSI of Up-Down Streak Length|0|||1|0|0
+g|3|5|Rate of Change|0|||1|0|0
+g|4|0|Connors RSI|0|5278975||1|0|0
+g|5|0|Line 1|0|13133030||1|0|0
+g|6|0|Line 2|0|15127120||1|0|0
+S|RSI-TS|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|||RSI Length|
+i|3|f|70|50|100|Line 1|
+i|4|f|30|0|50|Line 2|
+i|5|int|3|1|1000000|RSI Mov Avg Length|
+g|0|0|RSI-T|0|2667630||1|0|0
+g|1|0|Line1|0|13133030||1|0|0
+g|2|0|Line2|0|15127120||1|0|0
+g|3|0|RSI Avg|0|16750130||1|0|0
+S|RSI-W|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|RSI Length|
+i|4|int|3|1|1000000|RSI Mov Avg Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|4|||Average Type|
+i|8|yes|0|||Use RSI - 50|
+g|0|0|RSI-W|0|2667630||1|0|0
+g|1|0|Line1|0|13133030||1|0|0
+g|2|0|Line2|0|15127120||1|0|0
+g|3|0|RSI-W Avg|0|16750130||1|0|0
+S|Rahul Mohindar Oscillator|1|0|0
+i|0|int|2|||Length 1|
+i|1|int|10|||Length 2|
+i|2|int|30|||Length 3|
+i|3|int|81|||Length 4|
+i|4|int|8|||Arrow Offset Percentage|
+i|5|src|3|||Input Data|
+g|0|5|Swing Trade 1|0|2667630||1|0|0
+g|1|0|Swing Trade 2|0|13133030||1|0|0
+g|2|0|Swing Trade 3|0|15127120||1|0|0
+g|3|0|Rahul Mohindar Oscillator|0|5278975||1|0|0
+g|4|0|Reference Line|0|15132908||1|0|0
+g|5|10|Buy|0|2667630||2|0|0
+g|6|11|Sell|0|14435920||2|0|0
+S|Random Walk Index|1|0|0
+i|3|int|10|1|1000000|Length|
+g|0|0|RWI High|0|2667630||1|0|0
+g|1|0|RWI Low|0|13133030||1|0|0
+S|Range Bar Predictor|0|0|0
+g|0|3|Predicted High|0|2667630||2|0|0
+g|1|3|Predicted Low|0|14435920||2|0|0
+S|Range Expansion Index|1|0|0
+i|0|int|8|2|1000000|Length|
+i|1|int|2|1|8|Lookback Length 1|
+i|2|int|5|1|7|Lookback Length 2|
+i|3|int|7|1|7|Lookback Length 3|
+i|4|int|6|1|7|Duration Length|
+i|5|f|8|||Arrow Offset Percentage|
+i|6|src|2|||Input Data for Comparison with High|
+i|7|src|1|||Input Data for Comparison with Low|
+i|8|list|0|||Basic or Advanced?|Basic;Advanced
+i|9|list|0|||Use Strict Inequalities?|No;Yes
+i|10|f|45|||Overbought Line Value|
+i|11|f|-45|||Oversold Line Value|
+g|0|0|Range Expansion Index|0|5278975||1|0|0
+g|1|5|Conditional Multiplier|0|||1|0|0
+g|2|5|Sum 1|0|||1|0|0
+g|3|5|Sum 2|0|||1|0|0
+g|4|0|Overbought Line|0|2667630||1|0|0
+g|5|0|Oversold Line|0|14435920||1|0|0
+g|6|0|Zero Line|0|15132908||1|0|0
+g|7|11|Duration Exceeded in Overbought Area|0|2667630||2|0|0
+g|8|10|Duration Exceeded in Oversold Area|0|14435920||2|0|0
+S|Rate Of Change - Percentage|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+i|4|f|100|1.0|1000000|Multiplication Factor|
+g|0|0|ROC|0|2667630||1|0|0
+S|Rate Of Change - Points|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Length|
+g|0|0|ROC|0|2667630||1|0|0
+S|Rate of Change Oscillator Type I|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|12|1|1000000|ROC Length|
+i|2|list|0|||Use Smoothing?|No;Yes
+i|3|int|3|1|12|Smoothing Length|
+i|4|ma|2|||Smoothing MA Type|
+i|5|list|0|||Use Moving Average?|No;Yes
+i|6|int|12|1|1000000|Average ROC MA Length|
+i|7|ma|2|||Average ROC MA Type|
+i|8|int|16|1|1000000|Duration Length|
+i|9|f|1|||Arrow Offset Percentage|
+i|10|f|102.5|||Overbought Line Value|
+i|11|f|97.5|||Oversold Line Value|
+g|2|0|ROC I|0|5278975||1|0|0
+g|3|0|Overbought Line|0|2667630||1|0|0
+g|4|0|Oversold Line|0|14435920||1|0|0
+g|5|11|Duration Exceeded in Overbought Area|0|2667630||2|0|0
+g|6|10|Duration Exceeded in Oversold Area|0|14435920||2|0|0
+S|Rate of Change Oscillator Type II|1|0|0
+i|0|src|3|||Input Data|
+i|1|src|1|||Input Data High|
+i|2|src|2|||Input Data Low|
+i|3|int|12|1|1000000|ROC Length|
+i|4|f|100|||High Threshold|
+i|5|f|100|||Low Threshold|
+i|6|list|0|||Use Smoothing?|No;Yes
+i|7|int|3|1|12|Smoothing Length|
+i|8|ma|2|||Smoothing MA Type|
+i|9|list|0|||Use Moving Average?|No;Yes
+i|10|int|12|1|1000000|Average ROC MA Length|
+i|11|ma|2|||Average ROC MA Type|
+i|12|int|16|1|1000000|Duration Length|
+i|13|f|1|||Arrow Offset Percentage|
+i|14|f|102.5|||Overbought Line Value|
+i|15|f|97.5|||Oversold Line Value|
+g|0|5|ROC I|0|||1|0|0
+g|3|0|ROC II|0|5278975||1|0|0
+g|4|0|Overbought Line|0|2667630||1|0|0
+g|5|0|Oversold Line|0|14435920||1|0|0
+g|6|11|Duration Exceeded in Overbought Area|0|2667630||2|0|0
+g|7|10|Duration Exceeded in Oversold Area|0|14435920||2|0|0
+S|Ratio (Bar)|1|1|0
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+i|6|yes|0|||Zero Output When Non Exact Date Match|
+i|7|yes|0|||Use Latest Source Data For Last Bar|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Ratio (Single Line)|1|0|0
+i|0|src|3|||Input Data|
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+i|6|yes|0|||Use Latest Source Data For Last Bar|
+g|0|0|Ratio|0|2667630||1|0|0
+S|Read Chart Bar Records from Underlying Intraday File Example|1|0|0
+g|0|1|File Volume|0|15485081||2|0|0
+S|Read from Underlying Intraday File Example|1|0|0
+S|Receive Keyboard Events Example|0|0|0
+S|Reference Data|1|0|0
+i|0|cst|1,1|||Study Reference|
+S|Reference Study Data|1|0|0
+i|0|study|0|||Input Study 1|
+i|1|sub|0|||Study 1 Subgraph|
+g|0|0|Average|0|2667630||1|0|0
+S|Regime|0|0|0
+i|0|list|0|||Mode|Master;Follower
+i|1|int|1|1|500|Regime Source Chart Number|
+i|2|int|1|1|500|Regime Source Study ID|
+i|3|int|0|0|500|Profile Study ID 1 (0 = Otomatis)|
+i|4|int|0|0|500|Profile Study ID 2 (0 = Otomatis)|
+i|5|int|0|0|500|Profile Study ID 3 (0 = Otomatis)|
+i|6|int|20|1|50|Maksimal Profil Ke Belakang|
+i|7|list|0|||Saat Garis Tersentuh|Hapus;Pudarkan
+i|8|int|30|1|2000|Batas VA Sedang Min (pip)|
+i|9|int|60|1|2000|Batas VA Sedang Max (pip)|
+i|10|int|70|1|5000|Batas VA Lebar Min (pip)|
+i|11|color|2985205|||Warna FD (Biru)|
+i|12|color|16093475|||Warna BRK (Oranye)|
+i|13|color|9213088|||Warna Netral (Abu-abu)|
+i|14|int|2|1|5|Ketebalan Garis FD/BRK|
+i|15|int|9|6|18|Ukuran Font Label|
+i|16|list|0|||Posisi Panel Rezim|Kiri Atas;Kanan Atas;Kiri Bawah;Kanan Bawah
+i|17|yes|0|||Alert Saat Garis Perawan Tersentuh|
+i|18|int|1|1|150|Nomor Alert Sound|
+i|19|yes|1|||Tampilkan Level di Luar Layar (Penanda Tepi)|
+i|20|yes|1|||Tampilkan Aksi FD/BRK|
+i|21|yes|1|||Tulis File Diagnostik (Data\\RegimeDiag_C#.txt)|
+g|0|5|Era|0|||1|0|0
+g|1|5|Market|0|||1|0|0
+g|2|5|Trend10|0|||1|0|0
+g|3|5|META|0|||1|0|0
+g|4|5|ER60|0|||1|0|0
+g|5|5|ER60 Threshold|0|||1|0|0
+S|Relative Momentum Index|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|5|1|1000000|RMI Length|
+i|4|int|9|1|1000000|RMI Moving Average Length|
+i|5|ma|2|||RMI Moving Average Type|
+i|6|f|70|||Overbought Value|
+i|7|f|30|||Oversold Value|
+i|8|f|50|||Midline Value|
+g|0|0|RMI|0|2667630||1|0|0
+g|1|0|Overbought|0|9212315||1|0|0
+g|2|0|Oversold|0|9212315||1|0|0
+g|3|0|Midline|0|9212315||1|0|0
+S|Relative Vigor Index 1|1|0|0
+i|0|int|10|1|1000000|Smoothed RVI Length|
+i|1|ma|2|||Smoothed RVI Average Type|
+i|2|int|4|1|1000000|Signal Length|
+i|3|ma|2|||Signal Average Type|
+i|4|f|8|||Arrow Offset Percentage|
+g|0|0|RVI|0|5278975||1|0|0
+g|1|0|Smoothed RVI Line|0|2667630||1|0|0
+g|2|0|Signal Line|0|14435920||1|0|0
+g|3|10|Buy|0|2667630||2|0|0
+g|4|11|Sell|0|14435920||2|0|0
+S|Relative Vigor Index 2|1|0|0
+i|0|int|10|1|1000000|Smoothed RVI Length|
+i|1|ma|2|||Smoothed RVI Average Type|
+i|2|f|8|||Arrow Offset Percentage|
+g|0|0|RVI|0|5278975||1|0|0
+g|1|0|Smoothed RVI Line|0|2667630||1|0|0
+g|2|0|Signal Line|0|14435920||1|0|0
+g|3|10|Buy|0|2667630||2|0|0
+g|4|11|Sell|0|14435920||2|0|0
+S|Relative Vigor Index 3|1|0|0
+i|0|int|10|1|1000000|Length|
+g|0|0|RVI|0|5278975||1|0|0
+g|1|0|Trigger Line|0|14435920||1|0|0
+g|2|0|Center Line|0|8421376||1|0|0
+S|Relative Volume|1|0|0
+i|0|int|5|1|2000000000|Period - Number of Days to Include|
+i|1|list|0|||Accumulation Type|All Days;Day Of Week
+i|2|yes|1|||Day Session Only|
+i|3|list|0|||Volume Average Type|Average Volume;Median Volume
+i|4|src|4|||Volume Subgraph To Use|
+i|5|int|1|0|240|Time Comparison Tolerance in Minutes|
+i|6|int|50|0|100|Minimum Required Data for Day as Percentage|
+i|8|f|120|0|1e30|High Percent Threshold (0-disabled, 120->120%)|
+i|9|color|51200|||High Threshold Color|
+i|10|f|80|0|1e30|Low Percent Threshold (0-disabled, 80->80%)|
+i|11|color|15088700|||Low Threshold Color|
+i|12|yes|0|||Enable Debug Logging|
+g|0|1|Relative Volume%|0|32960||3|0|0
+g|1|26|Cumulative Volume Ratio|0|16750130||2|0|0
+g|2|0|100%|0|9212315||1|0|0
+g|3|5|Average Volume|0|4626155||1|0|0
+g|4|5|Average Cumulative Volume|0|9212315||1|0|0
+g|5|5|Cumulative Volume|0|9212315||1|0|0
+g|6|5|Volume - Average Volume Diff|0|2408484||2|0|0
+g|7|5|Cumulative Vol Average - Cumulative Vol|0|2368704||2|0|0
+g|8|5|EarliestReferenceDate|0|65280||1|0|0
+S|Relative Volume Standard Deviation|1|0|0
+i|0|int|60|1|1000000|Length|
+i|1|int|2|1|1000000|Number of Standard Deviations|
+i|2|ma|2|||Moving Average Type|
+g|0|1|Relative Volume Standard Deviation|1|2667630|14435920|1|0|0
+S|Renko Bar Predictor|0|0|0
+g|0|3|Predicted High|0|2667630||2|0|0
+g|1|3|Predicted Low|0|14435920||2|0|0
+S|Renko Chart (unsupported)|0|1|0
+i|0|f|0|0.0|1000000|Renko Box Size|
+i|1|yes|0|||Use High/Low Values instead of Last Value|
+i|2|yes|0|||Ignore Latest Underlying Bar until Close|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|32512||1|0|0
+g|2|0|Low|0|14435920||1|0|0
+g|3|0|Last|0|8323072||1|0|0
+g|4|5|Volume|0|15132908||1|0|0
+g|5|5|# of Trades / OI|0|15132908||1|0|0
+g|6|5|OHLC Avg|0|15132908||1|0|0
+g|7|5|HLC Avg|0|15132908||1|0|0
+g|8|5|HL Avg|0|15132908||1|0|0
+g|9|5|Bid Vol|0|15132908||1|0|0
+g|10|5|Ask Vol|0|15132908||1|0|0
+S|Renko Visual Open/Close Values|0|0|0
+g|0|38|Renko Open|0|15132908||3|0|0
+g|1|39|Renko Close|0|15132908||3|0|0
+S|Repulse|1|0|0
+i|0|int|10|||Length|
+g|0|0|Repulse|0|2667630||2|0|0
+S|Reverse Copy of Base Graph|0|1|0
+i|1|int|1000|10|2000|Number Of Bars To Reverse|
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|5|Volume|0|||1|0|0
+g|5|5|# of Trades|0|||1|0|0
+g|6|5|OHLC Avg|0|||1|0|0
+g|7|5|HLC Avg|0|||1|0|0
+g|8|5|HL Avg|0|||1|0|0
+g|9|5|Bid Vol|0|||1|0|0
+g|10|5|Ask Vol|0|||1|0|0
+S|Rockwell Trading|0|0|0
+i|0|f|2.25|||Offset|
+i|3|study|2|||MACD Study Reference|
+i|4|study|9|||RSI Study Reference|
+i|6|f|0.1|||Stop Loss Multiplier|
+i|7|f|0.15|||Profit Target Multiplier|
+i|8|yes|1|||Display Target and Stop Values|
+i|9|csg|2,2,0|||Daily Range Average Reference|
+g|0|18|Base Color|0|15132908||1|0|0
+g|1|29|Addition|0|2667630||8|0|0
+g|2|29|Subtraction|0|14435920||8|0|0
+g|3|23|Daily Range Average|0|15132908||10|0|0
+g|4|23|Stop Loss|0|14435920||10|0|0
+g|5|23|Profit Target|0|2667630||10|0|0
+g|6|18|Color Bar|1|2667630|14435920|1|0|0
+g|7|31|RSI Low|0|10498620||5|0|0
+g|8|30|RSI High|0|1999445||5|0|0
+S|Rollover Date Display|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|4|yes|0|||Draw Above Main Price Graph|
+i|5|yes|1|||Use Bold Font|
+i|7|yes|1|||Transparent Label Background|
+g|0|23|Date|1|2408484|5922665|10|0|0
+S|Rotation Factor|1|0|0
+g|0|1|RF|1|||2|2|0
+S|Round Price Bars To Tick Size|0|2|0
+g|0|0|Open|0|15132908||1|0|0
+g|1|0|High|0|15132908||1|0|0
+g|2|0|Low|0|15132908||1|0|0
+g|3|0|Last|0|15132908||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|Num Trades / OpenInterest|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Round Study Subgraph to Tick Size|1|0|0
+i|0|src|0|||Input Data|
+g|0|0|Value|0|5278975||2|0|0
+S|STIX|1|0|0
+i|0|study|1|||Declining Issues Add Additional Symbol Study|
+g|0|0|STIX|0|2667630||1|0|0
+S|Schaff Trend Cycle|1|0|0
+i|0|src|3|||Input Data|
+i|2|int|23|1|1000000|Fast Moving Average Length|
+i|3|int|50|1|1000000|Slow Moving Average Length|
+i|4|ma|0|||Moving Average Type|
+i|5|int|10|1|1000000|Length|
+i|6|f|0.5|||Multiplier|
+i|7|f|75|||Overbought Level|
+i|8|f|25|||Oversold Level|
+g|0|0|Schaff Trend Cycle|0|5278975||1|0|0
+g|1|5|MACD|0|||1|0|0
+g|2|5|Fast %K of MACD|0|||1|0|0
+g|3|5|Fast %D of MACD|0|||1|0|0
+g|4|5|Fast %K of Fast %D of MACD|0|||1|0|0
+g|5|0|Overbought Line|0|2667630||1|0|0
+g|6|0|Oversold Line|0|14435920||1|0|0
+S|Select Scale Increment with Buttons|0|0|0
+i|0|f|1|||Scale Increment 1|
+i|1|f|2|||Scale Increment 2|
+i|2|f|4|||Scale Increment 3|
+i|3|f|8|||Scale Increment 4|
+S|Senkou Span A|0|0|0
+i|1|int|9|1|1000000|Tenkan-Sen Length|
+i|2|int|26|1|1000000|Kijun-Sen Length|
+g|0|0|Span A|0|21760||4|0|0
+S|Senkou Span A & B|0|0|1
+i|0|src|1|||Input Data High|
+i|1|int|52|1|1000000|Senkou Span B Length|
+i|2|int|9|1|1000000|Tenkan-Sen Length|
+i|3|int|26|1|1000000|Kijun-Sen Length|
+i|4|src|2|||Input Data Low|
+g|0|14|Span A|0|8768792||1|0|0
+g|1|15|Span B|0|8768792||1|0|0
+S|Senkou Span B|0|0|0
+i|0|src|1|||Input Data High|
+i|1|int|52|1|1000000|Senkou Span B Length|
+i|2|src|2|||Input Data Low|
+g|0|0|Span B|0|8768792||4|0|0
+S|ServerConnectionState Example|1|0|0
+S|Session Indicator|0|0|0
+g|0|3|Session Indicator|1|15127120|2394090|5|0|1
+S|Set Alert Example|1|0|0
+S|Sidewinder|1|0|0
+i|0|int|25|1|1000000|LSMA Length|
+i|1|int|34|1|1000000|EMA Length|
+i|3|f|100|||Trending Threshold|
+i|4|f|30|||Normal Threshold|
+i|5|f|200|||Line Value|
+i|6|f|0|||Tick Value (Enter number to override default)|
+g|0|0|SW Top|1|15127120|2667630|2|0|0
+g|1|0|SW Bottom|1|15127120|2667630|2|0|0
+g|2|5|Flat Color|0|14435920||1|0|0
+g|3|5|Output for Spreadsheets|0|15132908||1|0|0
+g|7|5|EMA Angle|0|9212315||1|0|1
+S|Simple Arithmetic Example|1|0|0
+g|0|0|Line|0|2667630||1|0|0
+S|Simple Moving Average|0|0|0
+i|0|int|30|1|1000000|Length|
+g|0|0|Average|0|2667630||2|0|0
+S|Simple Moving Average (Colored)|0|0|0
+i|0|int|30|1|1000000|Length|
+g|0|0|Average|1|2667630|32512|1|0|0
+S|Simple Moving Average With Dynamic Length|0|0|0
+i|0|int|30|1|1000000|Length|
+g|0|0|Average|0|2667630||3|0|0
+S|SimpleArithmeticExample|1|0|0
+g|0|0|Line|0|2667630||1|0|0
+S|Sine Wave Weighted Moving Average|0|0|0
+i|0|src|3|||Input Data|
+g|0|0|SWA|0|2667630||1|0|0
+S|Sinewave Indicator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+g|4|0|Sinewave Indicator|0|5278975||1|0|0
+g|5|0|Leading Sinewave Indicator|0|2667630||1|0|0
+S|Skeleton Function|1|0|0
+S|Smoothed Adaptive Momentum|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Cyber Cycle Length|
+i|2|int|5|1|1000000|Median Phase Change Length|
+i|3|int|8|1|1000000|3-Pole Super Smoother Length|
+g|3|0|Smoothed Adaptive Momentum|0|5278975||1|0|0
+g|4|0|Center Line|0|8421376||1|0|0
+S|Spread - 3 Chart|1|1|0
+i|3|chart|1|||Chart 2 Number|
+i|4|chart|1|||Chart 3 Number|
+i|5|f|1|||Chart 1 Multiplier|
+i|6|f|1|||Chart 2 Multiplier|
+i|7|f|1|||Chart 3 Multiplier|
+g|0|0|Open|0|2667630|2667630|1|0|0
+g|1|0|High|0|2667630|2667630|1|0|0
+g|2|0|Low|0|2667630|2667630|1|0|0
+g|3|0|Last|0|2667630|2667630|1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Spread - 4 Chart|1|1|0
+i|0|chart|1|||Chart 2 Number|
+i|1|chart|1|||Chart 3 Number|
+i|2|chart|1|||Chart 4 Number|
+i|3|f|1|||Chart 1 Multiplier|
+i|4|f|1|||Chart 2 Multiplier|
+i|5|f|1|||Chart 3 Multiplier|
+i|6|f|1|||Chart 4 Multiplier|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+S|Spread - Butterfly|1|1|0
+i|2|yes|0|||Use Latest Source Data For Last Bar|
+i|3|chart|1|||Chart 2 Number|
+i|4|chart|1|||Chart 3 Number|
+i|5|f|1|||Chart 1 Multiplier|
+i|6|f|2|||Chart 2 Multiplier|
+i|7|f|1|||Chart 3 Multiplier|
+g|0|0|Open|0|2667630|2667630|1|0|0
+g|1|0|High|0|2667630|2667630|1|0|0
+g|2|0|Low|0|2667630|2667630|1|0|0
+g|3|0|Last|0|2667630|2667630|1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Spreadsheet Interaction Example|1|0|0
+g|0|0|Formula Result|0|||1|0|0
+S|Square of 9|0|0|0
+i|0|int|10|1|1000000|Number of Days to Calculate|
+i|2|f|0|0||Anchor Value|
+i|3|f|22.5|0|360|Degrees|
+i|4|f|1|1|10|Level|
+i|5|yes|0|||Auto Adjust|
+i|6|f|1|||Price Multiplier|
+g|0|3|Anchor|0|4638935||1|0|0
+g|1|3|L1+|0|2667630||1|0|0
+g|2|3|L1-|0|14435920||1|0|0
+g|3|3|L1|0|16750130||1|0|0
+S|Squeeze Indicator 2|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|20|1|1000000|Histogram Length First Data|
+i|2|f|20|||Squeeze Length|
+i|3|f|1.5|||NK.GetFloat()|
+i|4|f|2|||NB.GetFloat()|
+i|5|ma|0|||First MA Type|
+i|6|int|20|1|1000000|Histogram Length Second Data|
+i|7|ma|1|||Second MA Type|
+g|0|1|Momentum HISTOGRAM|0|2667630||5|0|0
+g|1|2|Squeeze Dots|0|13133030||4|0|0
+g|2|5|Momentum HISTOGRAM Up Colors|1|5278975|130|1|0|0
+g|3|5|Momentum HISTOGRAM Down Colors|1|14435920|8519680|1|0|0
+g|6|5|Signal Values|0|8856810||1|0|0
+S|Standard Deviation|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|14|1|1000000|Length|
+g|0|0|Deviation|0|2667630||1|0|0
+S|Standard Deviation Bands|0|0|0
+i|0|src|1|||Top Band Input Data|
+i|1|src|2|||Bottom Band Input Data|
+i|3|int|10|1|1000000|Length|
+i|5|f|1.8|0.1|20.0|Multiplication Factor|
+i|6|ma|2|||Moving Average Type|
+g|0|0|Top|0|2667630||1|0|0
+g|1|0|Bottom|0|2667630||1|0|0
+g|2|0|Top MovAvg|0|5278975||1|0|0
+g|3|0|Bottom MovAvg|0|5278975||1|0|0
+S|Standard Error|1|0|0
+i|0|int|30|1|1000000|Length|
+g|0|0|Std Err|0|14435920||1|0|0
+S|Standard Error Bands|0|0|0
+i|0|src|3|||Input Data|
+i|2|int|14|1|1000000|Length|
+i|3|f|2|.001||Standard Deviations|
+g|0|0|Top Band|0|2667630||1|0|0
+g|1|0|Middle Band|0|13133030||1|0|0
+g|2|0|Bottom Band|0|15127120||1|0|0
+S|Starc Bands|0|0|0
+i|0|src|3|||Input Data|
+i|3|int|6|1|1000000|Starc Mov Avg Length|
+i|4|int|15|1|1000000|True Range Avg Length|
+i|5|f|2|||Top Band Multiplier|
+i|6|f|2|||Bottom Band Multiplier|
+i|7|ma|2|||Starc Mov Avg Type (Center line)|
+i|8|ma|2|||ATR Mov Avg Type|
+g|0|0|Starc Average|0|2667630||1|0|0
+g|1|0|Top|0|13133030||1|0|0
+g|2|0|Bottom|0|15127120||1|0|0
+S|Stochastic - Fast|1|0|0
+i|3|int|10|1|1000000|%K Length|
+i|4|int|3|1|1000000|%D Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data for High|
+i|9|src|2|||Input Data for Low|
+i|10|src|3|||Input Data for Last|
+g|0|0|%K|0|2667630||1|0|0
+g|1|0|%D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+S|Stochastic - Percentile|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|int|10|1|1000000|Moving Average Length|
+i|3|f|20|||Line 1 Value|
+i|4|f|80|||Line 2 Value|
+g|0|0|Stochastic%|0|2667630||1|0|0
+g|1|0|Average|0|16750130||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|5278975||1|0|0
+S|Stochastic - Slow|1|0|0
+i|2|int|10|1|1000000|Fast %K Length|
+i|3|int|3|1|1000000|Fast %D Length (Slow %K)|
+i|4|int|3|1|1000000|Slow %D Length|
+i|5|f|70|||Line1 Value|
+i|6|f|30|||Line2 Value|
+i|7|ma|2|||Moving Average Type|
+i|8|src|1|||Input Data for High|
+i|9|src|2|||Input Data for Low|
+i|10|src|3|||Input Data for Last|
+g|0|0|Slow %K|0|2667630||1|0|0
+g|1|0|Slow %D|0|13133030||1|0|0
+g|2|0|Line1|0|15127120||1|0|0
+g|3|0|Line2|0|16750130||1|0|0
+S|Stochastic Bands|1|0|0
+i|0|src|8|||Input Data|
+i|1|ma|2|||Moving Average Type|
+i|2|int|7|||Length|
+i|3|int|3|||K|
+i|4|int|3|||D|
+i|5|int|21|||Length2|
+i|6|int|10|||K2|
+i|7|int|4|||D2|
+g|0|0|K|1|2408484|2408484|2|0|0
+g|1|0|D|1|2408484|2408484|2|0|0
+g|2|0|K2|1|2408484|2408484|2|0|0
+g|3|0|D2|1|2408484|2408484|2|0|0
+S|Stochastic Center of Gravity Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|5|CG|0|||1|0|0
+g|1|0|Stoch CG|0|2667630||1|0|0
+g|2|0|Trigger|0|5278975||1|0|0
+g|3|0|Center Line|0|8421376||1|0|0
+S|Stochastic Crossover System|0|0|0
+i|0|int|10|||Fast %K Length|
+i|1|int|3|||Fast %D Length|
+i|2|int|3|||Slow %D Length|
+i|3|f|70|||Line 1 Value|
+i|4|f|30|||Line 2 Value|
+i|5|yes|1|||Use Buy/Sell Lines|
+i|6|int|3|||Arrow Offset Percentage|
+g|0|10|Buy|0|||2|0|0
+g|1|11|Sell|0|||2|0|0
+S|Stochastic Cyber Cycle|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|28|1|1000000|Length|
+g|0|5|Cyber Cycle|0|||1|0|0
+g|1|0|Stochastic Cyber Cycle|0|2667630||1|0|0
+g|2|0|Trigger|0|5278975||1|0|0
+g|3|0|Center Line|0|8421376||1|0|0
+S|Stochastic Function|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|Stochastic Function|0|2667630||1|0|0
+g|1|0|Trigger|0|5278975||1|0|0
+g|2|0|Center Line|0|8421376||1|0|0
+S|Stochastic Momentum Indicator|1|0|0
+i|0|f|40|||Overbought Value|
+i|1|f|-40|||Oversold Value|
+i|2|int|3|||%D Length|
+i|3|int|5|||%K Length|
+i|4|int|3|||EMA Length|
+g|0|0|SMI|0|2667630||1|0|0
+g|1|0|SMI Average|0|13133030||1|0|0
+g|2|0|Overbought|0|15127120||1|0|0
+g|3|0|Oversold|0|16750130||1|0|0
+S|Stochastic RSI|1|0|0
+i|0|int|14|1|1000000|RSI Length|
+i|1|ma|2|||RSI Average Type|
+i|2|int|14|1|1000000|RSI Highest Lowest Length|
+g|0|0|Stochastic RSI|0|2667630||1|0|0
+S|Stochastic Relative Vigor Index 3|1|0|0
+i|0|int|10|1|1000000|Length|
+g|0|5|RVI|0|||1|0|0
+g|1|0|Stochastic Relative Vigor Index 3|0|5278975||1|0|0
+g|2|0|Trigger Line|0|14435920||1|0|0
+g|3|0|Center Line|0|8421376||1|0|0
+S|Stop|0|0|0
+g|0|6|Stop L|0|47407||1|0|0
+g|1|6|Stop S|0|15485081||1|0|0
+S|Storage Block Example|1|0|0
+S|String Examples|1|0|0
+S|Study Angle|1|0|0
+i|0|src|0|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|f|1|||Value Per Point|
+i|3|yes|0|||Skip Calculation at Start of Trading Day|
+g|0|0|Angle|0|2667630||1|0|0
+g|1|0|Zero Line|0|13133030||1|0|0
+S|Study Overlay - OHLC|1|1|0
+i|0|yes|0|||Use Zero Values from Source Study|
+i|3|f|1|||Multiplier|
+i|4|csg|1,1,0|||Chart, Study, Subgraph Reference|
+i|6|yes|0|||Draw Zero Values|
+i|7|yes|0|||Use Standard OHLC Subgraphs from Source Study|
+g|0|0|Open|1|2667630|2667630|1|0|0
+g|1|0|High|0|8454016||1|0|0
+g|2|0|Low|1|14435920|14435920|1|0|0
+g|3|0|Last|0|16744576||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+S|Study Subgraph Above/Below Bar as Text|0|0|0
+i|0|sg|0,0|||Input Study Subgraph|
+i|1|list|0|||Display Location|Top of Bar;Bottom of Bar;Bottom of Chart Region;Top of Chart Region
+i|2|int|1|||Offset in Ticks|
+i|3|yes|0|||Draw Zeros|
+i|4|int|0|||Additional Forward Columns|
+i|5|int|0|||Offset in Text Heights (+/-)|
+i|6|list|0|||Enable Vertical Text|No;Yes
+g|0|58|Reference|0|16565368||12|0|0
+S|Study Subgraph Absolute Value|1|0|0
+i|0|src|0|||Input Data|
+g|0|0|Abs|0|2667630||1|0|0
+S|Study Subgraph Add|1|0|0
+i|0|src|0|||Input Data|
+i|1|f|0|||Amount to Add|
+i|2|yes|0|||Draw Zeros|
+i|3|yes|1|||Add to Zero Values in Based On Study|
+g|0|0|Result|0|2667630||1|0|0
+S|Study Subgraph Daily High Low|1|0|0
+i|0|sg|1,0|||Study Subgraph Reference|
+g|0|6|High|0|2667630||1|0|0
+g|1|6|Low|0|13133030||1|0|0
+S|Study Subgraph Divide|1|0|0
+i|0|src|0|||Input Data|
+i|1|f|1|||Divider|
+i|2|yes|0|||Draw Zeros|
+g|0|0|Result|0|2667630||1|0|0
+S|Study Subgraph Invert|1|0|0
+i|0|src|0|||Input Data|
+i|1|yes|0|||Draw Zeros|
+g|0|0|Result|0|2667630||1|0|0
+S|Study Subgraph Multiply|1|0|0
+i|0|src|0|||Input Data|
+i|1|f|1|||Multiplier|
+i|2|yes|0|||Draw Zeros|
+g|0|0|Result|0|2667630||1|0|0
+S|Study Subgraph Reference|2|0|0
+i|0|sg|0,0|||Study Subgraph to Reference|
+i|1|yes|1|||Draw Zeros|
+g|0|0|Study Subgraph|0|2667630||1|0|0
+S|Study Subgraph Reverse Order|1|0|0
+i|0|src|0|||Input Data|
+i|1|yes|0|||Draw Zeros|
+g|0|0|ReverseOrder|0|2667630||1|0|0
+S|Study Subgraph Standard Deviation|1|0|0
+i|0|src|0|||Input Data|
+i|1|int|20|1|2000000000|Standard Deviation Length|
+i|2|f|1|||Standard Deviation Multiplier|
+g|0|0|Standard Deviation Top|0|2667630||1|0|0
+g|1|0|Standard Deviation Bottom|0|13133030||1|0|0
+S|Study Subgraph Subtract|1|0|0
+i|0|src|0|||Input Data|
+i|1|f|0|||Amount to Subtract|
+i|2|yes|0|||Draw Zeros|
+i|3|yes|1|||Subtract From Zero Values in Based On Study|
+g|0|0|Result|0|2667630||1|0|0
+S|Study Subgraph as Currency Value|1|0|0
+i|0|src|0|||Input Data|
+g|0|0|Currency Value|0|15377444||1|0|0
+S|Study Subgraph in Ticks|1|0|0
+i|0|src|0|||Input Data|
+g|0|0|Ticks|0|15377444||1|0|0
+S|Study Subgraphs Add|1|0|0
+i|0|sg|0,0|||Input Study 1|
+i|1|sg|0,0|||Input Study 2|
+i|2|int|0|||Study 2 Subgraph Offset|
+i|3|yes|0|||Draw Zeros|
+i|4|yes|1|||Perform Add With Zero Value|
+g|0|0|Add|0|2667630||1|0|0
+S|Study Subgraphs Average|1|0|0
+i|7|sg|0,0|||Study Subgraph Reference 1|
+i|8|sg|0,0|||Study Subgraph Reference 2|
+g|0|0|Average|0|2667630||1|0|0
+S|Study Subgraphs Average - Multiple|1|0|0
+i|0|yes|0|||Use Study Subgraph Reference 1|
+i|1|sg|0,0|||Study Subgraph Reference 1|
+i|2|yes|0|||Use Study Subgraph Reference 2|
+i|3|sg|0,0|||Study Subgraph Reference 2|
+i|4|yes|0|||Use Study Subgraph Reference 3|
+i|5|sg|0,0|||Study Subgraph Reference 3|
+i|6|yes|0|||Use Study Subgraph Reference 4|
+i|7|sg|0,0|||Study Subgraph Reference 4|
+i|8|yes|0|||Use Study Subgraph Reference 5|
+i|9|sg|0,0|||Study Subgraph Reference 5|
+i|10|yes|0|||Use Study Subgraph Reference 6|
+i|11|sg|0,0|||Study Subgraph Reference 6|
+i|12|yes|0|||Use Study Subgraph Reference 7|
+i|13|sg|0,0|||Study Subgraph Reference 7|
+i|14|yes|0|||Use Study Subgraph Reference 8|
+i|15|sg|0,0|||Study Subgraph Reference 8|
+i|16|yes|0|||Use Study Subgraph Reference 9|
+i|17|sg|0,0|||Study Subgraph Reference 9|
+i|18|yes|0|||Use Study Subgraph Reference 10|
+i|19|sg|0,0|||Study Subgraph Reference 10|
+i|20|yes|0|||Use Study Subgraph Reference 11|
+i|21|sg|0,0|||Study Subgraph Reference 11|
+i|22|yes|0|||Use Study Subgraph Reference 12|
+i|23|sg|0,0|||Study Subgraph Reference 12|
+i|24|yes|0|||Use Study Subgraph Reference 13|
+i|25|sg|0,0|||Study Subgraph Reference 13|
+i|26|yes|0|||Use Study Subgraph Reference 14|
+i|27|sg|0,0|||Study Subgraph Reference 14|
+i|28|yes|0|||Use Study Subgraph Reference 15|
+i|29|sg|0,0|||Study Subgraph Reference 15|
+i|30|yes|0|||Use Study Subgraph Reference 16|
+i|31|sg|0,0|||Study Subgraph Reference 16|
+i|32|yes|0|||Use Study Subgraph Reference 17|
+i|33|sg|0,0|||Study Subgraph Reference 17|
+i|34|yes|0|||Use Study Subgraph Reference 18|
+i|35|sg|0,0|||Study Subgraph Reference 18|
+i|36|yes|0|||Use Study Subgraph Reference 19|
+i|37|sg|0,0|||Study Subgraph Reference 19|
+i|38|yes|0|||Use Study Subgraph Reference 20|
+i|39|sg|0,0|||Study Subgraph Reference 20|
+g|0|0|Average|0|2667630||2|0|0
+S|Study Subgraphs Divide/Ratio|1|0|0
+i|0|sg|0,0|||Input Study 1|
+i|1|sg|0,0|||Input Study 2|
+i|2|int|0|||Study 2 Subgraph Offset|
+i|3|yes|0|||Draw Zeros|
+g|0|0|Ratio|0|2667630||1|0|0
+S|Study Subgraphs Multiply|1|0|0
+i|0|sg|0,0|||Input Study 1|
+i|1|sg|0,0|||Input Study 2|
+i|2|int|0|||Study 2 Subgraph Offset|
+i|3|yes|0|||Draw Zeros|
+g|0|0|Multiply|0|2667630||1|0|0
+S|Study Subgraphs Reference|1|0|1
+i|0|sg|0,0|||Input Study 1|
+i|1|sg|0,0|||Input Study 2|
+i|2|yes|1|||Draw Zeros|
+g|0|14|Study Subgraph 1|0|2667630||1|0|0
+g|1|15|Study Subgraph 2|0|13133030||1|0|0
+S|Study Subgraphs Subtract/Difference|1|0|0
+i|5|sg|0,0|||Input Study 1|
+i|6|sg|0,0|||Input Study 2|
+i|7|int|0|||Study 2 Subgraph Offset|
+i|9|yes|0|||Draw Zeros|
+i|10|yes|1|||Perform Subtract With Zero Value|
+g|0|0|Diff|0|2667630||1|0|0
+S|Sum (Bar)|1|1|0
+i|3|chart|1|||Chart 2 Number|
+i|4|f|1|||Chart 1 Multiplier|
+i|5|f|1|||Chart 2 Multiplier|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Sum - 3 Chart|1|1|0
+i|3|chart|1|||Chart 2 Number|
+i|4|chart|1|||Chart 3 Number|
+i|5|f|1|||Chart 1 Multiplier|
+i|6|f|1|||Chart 2 Multiplier|
+i|7|f|1|||Chart 3 Multiplier|
+g|0|0|Open|0|||1|0|0
+g|1|0|High|0|||1|0|0
+g|2|0|Low|0|||1|0|0
+g|3|0|Last|0|||1|0|0
+g|4|0|Volume|0|||1|0|0
+g|5|0|# of Trades|0|||1|0|0
+g|6|0|OHLC Avg|0|||1|0|0
+g|7|0|HLC Avg|0|||1|0|0
+g|8|0|HL Avg|0|||1|0|0
+g|9|0|Bid Vol|0|||1|0|0
+g|10|0|Ask Vol|0|||1|0|0
+S|Sum All Charts|1|1|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|2667630||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Sum All Charts (Bar)|1|1|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Sum Charts From List|1|1|0
+i|0|f|1|||Divisor. Use 0 for divisor equal to number of charts.|
+i|1|yes|0|||Synchronize charts|
+i|60|text|0|||#-1 List of Chart Numbers (comma separated)|
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|2667630||1|0|0
+g|2|0|Low|0|2667630||1|0|0
+g|3|0|Last|0|2667630||1|0|0
+g|4|5|Volume|0|14435920||1|0|0
+g|5|5|# of Trades / OI|0|5278975||1|0|0
+g|6|5|OHLC Avg|0|8856810||1|0|0
+g|7|5|HLC Avg|0|4638935||1|0|0
+g|8|5|HL Avg|0|2394090||1|0|0
+g|9|5|Bid Vol|0|2667630||1|0|0
+g|10|5|Ask Vol|0|2667630||1|0|0
+S|Summation|1|0|0
+i|0|src|3|||Input Data|
+g|0|0|Sum|0|2667630||1|0|0
+S|Summation - Periodic|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+i|2|yes|0|||Draw Zeros|
+g|0|0|Sum|0|2667630||1|0|0
+S|Summation of Study Subgraph - Periodic|1|0|0
+i|0|int|10|1|1000000|Length|
+i|1|sg|1,0|||Study and Subgraph To Reference|
+g|0|0|Sum|0|2667630||1|0|0
+S|Super Smoother Filter|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|15|1|1000000|Length|
+i|2|list|0|||Number of Poles|2;3
+g|0|0|Super Smoother Filter|0|2667630||1|0|0
+S|SuperTrend|0|0|0
+i|0|src|8|||Input Data|
+i|1|f|2|0.000001|1000000|ATR Multiplier|
+i|2|int|3|1|1000000|ATR Period|
+i|3|list|7|||ATR Moving Average Type|Exponential Moving Avg;Linear Regression Moving Avg;Simple Moving Avg;Weighted Moving Avg;Wilders Moving Avg;Simple Moving Avg SkipZeros;Smoothed Moving Avg;Hull Moving Avg
+g|0|0|SuperTrend|1|14435920|1999445|2|0|0
+g|2|5|True Range|0|||1|0|0
+g|3|5|Average True Range|0|||1|0|0
+g|4|5|Basic Upper Band|0|||1|0|0
+g|5|5|Basic Lower Band|0|||1|0|0
+g|6|5|Upper Band|0|||1|0|0
+g|7|5|Lower Band|0|||1|0|0
+S|SuperTrend Stop|0|0|0
+i|0|f|2|0.000001||ATR Multiplier|
+i|1|int|3|1|1000000|ATR Period|
+i|2|int|3|1|1000000|Median Period|
+i|3|list|7|||ATR Moving Average Type|Exponential Moving Avg;Linear Regression Moving Avg;Simple Moving Avg;Weighted Moving Avg;Wilders Moving Avg;Simple Moving Avg SkipZeros;Smoothed Moving Avg;Hull Moving Avg
+g|0|3|Stop|1|5278975|14435920|2|0|0
+S|Swing High And Low|0|0|0
+i|0|f|3|||Arrow Offset as Percentage|
+i|1|int|1|1|1000000|Length|
+i|2|yes|0|||Allow Equal High/Low Bars|
+i|3|yes|0|||Extend Swings Until Future Intersection|
+g|0|11|Swing High|0|2667630||3|0|0
+g|1|10|Swing Low|0|13133030||3|0|0
+g|2|53|Line Properties|1|14435920|2667630|1|0|0
+S|Swing High And Low Hollow Bar|0|0|0
+i|0|f|0|||Arrow Offset as Value|
+i|1|int|1|1|1000000|Length|
+i|2|yes|0|||Allow Equal High/Low Bars|
+g|0|11|Swing High|0|14435920||3|0|0
+g|1|10|Swing Low|0|2667630||3|0|0
+g|2|21|Potential Former|0|15127120||1|0|0
+g|3|0|Color for Potential Inside Bar|0|16750130||1|0|0
+g|4|0|Color for Potential Swing High|0|5278975||1|0|0
+g|5|0|Color for Potential Swing Low|0|15132908||1|0|0
+S|Symbol Display|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|2|yes|0|||Lock Symbol Position|
+i|3|yes|0|||Transparent Label Background|
+i|5|yes|0|||Use Symbol Description|
+i|6|yes|0|||Draw Above Main Price Graph|
+i|7|yes|0|||Also Display Trade and Current Quote Symbol|
+i|60|text|0|||#-1 Alternate Symbol Text|
+g|0|23|Symbol Text|1|1053720|16750130|20|0|0
+S|Synthetic VIX|1|0|0
+i|0|int|22|1|1000000|Length|
+g|0|0|SynthVIX|0|15127120||1|0|0
+S|T3|0|0|0
+i|0|src|3|||Input Data|
+i|1|int|50|1|1000000|Length|
+i|2|f|0.84|||Multiplier|
+g|0|0|T3|0|2667630||1|0|0
+S|TRIX|1|0|0
+i|0|src|3|||Input Data|
+i|2|int|3|1|1000000|Length|
+g|0|1|TRIX|0|2667630||1|0|0
+S|Template Function|1|0|0
+i|0|f|0|||Float Input|
+g|0|0|Name|0|2667630||1|0|0
+S|Template Function 1|1|0|0
+g|0|0|Subgraph 1 Name|0|||1|0|0
+S|Tenkan-Sen|0|0|0
+i|0|int|9|1|1000000|Tenkan-Sen Length|
+i|1|src|1|||Input Data High|
+i|2|src|2|||Input Data Low|
+g|0|0|Tenkan-Sen|0|16750130||2|0|0
+S|Text Display For Study|0|0|0
+i|0|int|20|1|150|Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Vertical Position From Bottom (1-100)|
+i|3|sg|1,0|||Study and Subgraph to Display|
+i|4|yes|0|||Display Subgraph Name|
+i|5|int|0|||Subgraph Columns Back|
+i|6|text|0|||Prefix Text for Display Value|
+i|7|text|0|||Suffix Text for Display Value|
+i|8|yes|0|||Use Text for Non-Zero Value|
+i|9|text|0|||Non-Zero Value Text|
+i|10|yes|0|||Use Bold Font|
+i|11|yes|1|||Use Background Coloring|
+i|12|yes|0|||Color Text Based On Above/Below Set Value|
+i|13|f|0|||Value for Color Text Based on Above/Below Value|
+i|14|color|65280|||Above Color for Color Text Based on Above/Below Value|
+i|15|color|16711680|||Below Color Color Text Based on Above/Below Value|
+g|0|23|Text Display|1|1053720|8454143|20|0|1
+S|Text Display For Study from Chart|0|0|0
+i|0|int|20|1|150|Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Vertical Position From Bottom (1-100)|
+i|3|csg|1,1,0|||Chart, Study, And Subgraph To Display|
+i|4|yes|0|||Display Subgraph Name|
+i|5|int|0|||Subgraph Columns Back|
+i|6|yes|0|||Use Text for Non-Zero Value|
+i|7|text|0|||Non-Zero Value Text|
+i|8|text|0|||Prefix Text for Display Value|
+i|9|text|0|||Suffix Text for Display Value|
+i|11|yes|1|||Use Background Coloring|
+i|12|yes|0|||Color Text Based On Above/Below Set Value|
+i|13|f|0|||Value for Color Text Based on Above/Below Value|
+i|14|color|65280|||Above Color for Color Text Based on Above/Below Value|
+i|15|color|16711680|||Below Color Color Text Based on Above/Below Value|
+g|0|23|Text Display|1|1053720|8454143|20|0|1
+S|Text Display from Spreadsheet|0|0|0
+i|0|int|5|1||Horizontal Position From Left (1-150)|
+i|1|int|95|1||Vertical Position From Bottom (1-100)|
+i|2|text|0|||Spreadsheet Name|
+i|3|text|0|||Sheet Name|
+i|4|text|0|||Cell Reference|
+g|0|23|Text Display|1|1053720|8454143|20|0|1
+S|Time Line|0|0|0
+i|0|time|43200|||Time of Line|
+i|1|yes|0|||Display Custom Label|
+i|2|int|5|0|100|Label Vertical Position %.|
+i|4|yes|0|||Display in Forward Projection Area|
+i|5|int|10|||Allowed Range for Match in Minutes|
+i|6|list|0|||Matching Method|Nearest;Containing
+i|7|list|0|||Allowed Day of Week|All Days;Monday;Tuesday;Wednesday;Thursday;Friday;Saturday;Sunday
+i|8|yes|0|||Display Label in Forward Projection Area|
+i|60|text|0|||#-1 Custom Label Text|
+g|0|36|TimeLine|0|8355711||1|0|0
+g|1|5|TimeLine|0|8355711||1|0|0
+g|2|23|Custom Label Color and Text Size|0|8355711||0|0|0
+S|Time Range Highlight|0|0|0
+i|0|time|0|||Start Time|
+i|1|time|86399|||End Time|
+i|3|yes|0|||Use Chart Standard Session Times|
+i|4|yes|0|||Display in Forward Projection Area|
+g|0|36|TR|0|4210752||1|0|0
+S|Time Range Highlight - Transparent|0|0|1
+i|0|time|0|||Start Time|
+i|1|time|86399|||End Time|
+i|4|yes|0|||Display in Forward Projection Area|
+g|0|75|TR|0|4210752||1|0|0
+S|Time Series Forecast|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Length|
+g|0|0|TSF|0|2667630||1|0|0
+S|Time and Sales Ask Size|1|0|0
+i|2|f|1|0|1e30|Size Filter >=|
+i|3|f|0|0|1e30|Size Filter <= (0 means no limit)|
+g|0|1|Ask Size|0|2667630||1|0|0
+S|Time and Sales Bid & Ask|1|0|0
+g|0|0|Bid|0|14435920||1|0|0
+g|1|0|Ask|0|2667630||1|0|0
+S|Time and Sales Bid Size|1|0|0
+i|2|f|1|0|1e30|Size Filter >=|
+i|3|f|0|0|1e30|Size Filter <= (0 means no limit)|
+g|0|1|Bid Size|0|14435920||1|0|0
+S|Time and Sales Iteration Example|0|0|0
+S|Time and Sales Milliseconds|1|0|0
+g|0|1|Milliseconds|0|15132908||4|0|0
+S|Time and Sales Price|1|0|0
+i|2|int|1|0|2000000000|Volume Filter >=|
+i|3|int|0|0|2000000000|Volume Filter <= (0 means no limit)|
+g|0|3|Bid Trade|0|14435920||4|0|0
+g|1|3|Ask Trade|0|2667630||4|0|0
+g|2|3|Other|0|15132908||4|0|0
+S|Time and Sales Time|1|0|0
+i|2|int|1|0|2000000000|Volume Filter >=|
+i|3|int|0|0|2000000000|Volume Filter <= (0 means no limit)|
+g|0|0|Time|0|2667630||1|0|0
+S|Time and Sales Total Ask Size Depth|1|0|0
+i|2|f|1|0|1e30|Size Filter >=|
+i|3|f|0|0|1e30|Size Filter <= (0 means no limit)|
+g|0|1|Ask Size Depth|0|2667630||1|0|0
+S|Time and Sales Total Bid Size Depth|1|0|0
+i|2|f|1|0|1e30|Size Filter >=|
+i|3|f|0|0|1e30|Size Filter <= (0 means no limit)|
+g|0|1|Bid Size Depth|0|14435920||1|0|0
+S|Time and Sales Volume|1|0|0
+i|2|f|1|0|1e30|Volume Filter >=|
+i|3|f|0|0|1e30|Volume Filter <= (0 means no limit)|
+g|0|1|Bid Vol|0|14435920||4|0|0
+g|1|1|Ask Vol|0|2667630||4|0|0
+g|2|1|Other Vol|0|15132908||4|0|0
+S|Trade Management by Study|0|0|0
+i|0|yes|0|||Enabled|
+i|1|list|0|||Order Type To Manage|Stops;Targets
+i|2|sg|0,0|||Controlling Subgraph Reference|
+i|3|list|1|||Order Adjustment Timing|Every N Seconds;On Bar Close
+i|4|int|5|||Adjustment Frequency (in Seconds)|
+i|5|int|2|||Trailing Offset (in Ticks)|
+i|6|int|1|1|150|ACS Control Bar Button # for Enable/Disable|
+i|7|list|0|||Position Type|All Positions;Long Only;Short Only
+i|8|yes|0|||Detailed Logging (for debugging)|
+i|9|yes|0|||Only Modify Stops In One Direction|
+i|11|yes|0|||Allow Zero Values|
+i|12|yes|0|||Allow Negative Values|
+i|13|yes|0|||Allow Custom 'Properties' for Control Bar Button|
+i|14|list|0|||Attached Order to Manage|Nearest;OCO Group 1;OCO Group 2;OCO Group 3;OCO Group 4;OCO Group 5;OCO Group 6;OCO Group 7;OCO Group 8
+i|15|yes|0|||Change To Off All Other Custom Study Buttons On Enable|
+i|16|yes|0|||Adjust Order Immediately One Time|
+S|Trade Menu Status|0|0|0
+g|0|5|Trading is Locked|0|||1|0|0
+g|1|5|Global Trade Simulation Is On|0|||1|0|0
+g|2|5|Chart Trade Mode On|0|||1|0|0
+S|Trade Quantity Graph|1|0|0
+g|0|0|Quantity|0|12632100||2|0|0
+S|Trade Volume Index|1|0|0
+i|0|src|3|||Input Data|
+g|0|0|TVI|0|2667630||1|0|0
+S|Traders Dynamic Index|1|0|0
+i|3|int|13|||RSI Length|
+i|4|src|3|||RSI Price|
+i|5|int|34|||Volatility Band Length|
+i|6|int|2|||RSI Price Line|
+i|7|ma|2|||RSI Price Type|
+i|8|int|7|||RSI Trade Signal Line|
+i|9|ma|2|||Trade Signal Type|
+g|0|5|RSI|0|||1|0|0
+g|1|0|UpVol|0|||1|0|0
+g|2|0|Mid|0|||1|0|0
+g|3|0|DnVol|0|||1|0|0
+g|4|0|Ma|0|||1|0|0
+g|5|0|Mb|0|||1|0|0
+S|Trading Example: 1 With Advanced Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|15127120||2|0|0
+S|Trading Example: 2 With Advanced Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|15127120||2|0|0
+S|Trading Example: Get Position Data|0|0|0
+S|Trading Example: Iterating Order List|0|0|0
+S|Trading Example: Modify Stop Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Fast Moving Average|0|15132908||2|0|0
+g|5|0|Slow Moving Average|0|2667630||2|0|0
+S|Trading Example: Moving Average Crossover with Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Fast Moving Average|0|15132908||2|0|0
+g|5|0|Slow Moving Average|0|2667630||2|0|0
+S|Trading Example: Orders for Different Symbol and Account|0|0|0
+i|0|yes|0|||Enabled|
+i|1|chart|0|||Reference Chart For Price|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+S|Trading Example: Scale In|0|0|0
+i|0|yes|0|||Enabled|
+i|1|f|10|||Target Offset in Ticks|
+i|2|f|10|||Stop Offset in Ticks|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+S|Trading Example: UnmanagedAutomatedTrading|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Sell Entry|0|14435920||2|0|0
+S|Trading Example: Using Moving Average and Target and Stop|0|0|0
+i|0|yes|0|||Enabled|
+i|1|f|2|||Target Value|
+i|2|f|1|||Stop Value|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Example: Using Reversals|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Example: With Attached Orders Using Actual Prices|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Example: With Hardcoded Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Example: With Hardcoded Attached Orders (uses Stop All)|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Example: With Single Attached Order|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+S|Trading Example: With Trade Window Attached Orders|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|4|0|Simple Moving Average|0|||1|0|0
+S|Trading Levels|0|0|0
+i|1|int|60|1||Request Interval in Minutes|
+i|2|yes|0|||Use Time Range For Levels Request|
+i|3|int|0|||Time Range Time Zone|
+i|4|time|0|||Request Start Time|
+i|5|time|86399|||Request End Time|
+i|6|text|0|||Alternate Symbol|
+i|60|text|0|||#-1 Request Identifier|
+S|Trading Levels - Local Data|0|0|0
+S|Trading OCO Order Example|0|0|0
+i|0|yes|0|||Enabled|
+S|Trading Order Entry Examples|0|0|0
+i|0|yes|0|||Enabled|
+S|Trading Profit Management Status|0|0|0
+i|0|int|20|1|150|Initial Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Initial Vertical Position From Bottom (1-100)|
+i|2|yes|0|||Draw Above Main Price Graph|
+i|3|yes|0|||Transparent Label Background|
+g|0|23|Status Text|1|15132908|160|10|0|0
+S|Trading System - Study Subgraph Crossover|0|0|0
+i|0|sg|1,0|||Line1|
+i|1|sg|1,0|||Line2|
+i|2|yes|0|||Enabled|
+i|3|yes|0|||Send Trade Orders to Trade Service|
+i|4|int|1|||Maximum Position Allowed|
+i|5|list|0|||Action on Crossover When in Position|No Action;Exit on Crossover;Reverse on Crossover
+i|6|yes|1|||Evaluate on Bar Close Only|
+g|0|31|Buy|0|||4|0|0
+g|1|30|Sell|0|||4|0|0
+S|Trading System Based on Alert Condition|0|0|0
+i|0|yes|0|||Enabled|
+i|1|int|2000|1|1000000|Number of Bars to Calculate|
+i|4|list|0|||Order Action on Alert|Buy Entry;Buy Exit;Sell Entry;Sell Exit;Flatten
+i|5|yes|1|||Evaluate on Bar Close Only|
+i|6|yes|0|||Send Trade Orders to Trade Service|
+i|7|int|1|||Maximum Position Allowed|
+i|8|int|2|||Maximum Long Trades Per Day|
+i|9|int|2|||Maximum Short Trades Per Day|
+i|10|yes|0|||Enable Debugging Output|
+i|11|yes|0|||Cancel All Working Orders On Exit|
+i|12|yes|0|||Allow Trading Only During Time Range|
+i|13|time|0|||Start Time For Allowed Time Range|
+i|14|time|86399|||End Time For Allowed Time Range|
+i|15|yes|1|||Allow Only One Trade per Bar|
+i|17|yes|0|||Support Reversals|
+i|18|yes|0|||Allow Multiple Entries In Same Direction|
+i|19|yes|0|||Allow Entry With Working Orders|
+i|20|int|1|1|150|ACS Control Bar Button # for Enable/Disable|
+i|21|yes|0|||Cancel All Orders on Entries|
+i|22|yes|0|||Cancel All Orders on Reversals|
+i|23|text|0|||Order Text Tag|
+g|0|31|Buy|0|||5|0|0
+g|1|30|Sell|0|||5|0|0
+S|Trading Test|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+S|Trading Test 2|0|0|0
+i|0|yes|0|||Enabled|
+g|0|10|Buy Entry|0|2667630||2|0|0
+g|1|11|Buy Exit|0|16744576||2|0|0
+g|2|11|Sell Entry|0|14435920||2|0|0
+g|3|10|Sell Exit|0|8454016||2|0|0
+S|Trading the Nines|0|0|0
+i|0|f|2|-10000.00|10000.00|Text Labels Offset Value (For Percentages 1 = 1%)|
+i|1|list|0||1000000|Text Labels Offset Type|Number of Ticks;Percentage of Price
+g|0|58|Buy Number|1|2667630|15127120|8|0|0
+g|1|58|Sell Number|1|2667630|15127120|8|0|0
+S|Trading: Bid/Ask Quantity Triggered Stop Order|0|0|0
+i|3|int|20|||Number of Bars Back to Display|
+i|4|int|100|||Bid Ask Quantity Threshold|
+i|5|yes|0|||Debugging Output|
+g|0|0|Stop Order|0|1999445||1|0|0
+S|Trading: Limit if Touched Order|0|0|0
+i|0|int|20|||Number of Bars Back to Display|
+g|0|0|LIT Order|0|1999445||1|0|0
+S|Trading: Market if Touched Order|0|0|0
+i|0|int|20|||Number of Bars Back to Display|
+g|0|0|MIT Order|0|1999445||1|0|0
+S|Trading: Profit/Loss Text|0|0|0
+i|0|int|20|1|150|Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Vertical Position From Bottom (1-100)|
+i|2|yes|0|||Display in Fill Space|
+i|3|list|0|||Profit/Loss Display Format|Currency Value;Points (P);Points - Ignore Quantity (p);Ticks (T);Ticks - Ignore Quantity (t);Currency Value & Points (P);Currency Value & Points - Ignore Quantity (p);Currency Value & Ticks (T);Currency Value & Ticks - Ignore Quantity (t)
+i|4|f|0|||Round Turn Commission To Include|
+i|5|yes|1|||Show Open Profit/Loss|
+i|6|yes|1|||Show Closed Profit/Loss|
+i|7|yes|1|||Show Daily Profit/Loss|
+i|8|yes|0|||Include Open Profit/Loss in Daily Profit/Loss|
+i|10|int|14|3|50|Text Size|
+i|11|color|0|||Text Color|
+i|12|color|8454143|||Text Background Color|
+i|13|yes|0|||Show Total Trades|
+i|14|yes|0|||Show Total Quantity Filled|
+i|15|yes|0|||Show Daily Total Trades|
+i|16|yes|0|||Show Daily Total Quantity Filled|
+i|17|yes|0|||Show Maximum Open Position Profit|
+i|18|yes|0|||Show Maximum Open Position Loss|
+i|19|yes|0|||Show Flat to Flat Closed Profit Loss|
+i|20|yes|0|||Show Current Trade Time Duration|
+i|21|yes|0|||Show Net Profit/Loss for All Symbols for Trade Account|
+i|22|yes|0|||Draw Above Main Price Graph|
+S|Trading: Spread Order Entry|1|0|0
+i|0|yes|0|||Is Active and Waiting for Spread Trigger Price|
+i|1|int|0|||Leg 1 Symbol|
+i|2|list|0|||Leg 1 Side|Buy;Sell
+i|3|int|1|||Leg 1 Quantity|
+i|4|int|0|||Leg 2 Symbol|
+i|5|list|1|||Leg 2 Side|Buy;Sell
+i|6|int|1|||Leg 2 Quantity|
+i|7|int|0|||Leg 3 Symbol|
+i|8|list|0|||Leg 3 Side|Buy;Sell
+i|9|int|0|||Leg 3 Quantity|
+i|10|int|0|||Leg 4 Symbol|
+i|11|list|0|||Leg 4 Side|Buy;Sell
+i|12|int|0|||Leg 4 Quantity|
+i|13|f|0|||Spread Entry Price|
+i|14|list|0|||Spread Entry Price Operator|Less or Equal;Greater or Equal
+i|15|int|200|1|2000|Number of Bars for Subgraphs|
+i|16|yes|0|||Draw Zero Values|
+i|17|yes|0|||Use Target after Fill of Spread Entry|
+i|18|f|0|||Target Spread Price|
+i|19|yes|0|||Use Stop after Fill of Spread Entry|
+i|20|f|0|||Stop Spread Price|
+i|21|yes|0|||Disable if Immediate Fill of Spread After Spread Price Set|
+i|22|yes|0|||Use Full Contract Values for Spread Prices|
+g|0|0|Spread Price|0|4626155||1|0|0
+g|1|23|Chart Text Display|0|15377444||10|0|0
+g|2|0|Entry Price|0|2419335||2|0|0
+g|3|0|Target Price|0|15364644||2|0|0
+g|4|0|Stop Price|0|15364644||2|0|0
+S|Trading: Triggered Limit Order Entry|0|0|0
+i|0|int|20|1|150|Text - Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Text - Vertical Position From Bottom (1-100)|
+i|3|int|20|||Number of Bars Back to Display|
+i|4|yes|1|||Auto Set Limit Price|
+i|5|int|4|||Limit Price Offset In Ticks|
+g|0|0|Trigger Line|0|4638935||1|0|0
+g|1|0|Order Line|0|1999445||1|0|0
+g|2|23|Text Display|1|1053720|8454143|12|0|1
+S|Trading: Triggered Market Order for Trade Symbol|0|0|0
+i|0|int|20|1|150|Text - Horizontal Position From Left (1-150)|
+i|1|int|90|1|100|Text - Vertical Position From Bottom (1-100)|
+i|2|int|20|||Number of Bars Back to Display|
+g|0|0|Trigger Line|0|4638935||1|0|0
+g|1|23|Text Display|1|1053720|8454143|12|0|1
+S|Trading: Triggered Stop Order|0|0|0
+i|0|int|20|||Number of Bars Back to Display|
+i|2|int|4|||Stop Price Offset from Trigger Price in Ticks|
+g|0|0|Stop Order Trigger|0|4638935||1|0|0
+g|1|0|Order Line|0|1999445||1|0|0
+S|True Bar Average|0|0|0
+g|0|0|Average|0|14429930||2|0|0
+S|True Range|1|0|0
+g|0|0|TR|0|2667630||1|0|0
+S|True Strength Index|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|15|1|1000000|Long MovAvg Length|
+i|4|int|5|1|1000000|Short MovAvg Length|
+i|5|int|1|||Multiplier|
+i|6|int|10|1|1000000|Signal Line MovAvg Length|
+i|7|ma|2|||Moving Average Type|
+g|0|0|TSI|0|2667630||1|0|0
+g|1|4|Signal MA|0|13133030||1|0|0
+g|2|4|Oscillator|0|15127120||1|0|0
+S|Turbo MACD|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|25|1|1000000|Long VIDYA Length|
+i|2|int|13|1|1000000|Long Std Dev Length|
+i|3|f|6|0.0|1e30|Long Reference Standard Deviation|
+i|4|int|12|1|1000000|Short VIDYA Length|
+i|5|int|10|1|1000000|Short Std Dev Length|
+i|6|f|4|0.0|1e30|Short Reference Standard Deviation|
+i|7|int|9|1|1000000|Turbo MACD Length|
+g|0|5|RAVI|0|||1|0|0
+g|1|0|Turbo MACD|0|5278975||1|0|0
+g|2|0|Center Line|0|8388736||1|0|0
+S|Ultimate Oscillator|1|0|0
+i|3|int|7|1|1000000|Length 1|
+i|4|int|14|1|1000000|Length 2|
+i|5|int|28|1|1000000| Length 3|
+g|0|0|UO|0|2667630||1|0|0
+S|Up/Down Volume Difference Bars|1|1|0
+g|0|0|Open|0|2667630||1|0|0
+g|1|0|High|0|1999445||1|0|0
+g|2|0|Low|0|14435920||1|0|0
+g|3|0|Close|0|10498620||1|0|0
+S|Up/Down Volume Ratio|1|0|0
+i|0|int|14|1|2000000000|Moving Average Length|
+i|1|list|0|||Calculation Based On|Up/Down Volume;Ask/Bid Volume;Up/Down Trades
+i|2|ma|0|||Moving Average Type|
+g|0|1|VR|1|2667630|14435920|3|2|0
+g|1|0|Zero|0|9212315||2|0|0
+S|UpTick Volume|1|0|0
+g|0|1|UpTick Volume|0|2667630||1|0|0
+S|UseTool Example: Add Line Drawing at Every Update|0|0|0
+S|UseTool Example: Arrow|0|0|0
+S|UseTool Example: Calculator|0|0|0
+S|UseTool Example: Change Font Back Color|0|0|0
+S|UseTool Example: Change Font Color Back To Transparent|0|0|0
+S|UseTool Example: Change Rectangle Highlight|0|0|0
+S|UseTool Example: Custom Projection Levels|0|0|0
+S|UseTool Example: Cycle|1|0|0
+S|UseTool Example: Fibonacci Fan|0|0|0
+S|UseTool Example: GannGrid|0|0|0
+S|UseTool Example: Horizontal Line|0|0|0
+S|UseTool Example: Horizontal Line At Low Of Last 30 Bars|0|0|0
+S|UseTool Example: Horizontal Line Last Price|0|0|0
+S|UseTool Example: Horizontal Line Non-Extended|0|0|0
+S|UseTool Example: Horizontal Line V2|0|0|0
+S|UseTool Example: Line|0|0|0
+S|UseTool Example: Linear Regression|0|0|0
+S|UseTool Example: Marker|0|0|0
+S|UseTool Example: Marker V2|0|0|0
+S|UseTool Example: Minus 1|0|0|0
+S|UseTool Example: Multiline Text|0|0|0
+S|UseTool Example: Multiple Drawings At Same Index|0|0|0
+S|UseTool Example: Parallel Lines|0|0|0
+S|UseTool Example: Pitchfork|0|0|0
+S|UseTool Example: Pitchfork V2|0|0|0
+S|UseTool Example: Price Expansion|0|0|0
+S|UseTool Example: Price Retracement|0|0|0
+S|UseTool Example: Ray|0|0|0
+S|UseTool Example: Rectangle Highlight|0|0|0
+S|UseTool Example: Reward/Risk|0|0|0
+S|UseTool Example: Stationary Text|0|0|0
+S|UseTool Example: Text|0|0|0
+S|UseTool Example: Text 30 Bars Back|0|0|0
+S|UseTool Example: Text 40 Bars Back|0|0|0
+S|UseTool Example: Text 75 Bars Back|0|0|0
+S|UseTool Example: Text At The End Of The Chart|0|0|0
+S|UseTool Example: Text Fill Space|0|0|0
+S|UseTool Example: Time Expansion|0|0|0
+S|UseTool Example: Triangle|0|0|0
+S|UseTool Example: User Drawn Text|0|0|0
+S|UseTool Example: Vertical Line|0|0|0
+S|UseTool Example: Vertical Line / Text|0|0|0
+S|Value Chart|1|1|0
+i|0|int|5|2|10000|Length|
+g|0|0|VC Open|1|2667630|2667630|1|0|0
+g|1|0|VC High|0|8454016||1|0|0
+g|2|0|VC Low|1|14435920|14435920|1|0|0
+g|3|0|VC Close|0|16744576||1|0|0
+S|Value Chart Levels|1|0|0
+i|1|f|4|0|100.0|Moderately Overbought Level|
+i|2|f|8|0|100.0|Significantly Overbought Level|
+g|0|0|+ Moderate Overbought Level|0|2667630||1|0|1
+g|1|0|+ Significant Overbought Level|0|14435920||1|0|1
+g|2|0|Zero Level|0|9212315||1|0|1
+g|3|0|- Moderate Overbought Level|0|2667630||1|0|1
+g|4|0|- Significant Overbought Level|0|14435920||1|0|1
+S|Vertical Horizontal Filter|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|28|1|1000000|Length|
+g|0|0|VHF|0|2667630||1|0|0
+S|Vertical Line|0|0|0
+g|0|36|Vertical Lines|0|15127120||1|0|0
+S|Volatility - Chaikin's|1|0|0
+i|3|int|10|1|1000000|Length|
+g|0|0|Volatility|0|2667630||1|0|0
+S|Volatility - Historical|1|0|0
+i|0|src|3|||Input Data|
+i|2|int|20|2|1000000|Length|
+i|3|int|262|||Number of Bars Per Year|
+g|0|0|Volatility|0|2667630||1|0|0
+S|Volatility Trend Indicator|0|0|0
+i|0|int|21|1|1000000|Average True Range Length|
+i|1|ma|3|||ATR Moving Average Type|
+i|2|f|3|||ATR Multiplier|
+i|3|int|50|1|1000000|Max. Dynamic Period for Trend Calculation|
+i|4|src|3|||Dynamic Period Input Data|
+g|0|0|Volatility Trend|1|1999445|10498620|1|0|0
+g|4|5|Dynamic Period Length|0|14435920||1|0|0
+S|Volume|1|0|0
+g|0|1|Volume|1|2667630|14435920|2|3|0
+S|Volume - Close To Midpoint Colored|1|0|0
+g|0|1|Volume|1|2667630|14435920|2|0|0
+S|Volume - Colored Based on Volume 2|1|0|0
+g|0|1|Volume|1|2667630|14435920|1|0|0
+g|1|0|Volume 3rd Color|0|16744512||1|0|0
+g|2|0|Default Color|0|4626155||1|0|0
+S|Volume - With Negative Down Volume|1|0|0
+g|0|1|Volume|1|2667630|14435920|2|0|0
+S|Volume / NumberTrades|1|0|0
+g|0|1|NumTrades|0|2667630||2|0|0
+S|Volume At Price Array Test|1|0|0
+g|0|1|Volume|0|2667630||2|0|0
+g|1|3|VAP Volume|0|||2|0|0
+S|Volume At Price Threshold Alert|0|0|0
+i|1|int|100|||Bid Volume Threshold (0 disables)|
+i|2|alert|0|||Bid Volume Alert|
+i|3|int|100|||Ask Volume Threshold (0 disables)|
+i|4|alert|0|||Ask Volume Alert|
+i|5|int|100|||Total Volume Threshold (0 disables)|
+i|6|alert|0|||Total Volume Alert|
+g|0|5|Price Triggered By Bid Threshold|0|||1|0|0
+g|1|5|Price Triggered By Ask Threshold|0|||1|0|0
+g|2|5|Price Triggered By Total Threshold|0|||1|0|0
+S|Volume At Price Threshold Alert V2|0|0|0
+i|0|list|2|||Comparison Method|Bid Volume;Ask Volume;Total Volume;Number of Trades;Ask Volume Bid Volume Difference;Ask Volume Bid Volume Diagonal Difference;Ask Volume Bid Volume Ratio;Ask Volume Bid Volume Diagonal Ratio;Bid Volume and Ask Volume Separately
+i|1|int|100|||Volume Threshold|
+i|2|alert|0|||Volume Alert Number|
+i|3|list|0|||Draw Extension Lines|None;All Alerts;Lowest Price in Adjacent Alerts;Highest Price in Adjacent Alerts;All Prices in Adjacent Alerts
+i|4|yes|0|||Draw Extension Lines With Transparent Range|
+i|5|int|150|||Percentage Threshold|
+i|6|int|100|||Additional Volume Threshold|
+i|7|yes|0|||Enable Zero Bid/Ask Compares|
+i|8|list|0|||Zero Value Compare Action|Set 0 to 1;Set Percentage to +/- 1000%
+i|9|int|0|||Highlight Adjacent Alerts Minimum Group Size|
+i|10|yes|0|||Draw Extension Lines until End of Chart|
+i|11|int|30|1|10000|Number of Days to Calculate|
+i|13|int|0|||Minimum Volume Value for Ratio Comparisons|
+g|0|49|Trigger 0|0|16750130||8|0|1
+g|1|49|Trigger 1|0|16750130||8|0|1
+g|2|49|Trigger 2|0|16750130||8|0|1
+g|3|49|Trigger 3|0|16750130||8|0|1
+g|4|49|Trigger 4|0|16750130||8|0|1
+g|5|49|Trigger 5|0|16750130||8|0|1
+g|6|49|Trigger 6|0|16750130||8|0|1
+g|7|49|Trigger 7|0|16750130||8|0|1
+g|8|49|Trigger 8|0|16750130||8|0|1
+g|9|49|Trigger 9|0|16750130||8|0|1
+g|10|49|Trigger 10|0|16750130||8|0|1
+g|11|49|Trigger 11|0|16750130||8|0|1
+g|12|49|Trigger 12|0|16750130||8|0|1
+g|13|49|Trigger 13|0|16750130||8|0|1
+g|14|49|Trigger 14|0|16750130||8|0|1
+g|15|49|Trigger 15|0|16750130||8|0|1
+g|16|49|Trigger 16|0|16750130||8|0|1
+g|17|49|Trigger 17|0|16750130||8|0|1
+g|18|49|Trigger 18|0|16750130||8|0|1
+g|19|49|Trigger 19|0|16750130||8|0|1
+g|20|49|Trigger 20|0|16750130||8|0|1
+g|21|49|Trigger 21|0|16750130||8|0|1
+g|22|49|Trigger 22|0|16750130||8|0|1
+g|23|49|Trigger 23|0|16750130||8|0|1
+g|24|49|Trigger 24|0|16750130||8|0|1
+g|25|49|Trigger 25|0|16750130||8|0|1
+g|26|49|Trigger 26|0|16750130||8|0|1
+g|27|49|Trigger 27|0|16750130||8|0|1
+g|28|49|Trigger 28|0|16750130||8|0|1
+g|29|49|Trigger 29|0|16750130||8|0|1
+g|30|49|Trigger 30|0|16750130||8|0|1
+g|31|49|Trigger 31|0|16750130||8|0|1
+g|32|49|Trigger 32|0|16750130||8|0|1
+g|33|49|Trigger 33|0|16750130||8|0|1
+g|34|49|Trigger 34|0|16750130||8|0|1
+g|35|49|Trigger 35|0|16750130||8|0|1
+g|36|49|Trigger 36|0|16750130||8|0|1
+g|37|49|Trigger 37|0|16750130||8|0|1
+g|38|49|Trigger 38|0|16750130||8|0|1
+g|39|49|Trigger 39|0|16750130||8|0|1
+g|40|49|Trigger 40|0|16750130||8|0|1
+g|41|49|Trigger 41|0|16750130||8|0|1
+g|42|49|Trigger 42|0|16750130||8|0|1
+g|43|49|Trigger 43|0|16750130||8|0|1
+g|44|49|Trigger 44|0|16750130||8|0|1
+g|45|49|Trigger 45|0|16750130||8|0|1
+g|46|49|Trigger 46|0|16750130||8|0|1
+g|48|5|Adjacent Alert Highlight Bottom 1|0|15127120||8|0|1
+g|49|5|Adjacent Alert Highlight Top 1|0|15127120||8|0|1
+g|50|5|Adjacent Alert Highlight Bottom 2|0|15127120||8|0|1
+g|51|5|Adjacent Alert Highlight Top 2|0|15127120||8|0|1
+g|52|5|Adjacent Alert Highlight Bottom 3|0|15127120||8|0|1
+g|53|5|Adjacent Alert Highlight Top 3|0|15127120||8|0|1
+g|54|5|Adjacent Alert Highlight Bottom 4|0|15127120||8|0|1
+g|55|5|Adjacent Alert Highlight Top 4|0|15127120||8|0|1
+g|56|5|Adjacent Alert Highlight Bottom 5|0|15127120||8|0|1
+g|57|5|Adjacent Alert Highlight Top 5|0|15127120||8|0|1
+g|58|5|Count of Alerts|0|2667630||1|0|0
+g|59|53|Extension Line Properties|0|13133030||1|0|0
+S|Volume Bar Range Ratio|1|0|0
+g|0|1|Ratio|0|2667630||1|0|0
+S|Volume Profile Reset Button|0|0|0
+i|0|study|0|||Volume Profile Study Reference|
+i|1|int|1|1|150|ACS Control Bar Button # for Reset|
+S|Volume Point of Control for Bars|0|0|0
+g|0|49|VPOC|0|16750130||8|0|0
+S|Volume Positive Negative Indicator|1|0|0
+i|0|src|7|||Input Data|
+i|1|f|0.1|0|1e30|ATR Coefficient|
+i|2|int|30|1|1000000|VPN Length|
+i|3|int|3|1|1000000|VPN Smoothing Length|
+i|4|int|30|1|1000000|Avg VPN Length|
+i|5|ma|4|||ATR Avg Type|
+i|6|ma|0|||VPN Smoothing Avg Type|
+i|7|ma|2|||Avg VPN Avg Type|
+i|8|f|10|0|1e30|Critical Value|
+g|0|5|ATR|0|||1|0|0
+g|1|0|VPN|1|2667630|14435920|1|0|0
+g|2|0|Avg VPN|0|5278975||1|0|0
+g|3|0|Critical Value|0|8388736||1|0|0
+g|4|0|Center Line|0|8421376||1|0|0
+S|Volume Value Area for Bars|0|0|0
+i|0|f|70|||Value Area Percentage|
+g|0|49|VAH|0|16750130||8|0|0
+g|1|49|VAL|0|15485081||8|0|0
+S|Volume Weighted Average Price|0|0|0
+i|0|src|3|||Input Data|
+i|1|list|0|||Std. Deviation Band Calculation Method|VWAP Variance;Fixed Offset;Standard Deviation;Percentage
+i|2|list|0|||Volume Type to Use|Total Volume;Bid Volume;Ask Volume
+i|3|per|1|||Time Period Type|
+i|4|int|1|||Time Period Length|
+i|7|yes|0|||Ignore Time Period Type And Length|
+i|9|yes|0|||Base On Underlying Data|
+i|11|date|0|||Start Date-Time|
+i|12|f|0.5|||Band 1 Std. Deviation Multiplier/Fixed Offset|
+i|13|f|1|||Band 2 Std. Deviation Multiplier/Fixed Offset|
+i|14|f|1.5|||Band 3 Std. Deviation Multiplier/Fixed Offset|
+i|15|f|2|||Band 4 Std. Deviation Multiplier/Fixed Offset|
+g|0|3|VWAP|0|14429930||2|0|0
+g|1|3|Top Band 1|0|12632256||2|0|0
+g|2|3|Bottom Band 1|0|12632256||2|0|0
+g|3|5|Top Band 2|0|12632256||2|0|0
+g|4|5|Bottom Band 2|0|12632256||2|0|0
+g|5|5|Top Band 3|0|12632256||2|0|0
+g|6|5|Bottom Band 3|0|12632256||2|0|0
+g|7|5|Top Band 4|0|12632256||2|0|0
+g|8|5|Bottom Band 4|0|12632256||2|0|0
+S|Volume Weighted Average Price - Rolling|0|0|0
+i|0|src|3|||Input Data|
+i|1|list|0|||Std. Deviation Band Calculation Method|VWAP Variance;Fixed Offset;Standard Deviation;Percentage
+i|2|int|0|||Minimum Required Time Period as Percent for Skip Days|
+i|3|list|0|||Time Period Type|Days - Trading Days;Days - 24 Hour Period;Minutes;Bars
+i|4|int|1|||Time Period Length|
+i|7|int|10|||Number of Days to Calculate|
+i|9|yes|0|||Base On Underlying Data|
+i|12|f|0.5|||Band 1 Std. Deviation Multiplier/Fixed Offset|
+i|13|f|1|||Band 2 Std. Deviation Multiplier/Fixed Offset|
+i|14|f|1.5|||Band 3 Std. Deviation Multiplier/Fixed Offset|
+i|15|f|2|||Band 4 Std. Deviation Multiplier/Fixed Offset|
+i|16|yes|1|||Exclude Weekends In Date Look Back|
+i|17|list|0|||Volume Type to Use|Total Volume;Bid Volume;Ask Volume
+g|0|3|VWAP|0|14429930||2|0|0
+g|1|3|Top Band 1|0|12632256||2|0|0
+g|2|3|Bottom Band 1|0|12632256||2|0|0
+g|3|5|Top Band 2|0|12632256||2|0|0
+g|4|5|Bottom Band 2|0|12632256||2|0|0
+g|5|5|Top Band 3|0|12632256||2|0|0
+g|6|5|Bottom Band 3|0|12632256||2|0|0
+g|7|5|Top Band 4|0|12632256||2|0|0
+g|8|5|Bottom Band 4|0|12632256||2|0|0
+g|9|5|BackgroundVWAPForCurrentPeriod|0|||1|0|0
+g|10|5|PriceVWAPDifferenceSquaredTimesVolume|0|||1|0|0
+g|11|5|BarSumPriceVWAPDifferenceSquaredTimesVolumeArray|0|||1|0|0
+g|12|5|CumulativeVolumeForPeriodArray|0|||1|0|0
+g|13|5|BandDistance|0|||1|0|0
+S|Volume Zone Oscillator|1|0|0
+i|1|int|14|1|1000000|Period|
+i|2|f|60|||Overbought Line3 Value|
+i|3|f|40|||Overbought Line2 Value|
+i|4|f|15|||Overbought Line1 Value|
+i|5|f|-5|||Oversold Line1 Value|
+i|6|f|-40|||Oversold Line2 Value|
+i|7|f|-60|||Oversold Line3 Value|
+g|0|0|Over Bought Level 3|0|13133030||1|0|1
+g|1|0|Over Bought Level 2|0|13133030||1|0|1
+g|2|0|Over Bought Level 1|0|13133030||1|0|1
+g|3|0|Zero|0|15132908||1|0|1
+g|4|0|Over Sold Level 1|0|15127120||1|0|1
+g|5|0|Over Sold Level 2|0|15127120||1|0|1
+g|6|0|Over Sold Level 3|0|15127120||1|0|1
+g|7|0|VZO|0|2667630||1|0|0
+S|Volume with 0 Color|1|0|0
+g|0|1|Volume|1|2667630|14435920|2|0|0
+g|1|23|No Price Change Color|0|2667630||1|0|1
+S|Volume-Colored Based on Bar Closes|1|0|0
+g|0|1|Volume|1|2667630|14435920|2|0|0
+S|Volume-Colored Based on Volume|1|0|0
+g|0|1|Volume|1|2667630|14435920|1|0|0
+S|Volume-Down|1|0|0
+i|0|int|0|0|1|Compare Close with: 0=PrevClose, 1=Open|
+g|0|1|Volume|0|2667630||1|0|0
+S|Volume-Up|1|0|0
+i|0|int|0|0|1|Compare Close with: 0=PrevClose, 1=Open|
+g|0|1|Volume|0|2667630||1|0|0
+S|Vortex|1|0|0
+i|1|int|21|1|1000000|Vortex Length|
+g|0|0|VI+|0|4626155||1|0|0
+g|1|0|VI-|0|||1|0|0
+S|Wave Trend Oscillator|1|0|0
+i|0|src|7|||Input Data|
+i|1|ma|0|||Moving Average Type 1|
+i|2|ma|2|||Moving Average Type 2|
+i|3|int|10|1|2000000000|Channel Length|
+i|4|int|21|1|2000000000|Average Length|
+i|5|f|60|0.0|100.0|Overbought Level 1|
+i|6|f|53|0.0|100.0|Overbought Level 2|
+i|7|f|-60|-100.0|0.0|Oversold Level 1|
+i|8|f|-53|-100.0|0.0|Oversold Level 2|
+g|0|0|Wave Trend Oscillator|0|2667630||1|0|0
+g|1|0|Smoothed Wave Trend Oscillator|0|14435920||1|0|0
+g|2|0|Wave Trend Oscillator Difference|0|5278975||1|0|0
+g|3|0|Overbought Level 1|0|14435920||1|0|0
+g|4|2|Overbought Level 2|0|14435920||1|0|0
+g|5|0|Oversold Level 1|0|5278975||1|0|0
+g|6|2|Oversold Level 2|0|5278975||1|0|0
+S|Weighted Average Oscillator|1|0|0
+i|0|src|3|||Input Data|
+i|3|int|10|1|1000000|Slow Average Length|
+i|4|int|3|1|1000000|Fast Average Length|
+g|0|0|Oscillator|0|2667630||1|0|0
+S|Wide Range Bar|0|0|0
+i|0|int|5|0|1000000|Lookback Length - WR n|
+i|1|yes|0|||Use Open To Close Range for WR n Lookback Type|
+i|2|int|20||1000000|Lookback Length - xBar WR|
+i|3|list|0|||Lookback Type|WR n;xBar WR;WR vs ATR
+i|4|int|3|0||Number of Bars in Comparison Group|
+i|5|int|10|0|1000000|Lookback Length - WR vs ATR|
+i|6|ma|2|||ATR Moving Average Type|
+g|0|18|Wide Range|1|5278975|8323199|1|0|0
+S|Williams %R|1|0|0
+i|3|int|10|1|1000000|Length|
+i|4|yes|1|||Invert Output|
+i|5|src|1|||Input Data for High|
+i|6|src|2|||Input Data for Low|
+i|7|src|3|||Input Data for Last|
+g|0|0|%R|0|2667630||1|0|0
+S|Woodies CCI Trend|1|0|0
+i|0|int|6|1|1000000|Number of Bars|
+i|1|int|5|1|1000000|Number of Neutral Bars|
+i|2|int|14|1|1000000|CCI Length|
+i|3|int|100|1|1000000|Level|
+i|4|src|7|||Input Data|
+g|0|1|CCI|0|6447714||1|0|0
+g|1|1|TrendDown|0|14435920||1|0|0
+g|2|1|TrendNeutral|0|15127120||1|0|0
+g|3|1|TrendUp|0|5278975||1|0|0
+g|4|0|Hi Level|0|2667630||1|0|0
+g|5|0|Low Level|0|2667630||1|0|0
+g|8|5|Spreadsheet Ouput|0|2394090||1|0|0
+g|9|2|ZLR Output|1|14435920|2667630|3|0|0
+S|Woodies CCI Trend - Old|1|0|0
+i|0|yes|0|||Use a Warning Bar|
+i|1|int|0|0|4|Alternate Colour for uncertain trend states 0, 1, 2 or 4|
+i|2|int|14|1|1000000|CCI Length|
+i|3|int|6|1|1000000|Number of Bars|
+i|4|int|1|1|1000000|# of Bars for Intertrend State|
+i|5|f|0|||0 = Bars or n = Fixed Position (n/1000)|
+g|0|1|Above|0|5278975||1|0|0
+g|1|1|Below|0|14435920||1|0|0
+g|2|5|Color Value Output|0|15132908||1|0|0
+g|3|4|Change on Next Bar|0|15127120||1|0|0
+g|4|4|Trend Dn but above Zero|0|6447714||1|0|0
+g|5|5|CCI|0|5278975||1|0|0
+S|Woodies EMA|0|0|0
+i|0|int|4|1|1000000|Number of Bars for Angle|
+i|1|f|1e-06|||Price Change for Angle|
+i|2|int|34|1|1000000|EMA Length|
+i|4|f|0|||Fixed Value to Use|
+i|6|src|7|||Input Data|
+g|0|0|EMA|0|2667630||1|0|0
+g|1|5|Up / Down Color|1|2667630|14435920|1|0|0
+S|Woodies Panel|1|0|0
+i|0|int|250|||Panel Range Top Value|
+i|1|int|-250|||Panel Range Bottom Value|
+i|2|yes|1|||Show Descriptive Labels|
+i|3|int|10|||Number of Fill Space Columns|
+i|4|study|1|||CCI Study Reference|
+i|5|int|1|||Projected Entry Offset in Ticks|
+i|7|time|55800|||Trading Stop Time|
+i|8|study|1|||CCI Predictor Study Reference|
+i|9|yes|0|||Show Previous Close|
+i|11|study|1|||SideWinder Study Reference|
+i|12|int|1|0|4|Left Edge Text Offset|
+g|0|23|CCIDiff|0|15132908||10|0|0
+g|1|23|Projected Buy|0|12123077||10|0|0
+g|2|23|Projected Sell|0|15715574||10|0|0
+g|3|23|CCI Pred. H/L|0|1053720||10|0|0
+g|4|5|Background Colors|1|4227200|2971993|1|0|0
+g|5|23|CCIDiff H|0|2667630||10|0|0
+g|6|23|CCIDiff L|0|15552767||10|0|0
+g|7|23|High Prev/Cur|1|1053720|2667630|10|0|0
+g|8|23|Last Prev/Cur|0|1053720||14|0|0
+g|9|23|Low Prev/Cur|1|1053720|14435920|10|0|0
+g|10|23|EMA Angle|0|1053720||10|0|0
+S|Woodies ZLR System|1|0|0
+i|0|study|1|||Woodies CCI Trend Study Reference|
+i|1|study|1|||Sidewinder Study Reference|
+i|2|study|1|||Chopzone Study Reference|
+i|3|f|-120|||Lowest CCI Level for Short|
+i|4|f|-15|||Highest CCI Difference for Short|
+i|5|f|15|||Lowest CCI Difference for Long|
+i|6|f|120|||Highest CCI Level for Long|
+i|7|int|7|||Chopzone Length|
+i|8|f|4.5|||Chopzone Threshold|
+i|9|alert|0|||Alert Number|
+g|0|10|Long Trade|0|2667630||2|0|0
+g|1|11|Short Trade|0|14435920||2|0|0
+g|2|5|Chopzone Average|0|15127120||1|0|0
+S|Write Bar Data To File|0|0|0
+i|0|list|0|||Separator|Comma;Tab
+i|1|yes|0|||Use UTC Time|
+i|60|text|0|||#-1 File Path|
+S|Write Bar and Study Data To File|0|0|0
+i|0|yes|1|||Include Hidden Studies|
+i|2|yes|0|||Include Hidden Subgraphs|
+i|4|yes|0|||Renko Bars Replace High Low With Renko Open Close|
+i|60|text|0|||#-1 Path and File Name|
+S|Z-Score|1|0|0
+i|0|src|3|||Input Data|
+i|1|int|10|1|1000000|Mean Length|
+i|2|int|10|1|1000000|Standard Deviation Length|
+g|0|0|Z-Score|1|12632256|12632256|1|0|0
+S|Zig Zag|0|0|0
+i|0|list|0|||Volume To Accumulate|None;Total Volume;Bid Volume;Ask Volume;Ask Bid Volume Difference
+i|1|list|1|||Text Label Offset Specified As|Percentage Of Bar;Tick Offset
+i|2|yes|0|||Format Volume Using Large Number Suffix (K/M)|
+i|3|list|0|||Color ZigZag Line Using|None;Slope;Trend Confirmed Volume;Confirmed Volume
+i|15|src|1|||Input Data for High|
+i|16|src|2|||Input Data for Low|
+i|17|int|1|1|3|Calculation Mode (1,2,3)|
+i|18|f|0.5|||Reversal % for Calculation Mode 1|
+i|19|f|0.01|||Reversal Amount for Calculation Mode 2,3|
+i|20|int|5|||Number of Bars Required for Reversal (Calculation Mode 2)|
+i|21|yes|0|||Display Reversal Price|
+i|22|yes|0|||Display HH,HL,LL,LH Labels|
+i|23|f|1|||Text Label Offset|
+i|24|yes|0|||Additional Output for Spreadsheets|
+i|25|yes|0|||Display Time Labels|
+i|26|list|0|||Display Length of Zig Zag Line|None;Points;Ticks;Percent
+i|27|yes|0|||Calculate New Values On Bar Close|
+i|29|yes|0|||Display ZigZag Volume|
+i|30|yes|0|||Display ZigZag Time Duration|
+i|31|yes|0|||Use Multi-Line Labels|
+i|32|yes|0|||Omit Label Prefixes|
+i|33|yes|0|||Display ZigZag Number Of Bars|
+i|34|yes|0|||Reset ZigZag At Start Of Trading Day|
+i|35|yes|0|||Display ZigZag Volume / Length in Ticks|
+i|36|yes|0|||Extend End Points Until Future Intersection|
+i|37|yes|1|||Include Seconds in Time Display|
+i|38|yes|0|||Display Value Label for Extension Lines|
+i|39|list|1|||Single Line Text Horizontal Alignment|Left;Center;Right
+i|40|list|0|||Multi-Line Text Horizontal Alignment|Left;Center;Right
+g|0|0|Zig Zag|1|13133030|14435920|3|0|0
+g|1|23|Text Labels|1|2667630|14435920|10|0|0
+g|6|5|Zig Zag Mid-Point|0|8421631||1|0|0
+g|7|0|Extension Lines|1|8421631|8856810|1|0|0
+g|8|5|Zig Zag Oscillator|0|2408484|12592164|3|2|0
+g|2|5|Reversal Price|0|||1|0|0
+g|3|5|Zig Zag Line Length|0|||1|0|0
+g|4|5|AccumulatedVolume|0|||1|0|0
+g|5|5|Zig Zag Num Bars|0|||1|0|0
+S|Zig Zag Cumulative Volume|1|0|0
+i|0|list|0|||Volume To Accumulate|Total Volume;Bid Volume;Ask Volume;Ask Bid Volume Difference
+i|15|src|1|||Input Data for High|
+i|16|src|2|||Input Data for Low|
+i|17|int|1|1|3|Calculation Mode (1,2,3)|
+i|18|f|0.5|||Reversal % for Calculation Mode 1|
+i|19|f|0.01|||Reversal Amount for Calculation Mode 2,3|
+i|20|int|5|||Number of Bars Required for Reversal (Calculation Mode 2)|
+i|26|yes|0|||Reset ZigZag At Start Of Trading Day|
+i|27|yes|0|||Calculate New Values On Bar Close|
+g|0|5|Zig Zag|0|||1|0|0
+g|4|1|AccumulatedVolume|1|||1|0|0
+S|sc.ResetAllScales Example|1|0|0

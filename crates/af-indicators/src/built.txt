@@ -1,0 +1,91 @@
+S|Color Bar Based On Alert Condition|0|0|0
+i|1|int|2000|1||Number of Bars to Calculate|
+i|2|yes|0|||Use -1 On False|
+i|3|list|0|||Output When Condition True|1.0;Input Data;Custom Value
+i|4|f|0|||Draw Style Percentage/Ticks Offset|
+i|5|src|1|||Input Data|
+i|7|list|0|||Draw Style Offset Type|Percentage;Number of Ticks
+i|8|yes|0|||Automatically Clear from Before 'Number of Bars to Calculate'|
+i|9|list|0|||Draw Extension Lines at Color Bar Value|None;Until Future Intersection;To End of Chart
+i|11|yes|0|||Draw Zero Values|
+i|12|yes|0|||Draw Extension Lines Above Study Subgraphs|
+i|13|f|0|||Custom Output Value When True|
+g|0|18|Color Bar|0|16757024||1|0|0
+g|1|0|Extension Lines|0|16757024||1|0|1
+g|2|5|Sum of Alerts|0|2282478||1|0|0
+S|Color Background Based On Alert Condition|0|0|1
+i|0|yes|0|||Use Vertical Line Instead of Coloring Background|
+i|1|int|2000|1||Number of Bars to Calculate|
+i|2|yes|0|||Automatically Clear from Before 'Number of Bars to Calculate'|
+g|0|36|Background|0|3820970||1|0|0
+g|1|5|Vertical Line Bottom|0|9874687||1|0|1
+S|Volume Value Area Lines|0|0|0
+i|0|yes|0|||Draw Developing Value Area Lines|
+i|1|int|1|1||Ticks Per Volume Bar|
+i|2|list|1|||Time Period Type|Minutes;Days;Weeks;Months;Years;Seconds;Quarters
+i|3|int|1|1||Time Period Length|
+i|4|yes|1|||Automatically Correct Invalid Time Period Type/Length|
+i|6|f|0.7|0|1|Volume Value Area %|
+i|8|int|0|0||Reference n Periods Back (Non-Developing Lines Only)|
+i|9|yes|0|||New Period At Day Session Start When Using Evening Session|
+i|10|yes|0|||Use Day Session Only|
+g|0|3|Vol POC|0|16757024||3|0|0
+g|1|3|Vol Value Area High|0|2745246||1|0|0
+g|2|3|Vol Value Area Low|0|16731507||1|0|0
+S|TPO Value Area Lines|0|0|0
+i|0|yes|0|||Draw Developing Value Area Lines|
+i|1|int|1|1||Price Increment in Ticks|
+i|2|list|1|||Time Period Type|Minutes;Days;Weeks;Months;Years;Seconds;Quarters
+i|3|int|1|1||Time Period Length|
+i|5|int|30|1||TPO Letter Time Length In Minutes|
+i|7|f|0.7|0|1|TPO Value Area %|
+i|8|int|0|0||Reference n Periods Back|
+i|10|yes|0|||One Period Only at End of Chart|
+i|11|yes|0|||New Period at Day Session Start When Using Evening Session (1 Day Period Only)|
+i|12|list|0|||30 Minute Letter/Block SubPeriod Handling|Standard;Merge Odd SubPeriod with Next;Start New SubPeriods at Even 30 Minute Time Blocks
+i|13|yes|0|||Count 2 Levels at a Time for Value Area|
+i|14|yes|0|||Base on Day Session Only|
+g|0|3|TPO POC|0|16757024||3|0|0
+g|1|3|TPO VAH|0|2745246||1|0|0
+g|2|3|TPO VAL|0|16731507||1|0|0
+S|Volume Distribution Paint Bar Study|0|0|0
+i|0|int|1|0||Minimum Range In Ticks:|
+i|1|f|15|0|100|Bottom Volume Percentage (0-100, 1.0 = 1%)|
+i|2|f|85|0|100|Top Volume Percentage (0-100, 1.0 = 1%)|
+g|0|43|Close|0|14278897||1|0|0
+g|1|44|Bar High|0|5925528||1|0|0
+g|2|45|Bar Low|0|5925528||1|0|1
+g|3|44|Top % High|0|16731507||1|0|0
+g|4|45|Top % Low|0|16731507||1|0|1
+g|5|44|Bottom % High|0|3841535||1|0|0
+g|6|45|Bottom % Low|0|3841535||1|0|1
+g|7|44|Mean Top|0|2745246||1|0|0
+g|8|45|Mean Bottom|0|2745246||1|0|1
+g|9|44|Mode Top|0|16757024||1|0|0
+g|10|45|Mode Bottom|0|16757024||1|0|1
+S|Trading: Closed Profit/Loss|1|0|0
+g|0|0|Closed Profit/Loss|0|2745246||2|0|0
+S|Trading: Daily Profit/Loss|1|0|0
+g|0|0|Daily Profit/Loss|0|2745246||2|0|0
+S|Trading: Losing Trades|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Losing Trades|0|16731507||2|0|0
+S|Trading: Maximum Drawdown|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Maximum Drawdown|0|16731507||2|0|0
+S|Trading: Maximum Runup|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Maximum Runup|0|2745246||2|0|0
+S|Trading: Position Average Price|0|0|0
+g|0|0|Position Average Price|0|16757024||2|0|0
+S|Trading: Position Quantity|1|0|0
+g|0|0|Position Quantity|0|2282478||2|0|0
+S|Trading: Total Quantity Filled|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Total Quantity Filled|0|2282478||2|0|0
+S|Trading: Total Trades|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Total Trades|0|2282478||2|0|0
+S|Trading: Winning Trades|1|0|0
+i|3|yes|0|||Daily Values Only|
+g|0|0|Winning Trades|0|2745246||2|0|0

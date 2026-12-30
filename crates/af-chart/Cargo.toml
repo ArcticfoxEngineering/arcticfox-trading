@@ -1,0 +1,15 @@
+[package]
+name = "af-chart"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+af-core = { path = "../af-core" }
+af-sdk-sys = { path = "../af-sdk-sys" }
+libloading = "0.9"
+thiserror.workspace = true
+serde.workspace = true
+
+[target.'cfg(not(windows))'.dependencies]
+ring = "0.17"

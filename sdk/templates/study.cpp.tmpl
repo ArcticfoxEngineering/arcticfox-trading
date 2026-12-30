@@ -1,0 +1,15 @@
+#include <arcticfox/study.hpp>
+
+AF_STUDY(simple_ma) {
+    int n = sc.input_int(0, "Length", 20, 1, 5000);
+    sc.subgraph(0, "MA", af::Draw::Line, af::rgb(255, 170, 0), 2);
+    if (sc.set_defaults()) return;
+
+    int i = sc.index();
+    if (i + 1 < n) return;
+    double s = 0;
+    for (int k = 0; k < n; ++k) s += sc.close(i - k);
+    sc.sg(0)[i] = s / n;
+}
+
+AF_EXPORT_STUDIES(AF_ENTRY("user.{{NAME}}", "{{NAME}}", 1, simple_ma))

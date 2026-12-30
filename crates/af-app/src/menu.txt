@@ -1,0 +1,863 @@
+0|&File||0
+1|New/Open Historical &Chart|Ctrl-H|32779
+1|New/Open Intraday Chart|Ctrl-I|32929
+1|Find Symbol||33142
+1|Open Trading DOM for Chart||35573
+1|Open Trading DOM||33857
+1|Close Active Window||32999
+1|---||0
+1|&New Chartbook||32778
+1|&Open Chartbook|Ctrl-B|32817
+1|Open Chartbook Group||35692
+1|C&lose Chartbook||32784
+1|Close All Chartbooks||33595
+1|---||0
+1|New Spreadsheet||32803
+1|New Quote Spreadsheet||34233
+1|Open Sp&readsheet||32812
+1|---||0
+1|New Quote Board||34300
+1|Open Time and Sales Window||33538
+1|Open Market Depth Window||33810
+1|Arcticfox &Terminal|Ctrl-T|59061
+1|---||0
+1|&Save|Ctrl-S|32869
+1|Sa&ve As||32782
+1|Sav&e All|Ctrl-A|32870
+1|---||0
+1|Data/Trade Service Settin&gs||32793
+1|Connec&t to Data Feed|F11|32785
+1|D&isconnect|Ctrl-F11|32786
+1|&Reconnect||59030
+1|Sign Out||59062
+1|New Instance||35007
+1|---||0
+1|Open Indicator Summary Window||35608
+1|---||0
+1|&Print|Ctrl-P|57607
+1|---||0
+1|Open All||32900
+1|---||0
+1|Clear Recent File List||32937
+1|---||0
+1|E&xit||32787
+0|&Edit||0
+1|&Copy Chart Image||34005
+1|Copy to Chart.bmp||32939
+1|Copy Main Window Image To Clipboard||59031
+1|Copy Chart Values|Alt-Shift-C|32905
+1|Screen Images||0
+2|Save Chart to File||34232
+2|Save Main Window to File||35629
+2|Save Chart to File with Header||34290
+1|&Edit Data - Historical Chart||32814
+1|Download Data - &Historical Chart||32914
+1|Edit/Download Data - I&ntraday Chart||33495
+1|Delete All Data And Download||33788
+1|&Adjust Data||32815
+1|---||0
+1|Download Data For All Historical Charts||33949
+1|Download Data for Associated Watch List Symbols||35010
+1|Download Data From End of Chart||35176
+1|Download Daily Data for All Symbols||34998
+1|Cancel Daily Data Downloads||59032
+1|Cancel Intraday Data Downloads||59033
+1|Cancel All Downloads||59034
+1|Copy Chart Drawing||59035
+1|Paste Chart Drawing||59036
+1|Redo Chart Drawing|Ctrl-Alt-Y|33693
+1|Undo Chart Drawing|Ctrl-Alt-Z|33692
+1|---||0
+1|Disable All Alerts - Chart||35793
+1|Disable All Alerts - Chartbook||35794
+1|---||0
+1|Reload and Recalculate|Insert|32893
+1|Reload Intraday Charts||35001
+1|Reload Historical Charts||35002
+1|&Reload All Charts|Alt-R|32934
+1|Reca&lculate All Charts||35795
+1|Join Intraday Data||33767
+1|---||0
+1|Export Intraday Data to Text File||33492
+1|E&xport and Edit Intraday Data||33050
+1|I&mport and Load Intraday Data||33051
+1|Export Bar Data to Text File||34962
+1|Export Bar and Indicator Data to Text File||35011
+1|---||0
+1|Translate Symbols To Current Service||35698
+1|---||0
+1|Bulk Historical Data Download||34952
+1|Correct Intraday File Bid Ask Volume||35022
+1|Move Expired Data Files to Subfolders||35779
+0|&Chart||0
+1|Chart &Settings|F5|32794
+1|Market Heatmap||59001
+1|Market Heatmap Behind The Bars||59002
+1|Heatmap Indicators||0
+2|Absorption, Icebergs And Stops||0
+3|Absorption||59100
+3|Stops And Icebergs||59101
+3|Stops And Icebergs Sub-Chart||59102
+3|Stop Runs||59103
+3|Sweeps||59104
+3|Zones||59105
+3|Order Flow Signals||59106
+2|Liquidity And Filters||0
+3|Orders Without Market Makers||59107
+3|Liquidity Tracker||59108
+3|Liquidity Changes||59109
+3|Liquidity Levels||59110
+3|Book And Volume Imbalance||59111
+3|DOM Columns||59113
+2|Volume And Tape||0
+3|Large Lots||59114
+3|CVD By Order Size||59116
+3|CVD Divergence||59117
+3|Strength||59118
+3|Volume Profile||59119
+3|Bars||59120
+3|Market Pulse||59121
+2|Prices And Averages||0
+3|VWAP||59122
+3|EMA Zones||59123
+3|Trend Channel||59124
+3|Price Levels||59125
+2|Other Markets||0
+3|Correlation||59126
+3|Best Prices Of Other Exchanges||59127
+3|Prices Of Exchanges||59128
+3|Liquidations||59129
+2|Trading||0
+3|Execution Panel||59130
+3|P&&L Tracker||59131
+2|Filter 1||0
+3|Market Explorer||59200
+3|Imbalance||59201
+3|Liquidity Tracker (Add-On)||59202
+3|Hidden Orders||59203
+3|Trend Analyzer||59204
+3|Price Alert||59205
+2|Filter 2||0
+3|Size Filter||59206
+3|Size Percentage||59207
+3|Changed Orders||59208
+3|Order ID||59209
+3|Distribution By Size||59210
+3|Price Inversion||59211
+3|Bot Remover||59212
+3|Orders Per Price||59213
+3|Average Order Size||59214
+3|Duration Filter||59215
+3|Canceled Orders||59216
+2|Stops And Icebergs Add-Ons||0
+3|Stops And Icebergs On Chart||59217
+3|Icebergs On Chart||59218
+3|Stops And Icebergs Sub-Chart (Add-On)||59219
+3|Stops And Icebergs Tracker||59220
+3|Stops And Icebergs Alerts||59221
+2|Order Flow Add-Ons||0
+3|Absorption (Add-On)||59222
+3|FV Absorption||59223
+3|FV Block Orders||59224
+3|FV CVD Volume||59225
+3|FV Imbalance||59226
+3|FV MPH Alert||59227
+3|FV Pace Of Tape||59228
+3|FV Footprint Range Bars||59229
+3|ACVD||59230
+3|AG Aggressors||59231
+3|AG Moving Averages||59232
+3|AG DeltaQ||59233
+3|Pace Of Tape||59234
+3|Balance Meter||59235
+3|Book Bracket||59236
+3|Horizontal Tape||59237
+3|Footprint||59238
+3|Liquidity Tracker Pro||59239
+3|Market Watch||59240
+2|Chart Add-Ons||0
+3|Book WMA||59241
+3|Bollinger||59242
+3|Keltner||59243
+3|D-Trend||59244
+3|SMA||59245
+3|EMA||59246
+3|LWMA||59247
+3|AEMA||59248
+3|CCI||59249
+3|VWAP (Add-On)||59250
+3|Moving VWAP||59251
+3|Value Area Lines||59252
+3|Stochastic||59253
+3|StochPower||59254
+3|Heikin Ashi||59255
+3|Renko||59256
+3|MA Zones||59257
+2|Multi And Trading Add-Ons||0
+3|Consolidated Trades||59258
+3|Price Lines From File||59259
+3|Session VWAP (KB)||59260
+3|DOM Ladder||59261
+3|Arb Monitor||59262
+3|Price Overlay||59263
+3|Multibook||59264
+1|Multibook Customizer||59015
+1|Graph Draw Types||0
+2|OHLC Bars||33818
+2|Candlestick Bars||33817
+2|Candlestick Bars Hollow||33816
+2|Candlestick Body Only Bars||33819
+2|Line On Close||33820
+2|Mountain||33821
+2|HLC Bars||33822
+2|HL Bars||33823
+2|Line On Open||33824
+2|Line On HL Avg||33825
+2|Stair Step On Close||33826
+2|Bid Ask Volume Bars||33827
+2|Price Volume Bars||33828
+2|Candle Price Volume Bars||33829
+2|Renko Brick||34236
+2|Renko Brick With Wicks||34239
+2|Blank||33830
+1|Graphics Settings||0
+2|Graphics Settings For Chart - Colors||33885
+2|Graphics Settings For Chart - Font and Other||59037
+1|Use Evening/Full Session|Ctrl-G|33496
+1|Lock Fill Space||33189
+1|Horizontal Grid||0
+2|All Regions|Alt-Shift-H|34360
+2|---||0
+2|Region 1||34361
+2|Region 2||34362
+2|Region 3||34363
+2|Region 4||34364
+2|Region 5||34365
+2|Region 6||34366
+2|Region 7||34367
+2|Region 8||34368
+1|Vertical Grid|Alt-Shift-V|32903
+1|Logarithmic Scale||32908
+1|Show Bid and Ask Lines||33769
+1|Bid Ask Average Line||33773
+1|Add Symbol Alert||34507
+1|---||0
+1|Open Time and Sales Window||33538
+1|Open Market Depth Window||33810
+1|---||0
+1|Replay Chart||0
+2|Replay Chart (Control Panel)|Ctrl-R|32983
+2|Play/Pause||35108
+2|Stop||35109
+2|Jump Backward||35701
+2|Jump Forward||35702
+1|Reload and Recalculate|Insert|32893
+1|Recalculate|Ctrl-Insert|34004
+1|---||0
+1|Only Symbols in Watch List||33057
+1|Associated Watch List||33705
+1|&Next File|+|32801
+1|&Previous File|-|32800
+1|Start Scan||32909
+1|Stop Scan||32910
+1|Enable Continuous Scanning||35582
+1|---||0
+1|Linking||0
+2|Master Mode||59038
+2|Number||0
+3|Link None||32672
+3|Link 1||32673
+3|Link 2||32674
+3|Link 3||32675
+3|Link 4||32676
+3|Link 5||32677
+3|Link 6||32678
+3|Link 7||32679
+3|Link 8||32680
+3|Link 9||32681
+3|Link 10||32682
+3|Link 11||32683
+3|Link 12||32684
+3|Link 13||32685
+3|Link 14||32686
+3|Link 15||32687
+3|Link 16||32688
+3|Link 17||32689
+3|Link 18||32690
+3|Link 19||32691
+3|Link 20||32692
+2|Type||0
+3|Link Symbol||34228
+3|Link Bar Period||34229
+3|Link Scroll Position||34230
+3|Link Session Times||34231
+3|Link Chart Indicators/Graphs||34963
+3|Link Days to Load||34964
+3|Link Bar Spacing||34965
+3|Link Trade Window||34982
+3|Link Vertical Scale||35572
+3|Link Trade Quote Symbol||35780
+1|Show Title Bar||34297
+1|Show Scrollbar||34298
+1|Show Menu||34502
+1|Bar Periods||0
+2|D&aily|Ctrl-8|32874
+2|&Weekly|Ctrl-9|32875
+2|&Monthly|Ctrl-0|32876
+2|Quarterly||33805
+2|Yearly||33806
+2|1 Minute||33898
+2|5 Minutes||33899
+2|10 Minutes||33900
+2|15 Minutes||33901
+2|30 Minutes||33908
+2|1 Hour||33903
+2|2 Hours||33904
+2|3 Hours||33905
+2|4 Hours||33907
+2|Custom||33910
+1|Quickly Changing Bar Period||33560
+1|---||0
+1|Perform Futures Symbol Rollover||33807
+1|Update Chart Drawings To Current Symbol||34252
+1|Show Rollover Dates||34771
+1|---||0
+1|Duplicate Chart||33529
+1|Duplicate Chart To Chartbook||33701
+1|Duplicate All Charts To Chartbook||35574
+1|Rename||32773
+1|Detach/Attach Chart Window|Ctrl-Alt-D|33658
+1|---||0
+1|Scale||0
+2|Set &X && Y Constant Relationship||33753
+2|---||0
+2|Reset S&cales|Alt-Shift-R|33186
+2|Reset Scales - All Charts||35778
+2|Reset Constant Range||59039
+2|---||0
+2|Scale Range: Automatic||33784
+2|Scale Range: Independent||33785
+2|Scale Range: Constant Range||33787
+2|Scale Range: User Defined||35564
+2|---||0
+2|Auto Scale the ChartDOM||33748
+2|---||0
+2|Show Time Scale||59040
+2|Show Values Scale||59041
+2|---||0
+2|Constant Range: Manual Mode||35693
+2|Constant Range: Keep The Last Bar Within View||35696
+2|Constant Range: Re-Center To The Last Bar On Every Update||35694
+2|Constant Range: Re-Center To The Last Price On Every Update||35695
+2|Constant Range: Re-Center When The Last Bar Exceeds A Certain Number Of Ticks From The Center||35697
+1|Interactive Scaling Mode||0
+2|Range||33484
+2|Move||33487
+2|Lock||33489
+1|Reset Bar Size/Spacing/Scale||34074
+1|Reset Child Windows||33567
+1|Reset &TPO Chart||33895
+1|---||0
+1|Hide Chart Drawings||34006
+1|Hide Chart Drawings From Other Charts||35012
+1|---||0
+1|Goto Date-Time|Ctrl-Alt-G|33593
+1|Scroll||0
+2|Page Scroll Left||33717
+2|Page Scroll Right||33718
+2|Goto Beginning of Chart|Home|33046
+2|Goto End of Chart|End|33047
+2|Scroll All Charts To End|Ctrl-End|33661
+1|Bar Spacing||0
+2|Decrease Spacing|Down Arrow|32796
+2|Increase Spacing|Up Arrow|32797
+2|Larg&e Decrease Spacing|Page Down|32891
+2|&Large Increase Spacing|Page Up|32892
+2|Maximum Chart Bar Spacing||59042
+2|Minimum Chart Bar Spacing||59043
+1|Decrease Bar Width||34073
+1|Increase Bar Width||34072
+1|Goto Spreadsheet||34961
+0|&Analysis||0
+1|&Indicators|F6|32804
+1|---||0
+1|Indicator Editor|Ctrl-F6|59008
+1|Build Custom Indicators DLL||33535
+1|New/Open Custom Indicators File||33504
+1|---||0
+1|Hide All Indicators||35019
+1|Unhide All Indicators||35020
+0|&Tools||0
+1|&Pointer|Alt-1|32806
+1|Chart &Values/Crosshair|Alt-3|32808
+1|A&djust Regions|Alt-0|32895
+1|Hand|Alt-H|33749
+1|Zoom In|Alt-Z|33720
+1|Cancel Zoom In||33723
+1|---||0
+1|&Line|Alt-4|32809
+1|Ray|Alt-6|32907
+1|Extended Line||33115
+1|Parallel Lines|Alt-9|33932
+1|Parallel Rays|Ctrl-Shift-9|33933
+1|Chart &Calculator|Alt-2|32807
+1|Horizontal Line|Alt-8|32916
+1|Horizontal Ray|Ctrl-Shift-H|34075
+1|Horizontal Line Non-Extended||34070
+1|Vertical Line|Ctrl-4|33166
+1|Type Te&xt|Ctrl-Y|32932
+1|Stationary Te&xt|Ctrl-J|33702
+1|Price Retracement|Alt-7|32911
+1|Price Expansion||33116
+1|Price Projection|Ctrl-Alt-P|33537
+1|Gann Fan|Ctrl-F|33837
+1|Fibonacci Fan|Ctrl-Shift-F|33838
+1|Linear Regression|Ctrl-N|33113
+1|Raff Regression Channel||33114
+1|Arrow|Ctrl-7|33184
+1|Cycle|Ctrl-Alt-Y|33607
+1|Time Expansion|Ctrl-Alt-1|33609
+1|Time Projection||33626
+1|Zig-Zag|Ctrl-Alt-2|33520
+1|Gann Grid|Ctrl-Alt-3|33519
+1|Pitchfork|Ctrl-6|33159
+1|Pitchfork - Schiff Median|Alt-Shift-6|33680
+1|Pitchfork - Modified Schiff|Alt-Shift-5|33682
+1|Rectangle|Ctrl-Alt-4|33547
+1|Extending Rectangle|Ctrl-Alt-T|33770
+1|Ellipse|Ctrl-Alt-5|33550
+1|Triangle||33551
+1|Draw Volume Profile||33117
+1|Erase All Drawn Volume Profiles||34357
+1|Anchored Profile||59003
+1|Draw Anchored VWAP||59044
+1|Marker||34064
+1|Reward / Risk||34245
+1|Swing Marker||34250
+1|Date Marker||34763
+1|OHLC Ray||34765
+1|Angled Ellipse||36026
+1|More||0
+2|Cut Single Drawing||34977
+2|Cut Drawing Mode||34978
+2|Hide Single Drawing Level||34979
+2|Hide Drawing Level Mode||34980
+2|---||0
+2|Log Drawings Statistics||35581
+1|---||0
+1|Tool Settings|Ctrl-Alt-7|33150
+1|Tool Configs||0
+2|Line Config||34021
+2|Ray Config||34022
+2|Extended Line Config||34023
+2|Parallel Lines Config||34033
+2|Parallel Rays Config||34034
+2|Chart Calculator Config||34025
+2|Horizontal Line Config||34026
+2|Horizontal Ray Config||34076
+2|Horizontal Line Non-Extended Config||34078
+2|Vertical Line Config||34027
+2|Text Config||34028
+2|Stationary Text Config||34029
+2|Price Retracement Config||34040
+2|Price Expansion Config||34041
+2|Price Projection Config||34042
+2|Gann Fan Config||34046
+2|Fibonacci Fan Config||34045
+2|Linear Regression Config||34035
+2|Raff Regression Channel Config||34036
+2|Arrow Config||34024
+2|Cycle Config||34048
+2|Time Expansion Config||34043
+2|Time Projection Config||34044
+2|Gann Grid Config||34047
+2|Pitchfork Config||34037
+2|Pitchfork - Schiff Config||34038
+2|Pitchfork - Modified Schiff Config||34039
+2|Rectangle Config||34030
+2|Extending Rectangle Config||34031
+2|Ellipse Config||34032
+2|Triangle Config||34068
+2|Draw Volume Profile Config||34775
+2|Marker Config||34065
+2|Reward/Risk Config||34246
+2|Swing Marker Config||34249
+2|Date Marker Config||34768
+2|OHLC Ray Config||34769
+2|Angled Ellipse Config||59045
+2|Draw Anchored VWAP Config||59046
+1|Current Tool Config||0
+2|Config 1|Shift-F1|33981
+2|Config 2|Shift-F2|33982
+2|Config 3|Shift-F3|33983
+2|Config 4|Shift-F4|33984
+2|Config 5|Shift-F5|33985
+2|Config 6|Shift-F6|33986
+2|Config 7|Shift-F7|33987
+2|Config 8|Shift-F8|33988
+2|Config 9||35076
+2|Config 10||35077
+2|Config 11||35078
+2|Config 12||35079
+2|Config 13||35080
+2|Config 14||35081
+2|Config 15||35082
+2|Config 16||35083
+2|Config 17||35084
+2|Config 18||35085
+2|Config 19||35086
+2|Config 20||35087
+2|Config 21||35088
+2|Config 22||35089
+2|Config 23||35090
+2|Config 24||35091
+1|---||0
+1|Auto Snap On Creation||33975
+1|Auto Snap On Adjust||33976
+1|---||0
+1|Move Drawing|Alt-M|32988
+1|Ad&just Drawing|Ctrl-5|32947
+1|Copy and Move Drawing|Ctrl-L|33110
+1|Copy and Adjust Drawing|Alt-Shift-1|33552
+1|&Erase Drawing Mode|Alt-5|32810
+1|Erase L&ast Drawing|Ctrl-Delete|32811
+1|Erase Single Drawing|Delete|32912
+1|Erase All Text|Alt-Shift-T|33111
+1|Erase All Non-Text Drawings|Alt-Shift-L|32933
+1|Manage Chart Drawings Window|Ctrl-Alt-M|34049
+1|---||0
+1|Global Cursor On|Ctrl-3|33088
+1|Symbol Cursor On||33089
+1|Synchronize Charts|Ctrl-Shift-S|33498
+1|Synchronize Linked Charts Only||33499
+0|S&preadsheet||0
+1|Edit Formula|F2|34273
+1|N&umber Format||32866
+1|Cell Properties||33628
+1|Protect Sheet||59024
+1|Change Font||34272
+1|---||0
+1|Fix &Row||32859
+1|Fix &Column|Ctrl-1|32860
+1|Column Width||35620
+1|&Auto-Fit Width||33679
+1|---||0
+1|Quote Spreadsheet||34958
+1|Find Symbol and Insert||33148
+1|Open &Intraday Chart|Ctrl-Alt-I|33501
+1|Open Hist&orical Chart|Ctrl-Alt-H|33502
+1|---||0
+1|Prior Sheet|Ctrl-Page Up|35005
+1|Next Sheet|Ctrl-Page Down|35006
+1|---||0
+1|Add Sh&eet||32844
+1|Rename Sheet||34522
+1|&Delete Sheet||32845
+1|---||0
+1|Show Headings||32896
+1|Show &Grid Lines||32862
+1|Show Scroll Bars||34528
+1|---||0
+1|Sort|Ctrl-2|32867
+1|---||0
+1|Auto-Calculate||34751
+1|Recalculate All Formulas||35565
+1|Detach/Attach Spreadsheet|Ctrl-Alt-D|59022
+1|New View||34523
+1|---||0
+1|Cu&t Value/Formula||32842
+1|&Copy Value||32841
+1|Copy Formula||34288
+1|&Paste||32843
+1|Undo||33835
+1|Redo||59020
+1|Clear Selection||32871
+1|---||0
+1|Insert Row||34279
+1|Insert Column||34280
+1|Delete Row||34281
+1|Delete Column||34283
+1|---||0
+1|Copy Down||33642
+1|Copy Right||33643
+1|---||0
+1|&Goto||32850
+1|Find||59021
+1|Replace||59023
+1|---||0
+1|Edit Comment||33651
+1|Show Comment||33652
+1|Hide Comment||33653
+1|Delete Comment||33654
+0|Quote||0
+1|&File||0
+2|New Quote Board||34300
+2|Save Symbol List As||59047
+2|Load Symbol List||59048
+1|&Settings||0
+2|Set Symbols||59049
+2|Clear Symbols||59050
+2|Sort|Ctrl-2|32867
+2|---||0
+2|Attach/Detach Window||59022
+2|Always On Top||59051
+2|---||0
+2|Rollover Futures Symbols Now||59052
+1|Alerts||0
+2|Show Alert Manager|Ctrl-Alt-A|33571
+2|Add Symbol Alert||59053
+2|Mute All Alert Sounds||34953
+0|TS||0
+1|Open Time and Sales Window||33538
+1|&Clear||59054
+1|&Settings||0
+2|Settings Window||59055
+2|---||0
+2|Always On Top||59056
+0|Tra&de||0
+1|Trade &Simulation Mode On||33602
+1|Trading Locked||34976
+1|---||0
+1|Open &Trade Window For Chart|Ctrl-Shift-T|33564
+1|Attach Trade Window To Chart||33758
+1|Close Trade Window||34209
+1|&Chart Trade Mode On|Ctrl-Shift-C|33576
+1|Trading Chart &DOM On|Ctrl-Shift-D|33574
+1|Show Order &Fills|Ctrl-Shift-O|33745
+1|Show Orders And Position||33869
+1|Only Orders From Chart||33944
+1|---||0
+1|Attached Orders||0
+2|Use Attached Orders||60147
+2|Support Scale In||60154
+2|Support Scale Out||60155
+2|Maintain Same Quantity in OCA Group||60156
+2|Cancel Orders on Flat Position||60157
+1|Chart DOM Order Types||0
+2|Use Limit Orders on Chart DOM||60158
+2|Use Market if Touched Orders on Chart DOM||60159
+2|Use Limit Chase Orders on Chart DOM||60160
+2|---||0
+2|Use Stop Orders on Chart DOM||60161
+2|Use Stop-Limit Orders on Chart DOM||60162
+2|Use Trailing Stop Orders on Chart DOM||60163
+2|Use Trailing Stop-Limit Orders on Chart DOM||60164
+1|Order Confirmation||0
+2|Enable Confirmation For Buy Sell||60149
+2|Enable Confirmation For Order Change||60165
+2|Enable Confirmation For Order Cancel||60166
+1|---||0
+1|Show Market Data Columns||33959
+1|Draw DOM Graph On Chart||33708
+1|Re-center Trade DOM Scales||34256
+1|Clear Recent Bid/Ask Volume||34770
+1|Clear Current Traded Bid/Ask Volume||34774
+1|Clear Recent Bid/Ask Volume - All Symbols||35769
+1|Clear Current Traded Bid/Ask Volume - All Symbols||35770
+1|---||0
+1|Trade Orders Window||35765
+1|Trade Positions Window|Ctrl-Shift-P|35766
+1|Trade Account Monitor/Balances Window||35767
+1|Trade Activity Log|Ctrl-Shift-A|33649
+1|Trade Service &Log|Ctrl-Shift-L|33505
+1|Refresh Trade Data From Service||34204
+1|&General Trade Settings|Ctrl-Shift-G|33168
+1|Chart Trade Settings||33954
+1|Chart DOM Settings||33955
+1|Customize Chart/Trade DOM Columns||33956
+1|Global Profit/Loss Management||34969
+1|---||0
+1|Clear Trade Simulation Orders && Data||33752
+1|---||0
+1|AutoTrade System Bar Based BackTest||34003
+1|AutoTrade System Bar Based BackTest with Scan||35621
+1|AutoTrade System Replay BackTest||33811
+1|---||0
+1|Trading Keyboard Shortcuts Enabled||34276
+1|Auto Trading Enabled - Global||33941
+1|Disable Auto Trading On Startup||33942
+1|Auto Trading Enabled - Chart||35576
+1|---||0
+1|Goto Next Chart Fill||35786
+1|Goto Previous Chart Fill||35787
+1|---||0
+1|Global Trade Positions Window||36025
+0|&Global Settings||0
+1|&General Settings||32790
+1|&Templates (Colors and Themes)||59006
+1|&Display||0
+2|Command Line And Tiles||59080
+2|Menus And Control Bars||59081
+2|One Chart, Functions At The Edges||59082
+2|Events Of All Charts||59083
+2|One Price Axis For All Lanes||59084
+2|Table: Symbols And Views||59085
+2|Tracks On One Time Axis||59086
+2|Journal: A Page For Every Day||59087
+2|Boxes And Wires||59088
+2|Map: Every Chart Has A Place||59089
+1|G&raphics Settings - Colors||32792
+1|Graphics Settings - Font and Other||59057
+1|&Data/Trade Service Settings||32793
+1|&Tool Settings|Ctrl-Alt-7|33150
+1|Tool Configs||0
+2|Line Config||34021
+2|Ray Config||34022
+2|Extended Line Config||34023
+2|Parallel Lines Config||34033
+2|Parallel Rays Config||34034
+2|Chart Calculator Config||34025
+2|Horizontal Line Config||34026
+2|Horizontal Ray Config||34076
+2|Horizontal Line Non-Extended Config||34078
+2|Vertical Line Config||34027
+2|Text Config||34028
+2|Stationary Text Config||34029
+2|Price Retracement Config||34040
+2|Price Expansion Config||34041
+2|Price Projection Config||34042
+2|Gann Fan Config||34046
+2|Fibonacci Fan Config||34045
+2|Linear Regression Config||34035
+2|Raff Regression Channel Config||34036
+2|Arrow Config||34024
+2|Cycle Config||34048
+2|Time Expansion Config||34043
+2|Time Projection Config||34044
+2|Gann Grid Config||34047
+2|Pitchfork Config||34037
+2|Pitchfork - Schiff Config||34038
+2|Pitchfork - Modified Schiff Config||34039
+2|Rectangle Config||34030
+2|Extending Rectangle Config||34031
+2|Ellipse Config||34032
+2|Triangle Config||34068
+2|Draw Volume Profile Config||34775
+2|Marker Config||34065
+2|Reward/Risk Config||34246
+2|Swing Marker Config||34249
+2|Date Marker Config||34768
+2|OHLC Ray Config||34769
+2|Angled Ellipse Config||59045
+2|Draw Anchored VWAP Config||59046
+1|Intraday File &Update List||32791
+1|Symbol Settings||33841
+1|---||0
+1|Customize Control Bars||0
+2|Control Bar 1||33191
+2|Control Bar 2||33192
+2|Control Bar 3||33193
+2|Control Bar 4||33194
+2|Control Bar 5||33195
+2|Control Bar 6||33196
+2|Control Bar 7||33197
+2|Control Bar 8||33198
+1|Customize Chart Header - Standard||33500
+1|Customize Chart Header - Trade DOM||35789
+1|Customize Chart Shortcut Menu||33809
+1|Customize Chart Trade Menu||34051
+1|Customize Chart Drawing Menu||34077
+1|Customize Keyboard Shortcuts||34269
+1|Customize Menu Items||34761
+1|---||0
+1|Download Files Window||36027
+1|General Trade Settings|Ctrl-Shift-G|33168
+1|Chart Trade Settings||33954
+1|Chart DOM Settings||33955
+1|Global Profit/Loss Management||34969
+1|---||0
+1|Spreadsheet Settings||33650
+1|&Quote Spreadsheet Settings||32882
+1|---||0
+1|Clear Alert Sound Queue|Ctrl-Alt-Q|33870
+1|Mute All Alert Sounds||34953
+1|---||0
+1|Make Backup||59058
+1|Create Desktop Shortcut||35013
+1|---||0
+1|Graphics Settings Configurations||0
+2|&1 - Saved Graphics Settings||35636
+2|&2 - Saved Graphics Settings||35637
+2|&3 - Saved Graphics Settings||35638
+2|&4 - Saved Graphics Settings||35639
+2|&5 - Saved Graphics Settings||35640
+2|&6 - Saved Graphics Settings||35641
+2|&7 - Saved Graphics Settings||35642
+2|&8 - Saved Graphics Settings||35643
+2|&9 - Saved Graphics Settings||35644
+2|&10 - Saved Graphics Settings||35645
+2|&11 - Saved Graphics Settings||35646
+2|&12 - Saved Graphics Settings||35647
+2|&13 - Saved Graphics Settings||35648
+2|&14 - Saved Graphics Settings||35649
+2|&15 - Saved Graphics Settings||35650
+2|&16 - Saved Graphics Settings||35651
+2|&17 - Saved Graphics Settings||35652
+2|&18 - Saved Graphics Settings||35653
+2|&19 - Saved Graphics Settings||35654
+2|&20 - Saved Graphics Settings||35655
+1|---||0
+1|Convert Trade Activity Format||35782
+1|---||0
+1|Advanced Service Settings||36001
+1|Intraday Data File Management||36006
+1|Time Zone Settings||36008
+0|&Window||0
+1|&Cascade||57650
+1|Tile &Horizontally||32818
+1|&Tile Vertically||32819
+1|Tile As Grid - Horizontally||35015
+1|Tile As Grid - Vertically||35016
+1|Maximize|Ctrl-Alt-X|33590
+1|Minimize||34271
+1|Restore|Ctrl-Alt-R|33588
+1|&Arrange Minimized Windows||33510
+1|Always on Top||33747
+1|Window Always Visible||34210
+1|Detach/Attach Window|Ctrl-Alt-D|33658
+1|Hide Window||34991
+1|Activate Main Window||59059
+1|---||0
+1|Minimize Detached Windows||34247
+1|Restore Detached Windows||34248
+1|Hide All Trade Windows||33568
+1|Restore All Trade Windows||33569
+1|---||0
+1|Control Bars||0
+2|Control Bar 1||33301
+2|Control Bar 2||33302
+2|Control Bar 3||33303
+2|Control Bar 4||33304
+2|Control Bar 5||33305
+2|Control Bar 6||33306
+2|Control Bar 7||33307
+2|Control Bar 8||33308
+2|Drawing Tools at the Left||59007
+1|---||0
+1|&Windows and Chartbooks|Ctrl-W|33562
+1|Reset Windows||33509
+1|Reset Settings Windows||59060
+1|&Message Log|Ctrl-M|32821
+1|Disable Visible Message Logging||35003
+1|Ale&rt Manager|Ctrl-Alt-A|33571
+1|Current Quote Window|Alt-Q|32977
+1|Chart Values Window|F3|32973
+1|Tool Values Window|Alt-V|32978
+1|Show Compact Tool Values Window||33802
+1|Server Status Monitoring Window||36019
+1|---||0
+1|&Previous Chart|F4|32923
+1|&Next Chart|F9|32922
+1|Goto Chart Number||34959
+1|Previous Chartbook|F7|32888
+1|Next Chartbook|F8|32887
+1|---||0
+1|Rename Chart Title Bar and Tab||32773
+0|C&B||0
+0|CW||0
+1|---||0
+0|He&lp||0
+1|&Getting Started (Handbook)||32837
+1|&What's New||32824
+1|---||0
+1|&About||32827

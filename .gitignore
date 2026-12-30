@@ -1,0 +1,13 @@
+target/
+config.toml
+logs/
+crates/af-rithmic/proto/
+Rithmic/
+StudyCollections/
+.ref/
+SierraChartStudies_64/
+SierraChartStudies_64_cpp/
+node_modules/
+web/dist/
+web-dash/dist/
+.wrangler/

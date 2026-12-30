@@ -1,0 +1,127 @@
+name=简体中文
+book=使用手册
+news=新功能
+keys=菜单与快捷键
+lang=语言
+find=搜索
+none=没有找到
+intro=从第一次启动到编写自己的指标。菜单和设置的名称与程序中显示的一致。
+hint=所有订单都是模拟的，不会发送给任何经纪商。
+menu=命令
+key=快捷键
+only=更新列表为英文。
+# 启动程序
+把程序解压到可以写入的文件夹，并让所有文件保持在一起。设置、图表簿和数据都保存在该文件夹中。
+1. 运行 `arcticfox.exe`。
+1. 再次启动时，已打开的窗口会回到最前面。
+! `File > New Instance` 会启动第二个程序，拥有独立的设置和数据。
+# 认识界面
+顶部的输入行可以找到一切：品种、命令、指标和设置。同一图表簿中的图表并排显示。
+1. 按 `Space`，输入 `replay` 或 `bollinger` 之类的词，然后按 Enter。输入行为空时会列出所有菜单。
+1. 在图表上直接输入字母，例如 `NQ`，即可更换品种或打开新图表。
+1. `1` 到 `9` 切换到对应图表。按 `Enter` 或双击标题，可单独显示该图表，再按一次恢复。
+1. 把标题拖到另一个图表上可以交换位置。拖动图表之间的空隙，或按 `Shift` 加方向键，可以改变大小。
+1. 在 `Global Settings > General Settings > GUI` 的 `Display` 一行可以恢复菜单和控制栏。`Ctrl-F10` 只显示菜单栏。
+1. 左边缘的工具栏在每种界面里都有画图工具。底端的两个按钮用来切换界面和配色。`Window > Control Bars > Drawing Tools at the Left` 可以隐藏它。
+! 同一页面上的两个复选框分别为窗口和图表开启玻璃效果。绘制变慢时，效果会自动关闭。
+# 连接数据
+程序需要数据服务，其中两种不需要账户。
+1. 打开 `Global Settings > Data/Trade Service Settings`。
+1. 选择 `Simulated Data`（虚拟价格）、`Free Exchanges`（加密货币实时行情），或使用自己登录信息的 `Rithmic Trading`。
+1. 使用 Rithmic 时，首次连接前请只保留一个启用的网络适配器，并且是物理适配器。
+1. 按 OK，然后选择 `File > Connect to Data Feed`（`F11`）。
+! 一个 Rithmic 登录同一时间只能用于一个程序。请先关闭另一个程序。
+# Rithmic 连接（代码 13）
+Rithmic 会把账户绑定到首次成功登录时的网络适配器。如果之后读取到另一个适配器，例如 VPN 的适配器，登录通常会被拒绝，并返回代码 13（permission denied）。
+1. 在 Windows 的网络连接中关闭 VPN、虚拟和蓝牙适配器。
+1. 只保留一个启用的物理适配器，即首次登录时使用的那个。
+1. 检查用户名、密码和服务器。填写错误也可能返回相同的代码。
+1. 按 `F11` 重新连接。
+1. `Global Settings > Data/Trade Service Settings` 的 `Rithmic Connection Helper` 页面列出适配器，并说明自上次成功登录以来适配器是否改变。`Make Primary` 请求 Windows 把其中一个排在第一位。
+! `Make Primary` 只改变适配器的顺序，绝不改变 MAC 地址。它可能有帮助，但不能保证。启用 VPN 时，流量可能会绕过 VPN。`Undo` 恢复原来的顺序。
+# 打开图表
+一个图表显示一个品种。图表保存在图表簿中，以标签页显示。
+1. `File > Find Symbol`：输入 `ESH7-CME` 或 `BTCUSDT-BINANCE` 这样的代码，或 `ES` 这样的产品，然后按 Search。
+1. 选择合约，打开日内图或历史图。
+1. `Ctrl-S` 保存图表簿。
+# 移动与缩放
+1. 拖动图表即可移动。滚轮用于滚动；按住 `Ctrl` 时改变 K 线间距。
+1. 拖动价格轴或时间轴可以拉伸。
+1. 双击坐标轴恢复自动范围。
+1. `End` 回到最新的 K 线。
+! 图表标题栏左侧的按钮或鼠标右键会打开图表菜单。
+# K 线与设置
+1. `Chart > Bar Periods` 提供常用周期。`Custom` 还提供 Tick、成交量、Range、Renko 等类型。
+1. `Chart > Chart Settings`（`F5`）包含品种、加载天数、交易时段、坐标轴等页面。
+1. 在 Search 中输入一个词，可以找到任何页面上的设置。
+# 指标
+1. 打开 `Analysis > Indicators`（`F6`）。
+1. 搜索名称，例如 `Moving Average`，然后添加。
+1. 按 Settings 修改参数、颜色和绘制区域。
+! 可以把一组指标保存为集合，之后每个图表都能在 Analysis 菜单中使用。
+# 成交量与市场轮廓
+1. `Volume Profile` 显示每个价位的成交量，以及控制点和价值区。
+1. `TPO Profile Chart` 把图表变成市场轮廓图。
+1. `Numbers Bars` 在每根 K 线中写出买价和卖价成交量。
+1. 在 `Chart Settings` 中，`Footprint When Zoomed In` 会在 K 线宽度达到 `Footprint From Bar Spacing` 的值时显示足迹图，缩小后恢复普通 K 线。
+1. `Tools > Draw Volume Profile` 和 `Tools > Draw Anchored VWAP` 从你选择的位置开始计算。
+! 价位成交量需要 Tick 数据，可用天数由数据服务决定。
+# 市场热力图
+`Chart > Market Heatmap` 显示订单簿随时间的变化：亮线是大额挂单，圆球是成交。
+1. 连接数据并打开日内图。
+1. 开启热力图并让它持续运行。
+1. 缩小时，右侧的订单簿列会合并相邻价格，使数字保持可读。顶部的 `x10` 表示每行十个最小变动价位。在 `Chart Settings` 的 `Order Book Column: Ticks Per Row` 中可设固定数量；`1` 为关闭。
+! 大多数服务不提供历史订单簿，因此图像从程序开始接收行情时算起。
+# 画图
+1. 在 `Tools` 菜单或左侧工具栏选择工具，然后点击图表。
+1. 点击图形以选中，拖动端点修改，双击打开设置。
+1. `Delete` 删除选中的图形，`Ctrl-Alt-Z` 撤销上一次修改。
+# 模拟交易
+所有订单都按市场价格在程序内部成交，不可能到达经纪商。
+1. `Trade > Open Trade Window For Chart`：设置数量、止盈和止损，然后买入或卖出。
+1. `Trade > Trading Chart DOM On` 在图表旁显示订单簿和你的订单。
+1. `Trade > General Trade Settings` 可以限制持仓和每日亏损，并可要求必须设置止损。
+! `Trade > AutoTrade System Bar Based BackTest` 用历史数据测试图表上的交易指标。
+# 警报与报价板
+1. `Chart > Add Symbol Alert` 在价格到达时提醒你。
+1. 在图表或指标设置的 Alert 页面，可以用 `=C > ID2.SG1` 这样的公式触发警报。
+1. `File > New Quote Board` 列出品种和实时价格。Quote 菜单可以保存和载入列表。
+# 选择界面
+`Global Settings > General Settings > GUI` 的 `Display` 一行有十种。图表、指标和功能在每种界面里都相同，每种界面各自保存排列。
+1. `One Chart, Functions At The Edges`：按住 `Space` 在四边显示功能，按住 `Tab` 查看所有图表。
+1. `Events Of All Charts`：所有图表中最新的事件排在最前。`J` 下一条，`K` 上一条。
+1. `One Price Axis For All Lanes`：轮廓字母、图表、足迹图和挂单共用一个价格刻度。`Tab` 转到下一栏。
+1. `Table: Symbols And Views`：每个代码一行，每种图表一列。添加的指标作用于整列。
+1. `Tracks On One Time Axis`：所有图表按时间一起移动，下方是新闻和你的订单。
+1. `Journal: A Page For Every Day`：把计划写在图表上方。其中的价格会成为图表上的线。
+1. `Boxes And Wires`：从一个指标拉一条线到另一个指标，后者就读取前者而不是价格。
+1. `Map: Every Chart Has A Place`：拖动背景来移动，转动滚轮来靠近。`1` 到 `4` 从全局走到细节。
+! `Command Line And Tiles` 是初始界面，`Menus And Control Bars` 是传统界面。
+# Arcticfox Terminal
+`File > Arcticfox Terminal` (`Ctrl-T`) 用普通的词语就能提问。每个答案都在上一个答案的右侧打开。
+1. 输入问题，例如 `gold`, `calendar today`, `es chart 5m`，然后按 Enter。在空行中按 `Backspace` 会关闭最后一列。
+1. `help` 列出所有命令。星号把页面保存到收藏。
+1. 在图表上添加指标 `Economic Calendar`：数据公布前五分钟会出现卡片，之后显示结果。
+1. `Global Settings > General Settings` 的 `Terminal Display` 一行有四种：依次排开的回答、固定面板、分栏目的头版，以及数据发布台。
+! 预测来自 Forex Factory，结果来自官方发布机构。短横线表示没有读取官方来源。
+# 公司、投资组合与自己的账户
+这些都在 Terminal 中输入，大多数不需要账户。
+1. `company aapl`、`financials aapl` 和 `owners aapl` 读取公司提交的正式报告。`screen` 在其中筛选。
+1. `portfolio` 把你的持仓保存在这台电脑上。`performance` 显示表现，`scenario` 显示冲击的影响。
+1. `export` 把页面写成 Excel 文件。`excel on` 允许这台电脑上的 Excel 在程序运行时读取页面。
+1. `accounts` 显示你自己的哪些账户可以增加股票、股票期权、新闻、债券和 AI，以及每个密钥的名称。
+1. 在这类命令后加 `sample`，例如 `stocks sample`，会用虚构的数字显示页面。
+! 密钥在 `config.toml` 中。不要分享这个文件。向 AI 提问由其提供商收费。
+# 回放
+1. `Chart > Replay Chart > Replay Chart (Control Panel)`（`Ctrl-R`）：选择起点和速度。
+1. 回放期间的订单进入单独的账户。
+# 自己的指标
+1. 打开 `Analysis > Indicator Editor`（`Ctrl-F6`）。
+1. 脚本只需几行，保存后立即运行。
+1. Rust 或 C++ 项目会编译成 DLL，编译器需要自行安装。
+! DLL 拥有程序的全部权限。只使用自己编译或信任的 DLL。
+# 保存、备份与帮助
+1. `File > Save All` 保存所有图表簿。
+1. `Global Settings > Make Backup` 把设置和图表簿复制到 Backups 文件夹，不包含行情数据。
+1. `Window > Message Log`（`Ctrl-M`）说明程序正在做什么，以及失败的原因。
+! 设置文件中保存着加密的登录信息，请勿分享。
